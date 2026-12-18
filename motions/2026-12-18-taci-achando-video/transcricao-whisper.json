@@ -1,0 +1,1246 @@
+[
+ {
+  "id": 0,
+  "seek": 0,
+  "start": 0.0,
+  "end": 5.1,
+  "text": " Se você trabalha com marketing e está esperando a vaga perfeita aparecer,",
+  "tokens": [
+   50364,
+   1100,
+   2723,
+   12067,
+   1641,
+   395,
+   6370,
+   308,
+   3192,
+   46587,
+   257,
+   371,
+   9286,
+   680,
+   2106,
+   2786,
+   43336,
+   11,
+   50614
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.14280417113177543,
+  "compression_ratio": 1.5,
+  "no_speech_prob": 0.6194631457328796,
+  "words": [
+   {
+    "word": " Se",
+    "start": 0.0,
+    "end": 1.26,
+    "probability": 0.32028356194496155
+   },
+   {
+    "word": " você",
+    "start": 1.26,
+    "end": 1.56,
+    "probability": 0.9975469708442688
+   },
+   {
+    "word": " trabalha",
+    "start": 1.56,
+    "end": 1.88,
+    "probability": 0.9976063370704651
+   },
+   {
+    "word": " com",
+    "start": 1.88,
+    "end": 2.1,
+    "probability": 0.9964836835861206
+   },
+   {
+    "word": " marketing",
+    "start": 2.1,
+    "end": 2.62,
+    "probability": 0.8028391003608704
+   },
+   {
+    "word": " e",
+    "start": 2.62,
+    "end": 2.94,
+    "probability": 0.9129024744033813
+   },
+   {
+    "word": " está",
+    "start": 2.94,
+    "end": 3.14,
+    "probability": 0.980058491230011
+   },
+   {
+    "word": " esperando",
+    "start": 3.14,
+    "end": 3.48,
+    "probability": 0.998898983001709
+   },
+   {
+    "word": " a",
+    "start": 3.48,
+    "end": 3.68,
+    "probability": 0.9917722344398499
+   },
+   {
+    "word": " vaga",
+    "start": 3.68,
+    "end": 3.96,
+    "probability": 0.9971387982368469
+   },
+   {
+    "word": " perfeita",
+    "start": 3.96,
+    "end": 4.54,
+    "probability": 0.9834949970245361
+   },
+   {
+    "word": " aparecer,",
+    "start": 4.54,
+    "end": 5.1,
+    "probability": 0.993530809879303
+   }
+  ]
+ },
+ {
+  "id": 1,
+  "seek": 0,
+  "start": 5.56,
+  "end": 8.56,
+  "text": " eu tenho uma notícia desconfortável. Ela não vem.",
+  "tokens": [
+   50614,
+   2228,
+   14291,
+   2772,
+   406,
+   30050,
+   49801,
+   2728,
+   20224,
+   13,
+   17637,
+   2431,
+   19053,
+   13,
+   50814
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.14280417113177543,
+  "compression_ratio": 1.5,
+  "no_speech_prob": 0.6194631457328796,
+  "words": [
+   {
+    "word": " eu",
+    "start": 5.56,
+    "end": 5.62,
+    "probability": 0.9722563028335571
+   },
+   {
+    "word": " tenho",
+    "start": 5.62,
+    "end": 5.78,
+    "probability": 0.99886155128479
+   },
+   {
+    "word": " uma",
+    "start": 5.78,
+    "end": 6.04,
+    "probability": 0.9960176348686218
+   },
+   {
+    "word": " notícia",
+    "start": 6.04,
+    "end": 6.36,
+    "probability": 0.9967415630817413
+   },
+   {
+    "word": " desconfortável.",
+    "start": 6.36,
+    "end": 7.42,
+    "probability": 0.9948005477587382
+   },
+   {
+    "word": " Ela",
+    "start": 7.76,
+    "end": 7.98,
+    "probability": 0.9889364838600159
+   },
+   {
+    "word": " não",
+    "start": 7.98,
+    "end": 8.4,
+    "probability": 0.9964858293533325
+   },
+   {
+    "word": " vem.",
+    "start": 8.4,
+    "end": 8.56,
+    "probability": 0.9945456981658936
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "seek": 0,
+  "start": 8.98,
+  "end": 15.24,
+  "text": " Eu mapeei mais de 100 vagas de CRO, Growth, SEO e Produto nas últimas semanas.",
+  "tokens": [
+   50814,
+   2186,
+   463,
+   494,
+   17067,
+   2420,
+   368,
+   2319,
+   13501,
+   296,
+   368,
+   383,
+   7142,
+   11,
+   48345,
+   11,
+   22964,
+   308,
+   1705,
+   67,
+   8262,
+   5382,
+   11499,
+   17957,
+   42507,
+   13,
+   51114
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.14280417113177543,
+  "compression_ratio": 1.5,
+  "no_speech_prob": 0.6194631457328796,
+  "words": [
+   {
+    "word": " Eu",
+    "start": 8.98,
+    "end": 9.2,
+    "probability": 0.9622824788093567
+   },
+   {
+    "word": " mapeei",
+    "start": 9.2,
+    "end": 9.56,
+    "probability": 0.7752119501431783
+   },
+   {
+    "word": " mais",
+    "start": 9.56,
+    "end": 9.88,
+    "probability": 0.9942799806594849
+   },
+   {
+    "word": " de",
+    "start": 9.88,
+    "end": 10.08,
+    "probability": 0.9978657364845276
+   },
+   {
+    "word": " 100",
+    "start": 10.08,
+    "end": 10.32,
+    "probability": 0.8099867105484009
+   },
+   {
+    "word": " vagas",
+    "start": 10.32,
+    "end": 10.72,
+    "probability": 0.9960842132568359
+   },
+   {
+    "word": " de",
+    "start": 10.72,
+    "end": 11.0,
+    "probability": 0.9896268844604492
+   },
+   {
+    "word": " CRO,",
+    "start": 11.0,
+    "end": 11.44,
+    "probability": 0.9780504405498505
+   },
+   {
+    "word": " Growth,",
+    "start": 11.9,
+    "end": 12.36,
+    "probability": 0.8041658401489258
+   },
+   {
+    "word": " SEO",
+    "start": 12.92,
+    "end": 13.26,
+    "probability": 0.9347159266471863
+   },
+   {
+    "word": " e",
+    "start": 13.26,
+    "end": 13.72,
+    "probability": 0.9259832501411438
+   },
+   {
+    "word": " Produto",
+    "start": 13.72,
+    "end": 14.2,
+    "probability": 0.7669349908828735
+   },
+   {
+    "word": " nas",
+    "start": 14.2,
+    "end": 14.4,
+    "probability": 0.9493337273597717
+   },
+   {
+    "word": " últimas",
+    "start": 14.4,
+    "end": 14.82,
+    "probability": 0.9907890260219574
+   },
+   {
+    "word": " semanas.",
+    "start": 14.82,
+    "end": 15.24,
+    "probability": 0.9996408224105835
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "seek": 0,
+  "start": 15.54,
+  "end": 20.52,
+  "text": " E o padrão é claro. As empresas não estão procurando quem sabe a ferramenta da moda.",
+  "tokens": [
+   51114,
+   462,
+   277,
+   6887,
+   36837,
+   1136,
+   16742,
+   13,
+   1018,
+   26433,
+   2431,
+   14775,
+   9510,
+   374,
+   1806,
+   13026,
+   12275,
+   257,
+   7202,
+   2356,
+   8938,
+   1120,
+   1072,
+   64,
+   13,
+   51364
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.14280417113177543,
+  "compression_ratio": 1.5,
+  "no_speech_prob": 0.6194631457328796,
+  "words": [
+   {
+    "word": " E",
+    "start": 15.54,
+    "end": 15.62,
+    "probability": 0.8977664113044739
+   },
+   {
+    "word": " o",
+    "start": 15.62,
+    "end": 15.8,
+    "probability": 0.9977645874023438
+   },
+   {
+    "word": " padrão",
+    "start": 15.8,
+    "end": 16.0,
+    "probability": 0.9994562864303589
+   },
+   {
+    "word": " é",
+    "start": 16.0,
+    "end": 16.22,
+    "probability": 0.9984952211380005
+   },
+   {
+    "word": " claro.",
+    "start": 16.22,
+    "end": 16.56,
+    "probability": 0.9968186616897583
+   },
+   {
+    "word": " As",
+    "start": 16.94,
+    "end": 17.18,
+    "probability": 0.964292049407959
+   },
+   {
+    "word": " empresas",
+    "start": 17.18,
+    "end": 17.52,
+    "probability": 0.9988712668418884
+   },
+   {
+    "word": " não",
+    "start": 17.52,
+    "end": 17.82,
+    "probability": 0.9955535531044006
+   },
+   {
+    "word": " estão",
+    "start": 17.82,
+    "end": 18.04,
+    "probability": 0.9917861819267273
+   },
+   {
+    "word": " procurando",
+    "start": 18.04,
+    "end": 18.64,
+    "probability": 0.999236524105072
+   },
+   {
+    "word": " quem",
+    "start": 18.64,
+    "end": 18.94,
+    "probability": 0.9893397688865662
+   },
+   {
+    "word": " sabe",
+    "start": 18.94,
+    "end": 19.16,
+    "probability": 0.9946579337120056
+   },
+   {
+    "word": " a",
+    "start": 19.16,
+    "end": 19.38,
+    "probability": 0.9826022386550903
+   },
+   {
+    "word": " ferramenta",
+    "start": 19.38,
+    "end": 19.76,
+    "probability": 0.9962458809216818
+   },
+   {
+    "word": " da",
+    "start": 19.76,
+    "end": 20.02,
+    "probability": 0.9978564381599426
+   },
+   {
+    "word": " moda.",
+    "start": 20.02,
+    "end": 20.52,
+    "probability": 0.9855047166347504
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "seek": 0,
+  "start": 20.78,
+  "end": 26.66,
+  "text": " Estão procurando quem prova resultado. Quem mostra um teste, um número, um antes e depois.",
+  "tokens": [
+   51364,
+   4410,
+   1076,
+   9510,
+   374,
+   1806,
+   13026,
+   28959,
+   28047,
+   13,
+   32342,
+   43101,
+   1105,
+   49586,
+   11,
+   1105,
+   14959,
+   11,
+   1105,
+   11014,
+   308,
+   13880,
+   13,
+   51714
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.14280417113177543,
+  "compression_ratio": 1.5,
+  "no_speech_prob": 0.6194631457328796,
+  "words": [
+   {
+    "word": " Estão",
+    "start": 20.78,
+    "end": 21.0,
+    "probability": 0.9913024604320526
+   },
+   {
+    "word": " procurando",
+    "start": 21.0,
+    "end": 21.54,
+    "probability": 0.9995272358258566
+   },
+   {
+    "word": " quem",
+    "start": 21.54,
+    "end": 21.78,
+    "probability": 0.9938942790031433
+   },
+   {
+    "word": " prova",
+    "start": 21.78,
+    "end": 22.02,
+    "probability": 0.8665869832038879
+   },
+   {
+    "word": " resultado.",
+    "start": 22.02,
+    "end": 22.62,
+    "probability": 0.7557518482208252
+   },
+   {
+    "word": " Quem",
+    "start": 23.3,
+    "end": 23.46,
+    "probability": 0.9872522354125977
+   },
+   {
+    "word": " mostra",
+    "start": 23.46,
+    "end": 23.84,
+    "probability": 0.9879932403564453
+   },
+   {
+    "word": " um",
+    "start": 23.84,
+    "end": 24.06,
+    "probability": 0.9734566807746887
+   },
+   {
+    "word": " teste,",
+    "start": 24.06,
+    "end": 24.52,
+    "probability": 0.998593270778656
+   },
+   {
+    "word": " um",
+    "start": 24.84,
+    "end": 25.0,
+    "probability": 0.9698587656021118
+   },
+   {
+    "word": " número,",
+    "start": 25.0,
+    "end": 25.36,
+    "probability": 0.9982966780662537
+   },
+   {
+    "word": " um",
+    "start": 25.74,
+    "end": 25.86,
+    "probability": 0.9766655564308167
+   },
+   {
+    "word": " antes",
+    "start": 25.86,
+    "end": 26.06,
+    "probability": 0.9939675331115723
+   },
+   {
+    "word": " e",
+    "start": 26.06,
+    "end": 26.24,
+    "probability": 0.9962765574455261
+   },
+   {
+    "word": " depois.",
+    "start": 26.24,
+    "end": 26.66,
+    "probability": 0.992584764957428
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "seek": 2666,
+  "start": 26.66,
+  "end": 29.3,
+  "text": " Currículo bonito, qualquer um monta.",
+  "tokens": [
+   50364,
+   7907,
+   81,
+   34365,
+   31209,
+   11,
+   20437,
+   1105,
+   8143,
+   64,
+   13,
+   50488
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.24441234085911004,
+  "compression_ratio": 1.4609665427509293,
+  "no_speech_prob": 0.527953565120697,
+  "words": [
+   {
+    "word": " Currículo",
+    "start": 26.66,
+    "end": 27.62,
+    "probability": 0.9387699961662292
+   },
+   {
+    "word": " bonito,",
+    "start": 27.62,
+    "end": 28.06,
+    "probability": 0.9838595390319824
+   },
+   {
+    "word": " qualquer",
+    "start": 28.34,
+    "end": 28.56,
+    "probability": 0.9966912269592285
+   },
+   {
+    "word": " um",
+    "start": 28.56,
+    "end": 28.72,
+    "probability": 0.9962379932403564
+   },
+   {
+    "word": " monta.",
+    "start": 28.72,
+    "end": 29.3,
+    "probability": 0.9908231198787689
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "seek": 2666,
+  "start": 29.52,
+  "end": 31.84,
+  "text": " Portfólio com evidência, quase ninguém tem.",
+  "tokens": [
+   50488,
+   6733,
+   69,
+   15741,
+   1004,
+   395,
+   1073,
+   327,
+   9322,
+   11,
+   28875,
+   30091,
+   1383,
+   13,
+   50625
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.24441234085911004,
+  "compression_ratio": 1.4609665427509293,
+  "no_speech_prob": 0.527953565120697,
+  "words": [
+   {
+    "word": " Portfólio",
+    "start": 29.52,
+    "end": 30.0,
+    "probability": 0.9581243991851807
+   },
+   {
+    "word": " com",
+    "start": 30.0,
+    "end": 30.2,
+    "probability": 0.9782500863075256
+   },
+   {
+    "word": " evidência,",
+    "start": 30.2,
+    "end": 30.78,
+    "probability": 0.9921993414560953
+   },
+   {
+    "word": " quase",
+    "start": 31.0,
+    "end": 31.22,
+    "probability": 0.9986836314201355
+   },
+   {
+    "word": " ninguém",
+    "start": 31.22,
+    "end": 31.58,
+    "probability": 0.9980608820915222
+   },
+   {
+    "word": " tem.",
+    "start": 31.58,
+    "end": 31.84,
+    "probability": 0.9873496890068054
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "seek": 2666,
+  "start": 32.36,
+  "end": 33.2,
+  "text": " Então faz assim.",
+  "tokens": [
+   50625,
+   6469,
+   4375,
+   8249,
+   13,
+   50690
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.24441234085911004,
+  "compression_ratio": 1.4609665427509293,
+  "no_speech_prob": 0.527953565120697,
+  "words": [
+   {
+    "word": " Então",
+    "start": 32.36,
+    "end": 32.54,
+    "probability": 0.9905610680580139
+   },
+   {
+    "word": " faz",
+    "start": 32.54,
+    "end": 32.74,
+    "probability": 0.7598440051078796
+   },
+   {
+    "word": " assim.",
+    "start": 32.74,
+    "end": 33.2,
+    "probability": 0.9956359267234802
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "seek": 2666,
+  "start": 33.7,
+  "end": 36.38,
+  "text": " Escolhe um projeto, rode um experimento pequeno,",
+  "tokens": [
+   50690,
+   2313,
+   8768,
+   675,
+   1105,
+   40679,
+   11,
+   21602,
+   1105,
+   5120,
+   78,
+   26758,
+   5808,
+   11,
+   50843
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.24441234085911004,
+  "compression_ratio": 1.4609665427509293,
+  "no_speech_prob": 0.527953565120697,
+  "words": [
+   {
+    "word": " Escolhe",
+    "start": 33.7,
+    "end": 33.9,
+    "probability": 0.8898230592409769
+   },
+   {
+    "word": " um",
+    "start": 33.9,
+    "end": 34.14,
+    "probability": 0.9923844337463379
+   },
+   {
+    "word": " projeto,",
+    "start": 34.14,
+    "end": 34.54,
+    "probability": 0.998231828212738
+   },
+   {
+    "word": " rode",
+    "start": 34.9,
+    "end": 35.02,
+    "probability": 0.5642951726913452
+   },
+   {
+    "word": " um",
+    "start": 35.02,
+    "end": 35.26,
+    "probability": 0.9466364979743958
+   },
+   {
+    "word": " experimento",
+    "start": 35.26,
+    "end": 35.84,
+    "probability": 0.9985354840755463
+   },
+   {
+    "word": " pequeno,",
+    "start": 35.84,
+    "end": 36.38,
+    "probability": 0.9948589503765106
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "seek": 2666,
+  "start": 36.72,
+  "end": 39.6,
+  "text": " publique o que aprendeu e marque um café com alguém da área.",
+  "tokens": [
+   50843,
+   11227,
+   1925,
+   277,
+   631,
+   21003,
+   23685,
+   308,
+   41024,
+   1105,
+   25118,
+   395,
+   27052,
+   1120,
+   25701,
+   13,
+   51013
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.24441234085911004,
+  "compression_ratio": 1.4609665427509293,
+  "no_speech_prob": 0.527953565120697,
+  "words": [
+   {
+    "word": " publique",
+    "start": 36.72,
+    "end": 36.98,
+    "probability": 0.927018940448761
+   },
+   {
+    "word": " o",
+    "start": 36.98,
+    "end": 37.08,
+    "probability": 0.9981400966644287
+   },
+   {
+    "word": " que",
+    "start": 37.08,
+    "end": 37.28,
+    "probability": 0.9986839890480042
+   },
+   {
+    "word": " aprendeu",
+    "start": 37.28,
+    "end": 37.74,
+    "probability": 0.993828147649765
+   },
+   {
+    "word": " e",
+    "start": 37.74,
+    "end": 37.98,
+    "probability": 0.9259771108627319
+   },
+   {
+    "word": " marque",
+    "start": 37.98,
+    "end": 38.24,
+    "probability": 0.8491086959838867
+   },
+   {
+    "word": " um",
+    "start": 38.24,
+    "end": 38.5,
+    "probability": 0.9906789660453796
+   },
+   {
+    "word": " café",
+    "start": 38.5,
+    "end": 38.64,
+    "probability": 0.9948925971984863
+   },
+   {
+    "word": " com",
+    "start": 38.64,
+    "end": 38.86,
+    "probability": 0.9979498982429504
+   },
+   {
+    "word": " alguém",
+    "start": 38.86,
+    "end": 39.08,
+    "probability": 0.9979766011238098
+   },
+   {
+    "word": " da",
+    "start": 39.08,
+    "end": 39.36,
+    "probability": 0.992388904094696
+   },
+   {
+    "word": " área.",
+    "start": 39.36,
+    "end": 39.6,
+    "probability": 0.9961124062538147
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "seek": 2666,
+  "start": 40.06,
+  "end": 42.06,
+  "text": " Um projeto, um post e um café.",
+  "tokens": [
+   51013,
+   3301,
+   40679,
+   11,
+   1105,
+   2183,
+   308,
+   1105,
+   25118,
+   13,
+   51140
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.24441234085911004,
+  "compression_ratio": 1.4609665427509293,
+  "no_speech_prob": 0.527953565120697,
+  "words": [
+   {
+    "word": " Um",
+    "start": 40.06,
+    "end": 40.24,
+    "probability": 0.9932558536529541
+   },
+   {
+    "word": " projeto,",
+    "start": 40.24,
+    "end": 40.76,
+    "probability": 0.9970837235450745
+   },
+   {
+    "word": " um",
+    "start": 41.08,
+    "end": 41.14,
+    "probability": 0.9805772304534912
+   },
+   {
+    "word": " post",
+    "start": 41.14,
+    "end": 41.44,
+    "probability": 0.9816931486129761
+   },
+   {
+    "word": " e",
+    "start": 41.44,
+    "end": 41.62,
+    "probability": 0.6834254264831543
+   },
+   {
+    "word": " um",
+    "start": 41.62,
+    "end": 41.86,
+    "probability": 0.9968704581260681
+   },
+   {
+    "word": " café.",
+    "start": 41.86,
+    "end": 42.06,
+    "probability": 0.995721697807312
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "seek": 2666,
+  "start": 42.62,
+  "end": 45.28,
+  "text": " É assim que carreira se constrói em 2027.",
+  "tokens": [
+   51140,
+   4922,
+   8249,
+   631,
+   30919,
+   4271,
+   369,
+   1817,
+   11721,
+   72,
+   846,
+   945,
+   10076,
+   13,
+   51297
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.24441234085911004,
+  "compression_ratio": 1.4609665427509293,
+  "no_speech_prob": 0.527953565120697,
+  "words": [
+   {
+    "word": " É",
+    "start": 42.62,
+    "end": 42.8,
+    "probability": 0.9714831113815308
+   },
+   {
+    "word": " assim",
+    "start": 42.8,
+    "end": 43.06,
+    "probability": 0.9990264177322388
+   },
+   {
+    "word": " que",
+    "start": 43.06,
+    "end": 43.34,
+    "probability": 0.9959164261817932
+   },
+   {
+    "word": " carreira",
+    "start": 43.34,
+    "end": 43.56,
+    "probability": 0.9075626730918884
+   },
+   {
+    "word": " se",
+    "start": 43.56,
+    "end": 43.96,
+    "probability": 0.9974541068077087
+   },
+   {
+    "word": " constrói",
+    "start": 43.96,
+    "end": 44.16,
+    "probability": 0.9967052141825358
+   },
+   {
+    "word": " em",
+    "start": 44.16,
+    "end": 44.34,
+    "probability": 0.9716545939445496
+   },
+   {
+    "word": " 2027.",
+    "start": 44.34,
+    "end": 45.28,
+    "probability": 0.9733112156391144
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "seek": 2666,
+  "start": 45.86,
+  "end": 48.24,
+  "text": " Medindo, mostrando e se conectando.",
+  "tokens": [
+   51297,
+   3982,
+   10306,
+   11,
+   881,
+   19845,
+   308,
+   369,
+   30458,
+   1806,
+   13,
+   51442
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.24441234085911004,
+  "compression_ratio": 1.4609665427509293,
+  "no_speech_prob": 0.527953565120697,
+  "words": [
+   {
+    "word": " Medindo,",
+    "start": 45.86,
+    "end": 46.4,
+    "probability": 0.9942921996116638
+   },
+   {
+    "word": " mostrando",
+    "start": 46.78,
+    "end": 47.14,
+    "probability": 0.993564784526825
+   },
+   {
+    "word": " e",
+    "start": 47.14,
+    "end": 47.4,
+    "probability": 0.9883235692977905
+   },
+   {
+    "word": " se",
+    "start": 47.4,
+    "end": 47.68,
+    "probability": 0.9975306391716003
+   },
+   {
+    "word": " conectando.",
+    "start": 47.68,
+    "end": 48.24,
+    "probability": 0.9990755021572113
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "seek": 2666,
+  "start": 48.7,
+  "end": 52.46,
+  "text": " Me segue para CRO, Marketing e Carreira com Número.",
+  "tokens": [
+   51442,
+   1923,
+   33850,
+   1690,
+   383,
+   7142,
+   11,
+   27402,
+   308,
+   2741,
+   265,
+   4271,
+   395,
+   426,
+   2481,
+   936,
+   78,
+   13,
+   51649
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.24441234085911004,
+  "compression_ratio": 1.4609665427509293,
+  "no_speech_prob": 0.527953565120697,
+  "words": [
+   {
+    "word": " Me",
+    "start": 48.7,
+    "end": 48.88,
+    "probability": 0.9943298101425171
+   },
+   {
+    "word": " segue",
+    "start": 48.88,
+    "end": 49.08,
+    "probability": 0.995581328868866
+   },
+   {
+    "word": " para",
+    "start": 49.08,
+    "end": 49.48,
+    "probability": 0.9969909191131592
+   },
+   {
+    "word": " CRO,",
+    "start": 49.48,
+    "end": 50.14,
+    "probability": 0.8882690668106079
+   },
+   {
+    "word": " Marketing",
+    "start": 50.62,
+    "end": 50.98,
+    "probability": 0.6369280219078064
+   },
+   {
+    "word": " e",
+    "start": 50.98,
+    "end": 51.38,
+    "probability": 0.937767505645752
+   },
+   {
+    "word": " Carreira",
+    "start": 51.38,
+    "end": 51.74,
+    "probability": 0.9045629700024923
+   },
+   {
+    "word": " com",
+    "start": 51.74,
+    "end": 51.96,
+    "probability": 0.8024597764015198
+   },
+   {
+    "word": " Número.",
+    "start": 51.96,
+    "end": 52.46,
+    "probability": 0.9853696525096893
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "seek": 2666,
+  "start": 52.6,
+  "end": 53.22,
+  "text": " Sem achismo.",
+  "tokens": [
+   51649,
+   14421,
+   2800,
+   6882,
+   13,
+   51699
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.24441234085911004,
+  "compression_ratio": 1.4609665427509293,
+  "no_speech_prob": 0.527953565120697,
+  "words": [
+   {
+    "word": " Sem",
+    "start": 52.6,
+    "end": 52.7,
+    "probability": 0.9812425374984741
+   },
+   {
+    "word": " achismo.",
+    "start": 52.7,
+    "end": 53.22,
+    "probability": 0.8830271065235138
+   }
+  ]
+ }
+]

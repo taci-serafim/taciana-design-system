@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Taci Achando? 9:16, camada de motion</title>
+<link rel="stylesheet" href="../../tokens/tokens.css">
+<style>
+/* Camada de motion transparente. O render.js chama window.setTime(t, cena)
+   quadro a quadro e grava PNG com fundo transparente. */
+html,body{margin:0;background:transparent}
+body{width:1080px;height:1920px;overflow:hidden;position:relative;font-family:"Inter",system-ui,sans-serif}
+.cena{position:absolute;inset:0;display:none}
+.on{display:block}
+.abs{position:absolute;will-change:transform,opacity}
+
+/* Contorno grosso preto + sombra dura, padrão do site */
+.txt{font-weight:900;letter-spacing:-.02em;line-height:.9;
+  -webkit-text-stroke:16px var(--ink);paint-order:stroke fill;
+  filter:drop-shadow(12px 12px 0 var(--ink))}
+.pilula{border:6px solid var(--ink);border-radius:999px;box-shadow:8px 8px 0 var(--ink);
+  font-weight:800;white-space:nowrap}
+
+/* Abertura e encerramento */
+.painel{position:absolute;inset:0;background:var(--royal-blue)}
+.faixa{position:absolute;left:-1200px;width:3600px;justify-content:center;height:150px;background:var(--brand-yellow);
+  border-top:8px solid var(--ink);border-bottom:8px solid var(--ink);display:flex;align-items:center;
+  gap:40px;font-weight:900;font-size:64px;color:var(--ink);white-space:nowrap;overflow:hidden}
+.palavra{left:0;right:0;text-align:center}
+
+/* Legenda */
+#leg{left:60px;right:60px;top:1330px;height:300px;display:flex;flex-wrap:wrap;justify-content:center;
+  align-content:center;gap:4px 40px}
+.w{display:inline-block;font-weight:900;font-size:96px;line-height:1.06;color:var(--white);
+  -webkit-text-stroke:14px var(--ink);paint-order:stroke fill;filter:drop-shadow(7px 7px 0 var(--ink));
+  text-transform:uppercase;letter-spacing:-.01em}
+.w.m{color:var(--magenta)} .w.y{color:var(--brand-yellow)}
+</style></head><body>
+
+<!-- ABERTURA -->
+<section id="abertura" class="cena">
+  <div class="painel abs" id="ab-painel">
+    <div class="faixa abs" id="ab-faixa1" style="top:210px"></div>
+    <div class="faixa abs" id="ab-faixa2" style="top:1560px"></div>
+    <div class="abs palavra txt" id="ab-taci" style="top:560px;font-size:280px;color:var(--brand-yellow)">TACI</div>
+    <div class="abs palavra txt" id="ab-achando" style="top:830px;font-size:196px;color:var(--magenta)">ACHANDO</div>
+    <div class="abs txt" id="ab-q" style="left:770px;top:330px;font-size:330px;color:var(--magenta)">?</div>
+    <div class="abs pilula" id="ab-selo" style="left:50%;top:1150px;font-size:46px;padding:16px 40px;background:var(--white);color:var(--ink)">@taciana_serafim</div>
+  </div>
+</section>
+
+<!-- VÍDEO: selo, legendas, elementos de ênfase -->
+<section id="video" class="cena">
+  <div class="abs pilula" id="selo" style="left:48px;top:150px;font-size:40px;padding:14px 34px;background:var(--brand-yellow);color:var(--ink)">@taciana_serafim</div>
+  <div id="fx"></div>
+  <div id="leg" class="abs"></div>
+</section>
+
+<!-- ENCERRAMENTO -->
+<section id="encerramento" class="cena">
+  <div class="painel abs" id="en-painel" style="background:var(--brand-yellow)">
+    <div class="faixa abs" id="en-faixa" style="top:300px;background:var(--magenta);color:var(--white)"></div>
+    <div class="abs palavra txt" id="en-taci" style="top:600px;font-size:230px;color:var(--royal-blue)">Taci</div>
+    <div class="abs palavra txt" id="en-achando" style="top:830px;font-size:200px;color:var(--magenta)">Achando<span style="color:var(--white)">?</span></div>
+    <div class="abs pilula" id="en-cta" style="left:50%;top:1170px;font-size:72px;padding:26px 56px;background:var(--royal-blue);color:var(--white)">Me segue para mais</div>
+    <div class="abs pilula" id="en-selo" style="left:50%;top:1380px;font-size:46px;padding:16px 40px;background:var(--white);color:var(--ink)">@taciana_serafim</div>
+  </div>
+</section>
+
+<script>
+const C = {yellow:'#FFDC42', magenta:'#FF4698', blue:'#1447E6', ink:'#0B0B0B', white:'#FFFFFF'};
+let LEG = [], FX = [];
+
+// Curvas
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const p=(t,a,b)=>clamp((t-a)/(b-a));
+const out=x=>1-Math.pow(1-x,3);                       // equivale ao --ease do design system
+const back=x=>{const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const inn=x=>x*x*x;
+const $=id=>document.getElementById(id);
+
+function faixa(el, txt){el.innerHTML=Array(24).fill(`<span>${txt}</span><span>✱</span>`).join('');}
+faixa($('ab-faixa1'),'TACI ACHANDO?'); faixa($('ab-faixa2'),'TACI ACHANDO?'); faixa($('en-faixa'),'ME SEGUE');
+
+// SVGs dos elementos do site
+const SVG = {
+  asterisco:(c)=>`<svg viewBox="-60 -60 120 120" width="100%" height="100%"><g stroke="${C.ink}" stroke-width="10" stroke-linejoin="round">
+    ${[0,60,120].map(a=>`<rect x="-12" y="-52" width="24" height="104" rx="6" fill="${c}" transform="rotate(${a})"/>`).join('')}
+    <circle r="15" fill="${c}" stroke="none"/></g></svg>`,
+  seta:(c)=>`<svg viewBox="0 0 200 200" width="100%" height="100%"><path d="M30 170 L130 70 L95 70 L95 30 L170 30 L170 105 L130 105 L130 70 M130 70" fill="none"/>
+    <path d="M24 158 L118 64 L88 64 L88 22 L178 22 L178 112 L136 112 L136 82 L42 176 Z" fill="${c}" stroke="${C.ink}" stroke-width="10" stroke-linejoin="round"/></svg>`,
+  interrogacao:(c)=>`<div class="txt" style="font-size:300px;color:${c};-webkit-text-stroke:14px ${C.ink}">?</div>`,
+};
+
+function setLegendas(d){LEG=d;}
+function setEnfase(d){FX=d;
+  $('fx').innerHTML=FX.map((f,i)=>`<div class="abs" id="fx${i}" style="left:${f.x}px;top:${f.y}px;width:${f.size}px;height:${f.size}px;opacity:0">${SVG[f.tipo](C[f.cor])}</div>`).join('');}
+
+function mostrar(cena){for(const s of document.querySelectorAll('.cena'))s.classList.toggle('on',s.id===cena);}
+
+// ---------- ABERTURA (1,8 s) ----------
+function abertura(t){
+  mostrar('abertura');
+  const sai=out(p(t,1.42,1.8));                                    // painel sobe e revela o vídeo
+  $('ab-painel').style.transform=`translateY(${-sai*1920}px)`;
+  const ent=out(p(t,0,.28));
+  $('ab-painel').style.clipPath=`circle(${ent*150}% at 50% 50%)`;
+  $('ab-faixa1').style.transform=`translateX(${-200+ -t*260}px) rotate(-3deg)`;
+  $('ab-faixa2').style.transform=`translateX(${-400+ t*260}px) rotate(3deg)`;
+  const a=back(p(t,.12,.46)), b=back(p(t,.3,.64)), q=back(p(t,.5,.9)), s=out(p(t,.7,1.0));
+  $('ab-taci').style.transform=`translateY(${(1-a)*-260}px) scale(${.6+.4*a}) rotate(${(1-a)*-8}deg)`;
+  $('ab-taci').style.opacity=p(t,.12,.2);
+  $('ab-achando').style.transform=`translateX(${(1-b)*900}px) rotate(${(1-b)*6}deg)`;
+  $('ab-q').style.transform=`scale(${q}) rotate(${(1-q)*-140+12}deg)`;
+  $('ab-selo').style.transform=`translateX(-50%) translateY(${(1-s)*60}px)`;
+  $('ab-selo').style.opacity=s;
+}
+
+// ---------- VÍDEO ----------
+function video(t){
+  mostrar('video');
+  const s=back(p(t,.05,.5));
+  $('selo').style.transform=`translateX(${(1-s)*-520}px) rotate(${-3+ Math.sin(t*1.6)*1.2}deg)`;
+
+  // legenda: bloco ativo, palavra falada cresce
+  const bloco=LEG.find(b=>t>=b.ini && t<b.fim+0.05);
+  const leg=$('leg');
+  if(!bloco){leg.innerHTML='';}
+  else{
+    if(leg.dataset.id!==String(bloco.ini)){
+      leg.dataset.id=String(bloco.ini);
+      leg.innerHTML=bloco.palavras.map(w=>`<span class="w ${w.k||''}">${w.w}</span>`).join('');
+    }
+    const ent=back(p(t,bloco.ini,bloco.ini+.18));
+    leg.style.transform=`translateY(${(1-ent)*40}px) scale(${.9+.1*ent})`;
+    leg.style.opacity=clamp(ent*1.6);
+    [...leg.children].forEach((el,i)=>{
+      const w=bloco.palavras[i], dito=t>=w.ini;
+      const pop=dito?back(p(t,w.ini,w.ini+.16)):0;
+      el.style.transform=`scale(${dito? 1+.08*(1-p(t,w.ini+.16,w.ini+.4)) * pop : 1}) rotate(${w.k&&dito?-2:0}deg)`;
+      el.style.opacity=dito?1:.55;
+    });
+  }
+
+  // ênfases
+  FX.forEach((f,i)=>{
+    const el=$('fx'+i), d=f.dur||1.6;
+    if(t<f.t-.05||t>f.t+d+.4){el.style.opacity=0;return;}
+    const e=back(p(t,f.t,f.t+.35)), x=inn(p(t,f.t+d,f.t+d+.3));
+    const giro=f.tipo==='asterisco'?(t-f.t)*90:Math.sin((t-f.t)*5)*6;
+    const dx=f.tipo==='seta'?(f.dx||0)*(1-e):0, dy=f.tipo==='seta'?(f.dy||0)*(1-e):0;
+    el.style.opacity=clamp(e*2)*(1-x);
+    el.style.transform=`translate(${dx}px,${dy}px) scale(${e*(1-x*.6)}) rotate(${(f.rot||0)+giro}deg)`;
+  });
+}
+
+// ---------- ENCERRAMENTO (2 s) ----------
+function encerramento(t){
+  mostrar('encerramento');
+  const ent=out(p(t,0,.4));
+  $('en-painel').style.transform=`translateY(${(1-ent)*1920}px)`;
+  $('en-faixa').style.transform=`translateX(${-300 - t*240}px) rotate(-4deg)`;
+  const a=back(p(t,.25,.6)), b=back(p(t,.4,.75)), c=back(p(t,.7,1.05)), s=out(p(t,.9,1.2));
+  $('en-taci').style.transform=`scale(${a}) rotate(${(1-a)*-10}deg)`;
+  $('en-achando').style.transform=`translateX(${(1-b)*-900}px)`;
+  const pulso=1+.04*Math.sin(Math.max(0,t-1.05)*9);
+  $('en-cta').style.transform=`translateX(-50%) scale(${c*pulso}) rotate(-2deg)`;
+  $('en-selo').style.transform=`translateX(-50%) translateY(${(1-s)*50}px)`;
+  $('en-selo').style.opacity=s;
+}
+
+window.setTime=(t,cena)=>{({abertura,video,encerramento})[cena](t);};
+window.setLegendas=setLegendas; window.setEnfase=setEnfase;
+</script>
+</body></html>

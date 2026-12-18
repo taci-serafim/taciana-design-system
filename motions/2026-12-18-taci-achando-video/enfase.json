@@ -1,0 +1,19 @@
+[
+ {"t": 6.36,  "fala": "notícia desconfortável", "tipo": "interrogacao", "cor": "magenta", "x": 860, "y": 210, "size": 200, "rot": 12, "dur": 1.6},
+ {"t": 10.08, "fala": "100 vagas", "tipo": "asterisco", "cor": "yellow", "x": 880, "y": 270, "size": 160, "dur": 1.8},
+ {"t": 10.2,  "fala": "100 vagas", "tipo": "seta", "cor": "blue", "x": 40, "y": 1140, "size": 190, "rot": 90, "dx": -70, "dy": -70, "dur": 1.6},
+ {"t": 15.8,  "fala": "o padrão é claro", "tipo": "seta", "cor": "yellow", "x": 880, "y": 1140, "size": 190, "rot": 180, "dx": 70, "dy": -70, "dur": 1.2},
+ {"t": 21.78, "fala": "prova resultado", "tipo": "asterisco", "cor": "magenta", "x": 20, "y": 330, "size": 150, "dur": 1.6},
+ {"t": 22.0,  "fala": "prova resultado", "tipo": "asterisco", "cor": "yellow", "x": 900, "y": 290, "size": 120, "dur": 1.4},
+ {"t": 25.0,  "fala": "um número", "tipo": "seta", "cor": "magenta", "x": 40, "y": 1140, "size": 190, "rot": 90, "dx": -70, "dy": -70, "dur": 1.2},
+ {"t": 29.52, "fala": "portfólio com evidência", "tipo": "asterisco", "cor": "yellow", "x": 880, "y": 270, "size": 160, "dur": 1.8},
+ {"t": 30.2,  "fala": "evidência", "tipo": "seta", "cor": "blue", "x": 880, "y": 1140, "size": 190, "rot": 180, "dx": 70, "dy": -70, "dur": 1.2},
+ {"t": 32.36, "fala": "então faz assim", "tipo": "seta", "cor": "magenta", "x": 40, "y": 1140, "size": 190, "rot": 90, "dx": -70, "dy": -70, "dur": 1.1},
+ {"t": 40.06, "fala": "um projeto", "tipo": "asterisco", "cor": "yellow", "x": 20, "y": 330, "size": 140, "dur": 2.0},
+ {"t": 41.08, "fala": "um post", "tipo": "asterisco", "cor": "magenta", "x": 900, "y": 290, "size": 130, "dur": 1.2},
+ {"t": 41.86, "fala": "um café", "tipo": "asterisco", "cor": "blue", "x": 880, "y": 1150, "size": 140, "dur": 0.6},
+ {"t": 44.34, "fala": "2027", "tipo": "asterisco", "cor": "blue", "x": 880, "y": 270, "size": 170, "dur": 1.2},
+ {"t": 45.86, "fala": "medindo, mostrando", "tipo": "seta", "cor": "yellow", "x": 880, "y": 1140, "size": 190, "rot": 180, "dx": 70, "dy": -70, "dur": 2.0},
+ {"t": 48.88, "fala": "me segue", "tipo": "seta", "cor": "magenta", "x": 40, "y": 1140, "size": 190, "rot": 90, "dx": -70, "dy": -70, "dur": 2.6},
+ {"t": 52.6,  "fala": "sem achismo", "tipo": "interrogacao", "cor": "magenta", "x": 860, "y": 210, "size": 200, "rot": 12, "dur": 1.2}
+]
