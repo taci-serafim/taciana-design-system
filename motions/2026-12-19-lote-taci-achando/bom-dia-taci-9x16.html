@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Bom dia, Taci 9:16</title>
+<link rel="stylesheet" href="lote.css">
+<style>
+body{width:1080px;height:1920px;background:var(--brand-yellow)}
+#faixa{left:-200px;top:120px;width:4000px;height:120px;background:var(--royal-blue);color:var(--white);font-size:56px}
+#faixa span.a{color:var(--brand-yellow)}
+#sol{left:770px;top:310px;width:220px;height:220px;border-radius:50%;background:var(--magenta);
+  border:12px solid var(--tinta);box-shadow:16px 16px 0 var(--tinta)}
+#raios{left:690px;top:230px;width:380px;height:380px}
+#selo{left:90px;top:330px;font-size:40px;padding:20px 40px;background:var(--white)}
+#bom{left:84px;top:640px;font-size:210px;color:var(--royal-blue)}
+#taci{left:84px;top:840px;font-size:250px;color:var(--magenta)}
+#taci .pt{color:var(--white)}
+#card{left:84px;top:1140px;width:912px;padding:48px 60px 56px;box-sizing:border-box}
+#card .w{display:inline-block;font-size:86px;font-weight:900;line-height:1.04;letter-spacing:-.025em;margin-right:.22em}
+#card .hl{color:var(--royal-blue)}
+#cta{left:540px;top:1580px;font-size:62px;padding:30px 52px;background:var(--royal-blue);color:var(--white);
+  transform-origin:center}
+#seta{left:470px;top:1530px;width:0}
+#rodape{left:84px;right:84px;bottom:64px;display:flex;justify-content:space-between;align-items:center}
+#assin{font-size:40px;padding:16px 34px;background:var(--brand-yellow)}
+#marca{font-size:52px}
+</style></head><body>
+
+<div id="faixa" class="abs faixa"></div>
+
+<svg id="raios" class="abs" viewBox="0 0 460 460"></svg>
+<div id="sol" class="abs"></div>
+
+<div id="selo" class="abs pilula">☀ Pergunta da semana</div>
+
+<div id="bom" class="abs contorno">Bom dia,</div>
+<div id="taci" class="abs contorno">Taci<span class="pt">.</span></div>
+
+<div id="card" class="abs card">
+  <span class="w">O</span><span class="w">que</span><span class="w">você</span><span class="w">fez</span><span class="w hl">por</span><span class="w hl">você</span><span class="w">esta</span><span class="w">semana?</span>
+</div>
+
+<div id="cta" class="abs pilula">Conta nos comentários <span>↓</span></div>
+
+<div id="rodape" class="abs">
+  <div id="assin" class="pilula">@taci_achando</div>
+  <div id="marca" class="marca">Taci Achando<span class="q">?</span></div>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const p=(t,a,b)=>clamp((t-a)/(b-a));
+const out=x=>1-Math.pow(1-x,3);                 // --ease do design system
+const back=x=>{const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+
+// Faixa com asteriscos
+$('faixa').innerHTML=Array(14).fill('<span>BOM DIA, TACI</span><span class="a">✱</span>').join('');
+// Raios do sol
+$('raios').innerHTML=Array.from({length:12},(_,i)=>{
+  const a=i*30;return `<rect x="221" y="0" width="18" height="70" rx="9" fill="#0B0B0B" transform="rotate(${a} 230 230)"/>`}).join('');
+
+const palavras=[...document.querySelectorAll('#card .w')];
+
+// Linha do tempo (s): 0,0 faixa · 0,2 sol · 0,4 selo · 0,6 Bom dia · 0,9 Taci · 1,5 card
+// 1,8 a 2,9 palavras · 3,6 CTA · 4,2 a 6,0 respiro com CTA pulsando
+function render(t){
+  const f=$('faixa'); f.style.opacity=p(t,0,.3); f.style.transform=`translateX(${-t*90}px)`;
+
+  const s=back(p(t,.2,1.0));
+  $('sol').style.transform=`translateY(${(1-s)*260}px) scale(${.6+.4*s})`;
+  $('sol').style.opacity=p(t,.2,.45);
+  $('raios').style.opacity=p(t,.6,1.0);
+  $('raios').style.transform=`rotate(${t*18}deg) scale(${.7+.3*out(p(t,.6,1.1))})`;
+
+  const se=out(p(t,.4,.9));
+  $('selo').style.opacity=se; $('selo').style.transform=`translateY(${(1-se)*24}px)`;
+
+  const b=back(p(t,.6,1.2));
+  $('bom').style.opacity=p(t,.6,.8); $('bom').style.transform=`translateY(${(1-b)*80}px)`;
+  const c=back(p(t,.9,1.5));
+  $('taci').style.opacity=p(t,.9,1.1); $('taci').style.transform=`translateY(${(1-c)*80}px) rotate(${(1-c)*-4}deg)`;
+
+  const k=back(p(t,1.5,2.0));
+  $('card').style.opacity=p(t,1.5,1.65); $('card').style.transform=`translateY(${(1-k)*60}px) scale(${.92+.08*k})`;
+  palavras.forEach((w,i)=>{
+    const a=out(p(t,1.8+i*.13,2.15+i*.13));
+    w.style.opacity=a; w.style.transform=`translateY(${(1-a)*24}px)`;
+  });
+
+  const ct=back(p(t,3.6,4.1));
+  const pulso=t>4.2?1+.035*Math.sin((t-4.2)*Math.PI*2/1.1):1;
+  $('cta').style.opacity=p(t,3.6,3.75);
+  $('cta').style.transform=`translateX(-50%) translateY(${(1-ct)*70}px) scale(${(.85+.15*ct)*pulso})`;
+  $('cta').lastElementChild.style.display='inline-block';
+  $('cta').lastElementChild.style.transform=`translateY(${t>4.1?Math.abs(Math.sin((t-4.1)*Math.PI*1.6))*10:0}px)`;
+
+  const r=out(p(t,.8,1.3));
+  $('rodape').style.opacity=r; $('rodape').style.transform=`translateY(${(1-r)*24}px)`;
+}
+window.render=render;
+if(!window.__RENDER__){const t0=performance.now();(function loop(){render(((performance.now()-t0)/1000)%6);requestAnimationFrame(loop)})();}
+else render(0);
+</script>
+</body></html>
