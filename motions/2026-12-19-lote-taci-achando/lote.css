@@ -1,0 +1,21 @@
+/* Base compartilhada do lote de fim de ano Taci Achando?
+   Cores e fonte vêm de tokens/tokens.css. */
+@import url("../../tokens/tokens.css");
+:root{--borda:10px;--sombra:16px 16px 0 var(--ink);--tinta:#0B0B0B}
+html,body{margin:0;padding:0}
+body{font-family:"Inter",system-ui,sans-serif;color:var(--tinta);overflow:hidden;position:relative;
+  -webkit-font-smoothing:antialiased}
+.abs{position:absolute}
+/* Selo em pílula: borda preta grossa e sombra dura */
+.pilula{display:inline-flex;align-items:center;gap:.4em;border:7px solid var(--tinta);border-radius:999px;
+  box-shadow:9px 9px 0 var(--tinta);font-weight:800;white-space:nowrap;line-height:1}
+/* Card com borda grossa e sombra dura */
+.card{background:var(--white);border:var(--borda) solid var(--tinta);border-radius:36px;box-shadow:var(--sombra)}
+/* Texto display com contorno preto e sombra dura */
+.contorno{font-weight:900;letter-spacing:-.03em;line-height:.92;
+  -webkit-text-stroke:14px var(--tinta);paint-order:stroke fill;filter:drop-shadow(10px 10px 0 var(--tinta))}
+/* Faixa com asteriscos */
+.faixa{display:flex;align-items:center;gap:36px;white-space:nowrap;font-weight:900;
+  border-top:8px solid var(--tinta);border-bottom:8px solid var(--tinta)}
+.marca{font-weight:900;letter-spacing:-.02em}
+.marca .q{color:var(--magenta);-webkit-text-stroke:5px var(--tinta);paint-order:stroke fill}

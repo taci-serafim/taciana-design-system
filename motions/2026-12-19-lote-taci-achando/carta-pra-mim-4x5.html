@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Carta pra mim 4:5</title>
+<link rel="stylesheet" href="lote.css">
+<style>
+/* Um slide por vez: carta-pra-mim-4x5.html?s=1 até ?s=6 (1080x1350) */
+body{width:1080px;height:1350px}
+.slide{position:absolute;inset:0;display:none;overflow:hidden}
+.slide.on{display:block}
+.topo{position:absolute;left:72px;right:72px;top:64px;display:flex;justify-content:space-between;align-items:center}
+.topo .pilula{font-size:36px;padding:16px 30px}
+.base{position:absolute;left:72px;right:72px;bottom:60px;display:flex;justify-content:space-between;align-items:center}
+.base .pilula{font-size:34px;padding:14px 28px;background:var(--white)}
+.base .marca{font-size:44px}
+
+/* Capa */
+.capa{background:var(--royal-blue)}
+.capa .carta{position:absolute;left:96px;top:230px;width:888px;padding:64px 64px 70px;box-sizing:border-box;
+  transform:rotate(-2.5deg);box-shadow:18px 18px 0 var(--magenta),18px 18px 0 10px var(--tinta)}
+.capa .ola{font-size:44px;font-weight:700;font-style:italic;color:var(--royal-blue);margin-bottom:22px}
+.capa h1{margin:0;font-size:118px;line-height:.95;letter-spacing:-.04em;font-weight:900}
+.capa h1 em{font-style:normal;color:var(--magenta)}
+.capa .ano{position:absolute;right:70px;top:860px;font-size:220px;color:var(--brand-yellow);transform:rotate(-6deg)}
+.capa .arrasta{position:absolute;left:96px;top:1100px;font-size:38px;padding:18px 34px;background:var(--brand-yellow)}
+.capa .base .marca{color:var(--white)}
+
+/* Itens */
+.item .grupo{position:absolute;left:72px;right:72px;top:170px;bottom:150px;display:flex;flex-direction:column;justify-content:center}
+.item .num{font-size:230px;align-self:flex-start;margin-bottom:40px;color:var(--white)}
+.item .nao{align-self:flex-start;margin-bottom:-6px;font-size:40px;padding:16px 32px;background:var(--tinta);color:var(--white);
+  box-shadow:9px 9px 0 var(--white)}
+.item .card{position:relative;padding:60px 60px 68px}
+.item .card p.longo{font-size:94px}
+.item .card p{margin:0;font-size:106px;line-height:1;font-weight:900;letter-spacing:-.035em}
+.item .card p em{font-style:normal}
+.item .carimbo{position:absolute;right:20px;top:-46px;font-size:34px;padding:14px 28px;transform:rotate(7deg)}
+.y{background:var(--brand-yellow)} .y .card p em{color:var(--magenta)} .y .carimbo{background:var(--magenta);color:var(--white)}
+.y .num{color:var(--royal-blue)}
+.m{background:var(--magenta)} .m .card p em{color:var(--royal-blue)} .m .carimbo{background:var(--brand-yellow)}
+.m .num{color:var(--brand-yellow)} .m .marca .q{color:var(--white)}
+.item .seta{position:absolute;right:72px;bottom:140px;display:none;font-size:110px;font-weight:900;line-height:1}
+
+/* Fechamento */
+.fim{background:var(--royal-blue);color:var(--white)}
+.fim .bloco{position:absolute;left:72px;right:60px;top:220px;display:flex;flex-direction:column;gap:56px}
+.fim .eu{font-size:132px;color:var(--white)}
+.fim .eu2{font-size:150px;color:var(--brand-yellow)}
+.fim .eu2 span{color:var(--magenta)}
+.fim .assina{position:absolute;left:72px;top:1060px;font-size:40px;padding:18px 34px;background:var(--brand-yellow);color:var(--tinta);
+  transform:rotate(-2deg)}
+.fim .base .marca{color:var(--white)}
+.faixa{position:absolute;left:-60px;width:1300px;height:92px;font-size:42px}
+</style></head><body>
+
+<!-- 1 CAPA -->
+<section class="slide capa" data-s="1">
+  <div class="topo"><div class="pilula" style="background:var(--white)">✉ Carta pra mim</div><div class="pilula" style="background:var(--brand-yellow)">01/06</div></div>
+  <div class="carta card">
+    <div class="ola">Querida Taci,</div>
+    <h1>O que eu <em>não</em> vou levar para 2027</h1>
+  </div>
+  <div class="ano contorno">2027</div>
+  <div class="arrasta pilula">Arrasta para ler →</div>
+  <div class="base"><div class="pilula">@taci_achando</div><div class="marca">Taci Achando<span class="q">?</span></div></div>
+</section>
+
+<!-- 2 a 5 ITENS (conteúdo preenchido pelo script) -->
+
+<!-- 6 FECHAMENTO -->
+<section class="slide fim" data-s="6">
+  <div class="topo"><div class="pilula" style="background:var(--white);color:var(--tinta)">✉ Carta pra mim</div><div class="pilula" style="background:var(--brand-yellow);color:var(--tinta)">06/06</div></div>
+  <div class="bloco"><div class="eu contorno">Eu levo a minha história.</div>
+  <div class="eu2 contorno">E os meus números<span>.</span></div></div>
+  <div class="assina pilula">Com carinho, Taci</div>
+  <div class="base"><div class="pilula" style="color:var(--tinta)">@taci_achando</div><div class="marca">Taci Achando<span class="q">?</span></div></div>
+</section>
+
+<script>
+const itens=[
+  ['a <em>pressa</em> de me provar.','y'],
+  ['a <em>culpa</em> por descansar.','m'],
+  ['a <em>comparação</em> com quem não vive a minha vida.','y'],
+  ['o <em>medo</em> de cobrar pelo meu valor.','m'],
+];
+const fim=document.querySelector('.fim');
+itens.forEach(([txt,cor],i)=>{
+  const n=i+2, s=document.createElement('section');
+  s.className=`slide item ${cor}`; s.dataset.s=n;
+  s.innerHTML=`
+  <div class="topo"><div class="pilula" style="background:var(--white)">✉ Carta pra mim</div><div class="pilula" style="background:${cor==='y'?'var(--magenta)':'var(--brand-yellow)'};color:${cor==='y'?'var(--white)':'var(--tinta)'}">0${n}/06</div></div>
+  <div class="grupo">
+    <div class="num contorno">0${i+1}</div>
+    <div class="nao pilula">Não vou levar</div>
+    <div class="card"><div class="carimbo pilula">Fica em 2026</div><p class="${txt.length>40?'longo':''}">${txt.charAt(0).toUpperCase()+txt.slice(1)}</p></div>
+  </div>
+  <div class="seta">→</div>
+  <div class="base"><div class="pilula">@taci_achando</div><div class="marca">Taci Achando<span class="q">?</span></div></div>`;
+  fim.before(s);
+});
+const s=new URLSearchParams(location.search).get('s')||'1';
+document.querySelector(`.slide[data-s="${s}"]`).classList.add('on');
+</script>
+</body></html>
