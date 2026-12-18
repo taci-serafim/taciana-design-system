@@ -25,13 +25,17 @@ Narração original dela (`assets/narracao.m4a`, 104 s), sem voz sintética e se
 Aviso "Preços de referência, sem descontos promocionais" no rodapé enquanto há preço na tela.
 
 ## Stickers de reação
-Recortes do rosto dela com contorno branco, sem corpo, feitos das fotos reais (`assets/sticker-*.png`). Nenhuma expressão foi gerada ou alterada: cada sticker usa a expressão que já estava na foto.
-- Sorriso, na abertura: foto com o EVO SL preto
-- Surpresa, no preço do Corre 5: foto com o Nimbus 27 (boca aberta)
-- Reflexão, no comparativo: foto com o EVO SL Rio
-- Comemoração, no ranking: foto com o Corre 5 (risada)
+Os 6 stickers do rosto que a Taciana enviou (`assets/stickers-taciana-original.png`), separados e com contorno branco reforçado por `recorta_stickers.py`.
+- Sorriso: abertura
+- Desconfiada: EVO SL preto, "não se destacou em conforto"
+- Surpresa: preço do Corre 5
+- Pensativa: comparativo de preços
+- Risada: ranking
+- Falando: fechamento
 
-`segmenta_fotos.py` gera a máscara da pessoa (rembg, modelo u2net_human_seg, local) e `recorta_stickers.py` corta cabeça e cabelo e aplica o contorno.
+## Fotos e capa
+Fotos dela correndo aparecem inteiras (2:3, da cabeça aos pés), cada uma na cena do tênis da mesma cor.
+Capa: recorte estilizado dela (foto com o EVO SL preto) com contorno branco, feito por `recorta_capa.py` a partir de `assets/mascara-capa.png` (rembg u2net_human_seg, rodado localmente).
 
 ## Arquivos
 - `index.html` peça inteira controlada por `setTime(t)`; `setCapa()` para a capa. Usa `tokens/tokens.css`.
