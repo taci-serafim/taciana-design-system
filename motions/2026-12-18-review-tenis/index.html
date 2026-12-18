@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Review de tênis de corrida 9:16</title>
+<link rel="stylesheet" href="../../tokens/tokens.css">
+<style>
+/* Base do design system: borda preta grossa, sombra dura, pílulas, tipografia pesada.
+   Área segura: 90px nas laterais, 180px no topo, 280px no rodapé (conteúdo entre y 180 e 1640). */
+:root{--tinta:#0B0B0B;--b:10px;--sombra:16px 16px 0 var(--tinta)}
+html,body{margin:0;padding:0}
+body{width:1080px;height:1920px;overflow:hidden;position:relative;font-family:"Inter",system-ui,sans-serif;
+  color:var(--tinta);-webkit-font-smoothing:antialiased;background:var(--brand-yellow)}
+.abs{position:absolute}
+.cena{position:absolute;inset:0;overflow:hidden;visibility:hidden}
+.amarelo{background:var(--brand-yellow)} .azul{background:var(--royal-blue)} .magenta{background:var(--magenta)}
+.papel{background:#FFFFFF}
+.pilula{display:inline-flex;align-items:center;gap:.35em;border:7px solid var(--tinta);border-radius:999px;
+  box-shadow:9px 9px 0 var(--tinta);font-weight:800;white-space:nowrap;line-height:1;background:var(--white);
+  padding:18px 34px;font-size:40px}
+.card{background:var(--white);border:var(--b) solid var(--tinta);border-radius:36px;box-shadow:var(--sombra);
+  box-sizing:border-box;overflow:hidden}
+.prod{display:flex;align-items:center;justify-content:center}
+.prod img{max-width:88%;max-height:84%;object-fit:contain}
+.foto{background:var(--tinta);border:var(--b) solid var(--tinta);border-radius:28px;box-shadow:var(--sombra);overflow:hidden;box-sizing:border-box}
+.foto img{width:100%;height:100%;object-fit:cover;display:block}
+.titulo{font-weight:900;letter-spacing:-.035em;line-height:.95}
+.contorno{font-weight:900;letter-spacing:-.03em;line-height:.92;-webkit-text-stroke:12px var(--tinta);
+  paint-order:stroke fill;filter:drop-shadow(10px 10px 0 var(--tinta))}
+.q{color:var(--magenta)}
+/* Etiqueta de preço */
+.etiqueta{background:var(--brand-yellow);border:var(--b) solid var(--tinta);box-shadow:var(--sombra);
+  border-radius:18px 60px 60px 18px;padding:22px 44px 22px 70px;font-weight:900;font-size:72px;letter-spacing:-.03em;
+  white-space:nowrap;line-height:1;box-sizing:border-box}
+.etiqueta:before{content:"";position:absolute;left:24px;top:50%;width:22px;height:22px;margin-top:-11px;border-radius:50%;
+  background:var(--white);border:6px solid var(--tinta)}
+.etiqueta small{display:block;font-size:26px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;margin-bottom:8px}
+.num{font-weight:900;font-size:34px;letter-spacing:.1em}
+/* Legenda queimada: caixa preta, palavra falada em amarelo */
+#legenda{left:90px;right:90px;top:1372px;height:200px;display:flex;align-items:center;justify-content:center;z-index:50}
+#legenda .caixa{background:var(--tinta);color:var(--white);border-radius:26px;padding:20px 34px;max-width:900px;box-sizing:border-box;
+  font-weight:800;font-size:54px;line-height:1.16;text-align:center;letter-spacing:-.01em;border:5px solid var(--white)}
+#legenda .w{opacity:.55} #legenda .w.dita{opacity:1} #legenda .w.agora{color:var(--brand-yellow);opacity:1}
+/* Rodapé fixo */
+#rodape{left:90px;right:90px;top:1588px;height:52px;display:flex;align-items:center;justify-content:space-between;z-index:50}
+#assin{font-size:30px;padding:10px 24px;box-shadow:6px 6px 0 var(--tinta);border-width:5px}
+#aviso{font-size:22px;font-weight:700;color:var(--tinta);background:rgba(255,255,255,.88);border-radius:999px;padding:9px 18px;
+  border:3px solid var(--tinta)}
+/* confete discreto */
+.conf{position:absolute;width:22px;height:22px;border:4px solid var(--tinta);box-sizing:border-box}
+</style></head><body>
+
+<!-- 1. HOOK -->
+<section id="c1" class="cena amarelo" data-ini="0" data-fim="13.3">
+  <div class="abs pilula" data-in="0.15" style="left:90px;top:190px;background:var(--magenta);color:var(--white)">Review pessoal</div>
+  <div id="hookTitulo" class="abs titulo" data-in="0.6" data-out="6.55" style="left:90px;top:300px;width:900px;font-size:122px">
+    Tênis de <span style="background:var(--white);border:8px solid var(--tinta);border-radius:22px;padding:0 14px;box-shadow:10px 10px 0 var(--tinta);display:inline-block;margin:10px 0">R$&nbsp;1.200</span> vale a pena<span class="q">?</span></div>
+  <div id="contador" class="abs" data-in="6.82" style="left:90px;top:300px;width:900px">
+    <div class="contorno" style="font-size:250px;color:var(--magenta)"><span id="km">0</span>+</div>
+    <div class="abs pilula" style="left:0;top:270px;font-size:52px;background:var(--royal-blue);color:var(--white)">km de corrida em 2026</div>
+  </div>
+  <div id="flashes" class="abs" style="left:90px;top:760px;width:900px;height:600px"></div>
+</section>
+
+<!-- 2. CONTEXTO -->
+<section id="c2" class="cena azul" data-ini="13.3" data-fim="19.62">
+  <div class="abs" style="left:90px;top:200px;width:900px;display:flex;gap:22px;flex-wrap:wrap">
+    <div class="pilula" data-in="14.22" style="font-size:50px;background:var(--brand-yellow)">4 tênis</div>
+    <div class="pilula" data-in="14.6" style="font-size:50px">400+ km</div>
+    <div class="pilula" data-in="16.74" style="font-size:50px;background:var(--magenta);color:var(--white)">1 favorito</div>
+  </div>
+  <div class="abs card prod" data-in="14.35" data-r="-2" style="left:90px;top:440px;width:430px;height:400px"><img src="assets/evo-sl-rio.png"></div>
+  <div class="abs card prod" data-in="14.5" data-r="2" style="left:560px;top:440px;width:430px;height:400px"><img src="assets/evo-sl-preto.png"></div>
+  <div class="abs card prod" data-in="14.65" data-r="2" style="left:90px;top:880px;width:430px;height:400px"><img src="assets/corre-5.png"></div>
+  <div class="abs card prod" data-in="14.8" data-r="-2" style="left:560px;top:880px;width:430px;height:400px"><img src="assets/nimbus-27-coral.png"></div>
+</section>
+
+<!-- 3. ADIDAS EVO SL RIO (sem foto dela com esta cor) -->
+<section id="c3" class="cena magenta" data-ini="19.62" data-fim="33.0">
+  <div class="abs num" data-in="19.8" style="left:90px;top:196px;color:var(--white)">01 / 04</div>
+  <div class="abs titulo" data-in="20.95" style="left:90px;top:250px;font-size:104px;color:var(--white);-webkit-text-stroke:0">Adidas<br>EVO SL</div>
+  <div class="abs pilula" data-in="22.8" style="left:90px;top:490px;font-size:38px;background:var(--brand-yellow)">Edição Maratona do Rio</div>
+  <div class="abs card prod" data-in="20.1" data-r="-2" style="left:90px;top:600px;width:900px;height:430px"><img src="assets/evo-sl-rio.png"></div>
+  <div class="abs etiqueta" data-in="21.4" data-r="-4" style="left:540px;top:262px">
+    <small>Preço de referência</small>R$ 1.199,99</div>
+  <div class="abs pilula" data-in="26.84" style="left:90px;top:1090px;font-size:44px">Espuma Lightstrike Pro</div>
+  <div class="abs pilula" data-in="29.46" style="left:90px;top:1200px;font-size:44px;background:var(--royal-blue);color:var(--white)">Leveza e velocidade</div>
+</section>
+
+<!-- 4. ADIDAS EVO SL PRETO (foto dela com o preto) -->
+<section id="c4" class="cena amarelo" data-ini="33.0" data-fim="45.2">
+  <div class="abs num" data-in="33.2" style="left:90px;top:196px">02 / 04</div>
+  <div class="abs titulo" data-in="34.7" style="left:90px;top:250px;font-size:104px">Adidas<br>EVO SL</div>
+  <div class="abs pilula" data-in="35.8" style="left:90px;top:478px;font-size:38px;background:var(--tinta);color:var(--white);border-color:var(--tinta)">Versão preta</div>
+  <div class="abs etiqueta" data-in="36.1" data-r="-4" style="left:530px;top:330px;background:var(--white)">
+    <small>Preço de referência</small>R$ 1.199,99</div>
+  <div class="abs card prod" data-in="33.4" data-r="2" style="left:90px;top:600px;width:900px;height:400px"><img src="assets/evo-sl-preto.png"></div>
+  <div class="abs foto" data-in="35.2" data-r="-3" style="left:90px;top:1010px;width:300px;height:340px"><img src="assets/foto-evo-sl-preto.jpg" style="object-position:50% 62%"></div>
+  <div class="abs pilula" data-in="38.52" style="left:430px;top:1050px;font-size:34px">Lightstrike Pro</div>
+  <div class="abs pilula" data-in="39.6" style="left:430px;top:1140px;font-size:34px;background:var(--royal-blue);color:var(--white)">Versátil e de desempenho</div>
+  <div class="abs card" data-in="41.7" style="left:430px;top:1232px;width:560px;padding:16px 24px;font-weight:800;font-size:30px;line-height:1.15;border-width:7px;box-shadow:9px 9px 0 var(--tinta);border-radius:24px;background:var(--magenta);color:var(--white)">Pra mim, não se destacou em conforto</div>
+</section>
+
+<!-- 5. OLYMPIKUS CORRE 5 (foto dela com o Corre 5) -->
+<section id="c5" class="cena azul" data-ini="45.2" data-fim="59.1">
+  <div class="abs num" data-in="45.4" style="left:90px;top:196px;color:var(--white)">03 / 04</div>
+  <div class="abs titulo" data-in="48.5" style="left:90px;top:250px;font-size:104px;color:var(--white)">Olympikus<br>Corre 5</div>
+  <div class="abs pilula" data-in="50.4" style="left:90px;top:478px;font-size:38px;background:var(--brand-yellow)">Tênis brasileiro</div>
+  <div class="abs etiqueta" data-in="51.7" data-r="-4" style="left:560px;top:330px">
+    <small>Preço de referência</small>R$ 599,99</div>
+  <div class="abs card prod" data-in="48.3" data-r="-2" style="left:90px;top:600px;width:900px;height:400px"><img src="assets/corre-5.png"></div>
+  <div class="abs foto" data-in="49.3" data-r="3" style="left:90px;top:1010px;width:300px;height:340px"><img src="assets/foto-corre-5.jpg" style="object-position:50% 60%"></div>
+  <div class="abs pilula" data-in="52.84" style="left:430px;top:1050px;font-size:34px;background:var(--magenta);color:var(--white)">Cerca de metade do preço</div>
+  <div class="abs pilula" data-in="54.0" style="left:430px;top:1140px;font-size:34px">Espuma PY-VA</div>
+  <div class="abs pilula" data-in="56.2" style="left:430px;top:1230px;font-size:34px;background:var(--brand-yellow)">Conforto e custo-benefício</div>
+</section>
+
+<!-- 6. ASICS GEL-NIMBUS 27 CORAL (foto dela com o coral) -->
+<section id="c6" class="cena magenta" data-ini="59.1" data-fim="71.95">
+  <div class="abs num" data-in="59.3" style="left:90px;top:196px;color:var(--white)">04 / 04</div>
+  <div class="abs titulo" data-in="59.8" style="left:90px;top:250px;font-size:92px;color:var(--white)">ASICS<br>GEL-NIMBUS 27</div>
+  <div class="abs pilula" data-in="60.8" style="left:90px;top:500px;font-size:38px;background:var(--brand-yellow)">Coral</div>
+  <div class="abs etiqueta" data-in="61.5" data-r="-4" style="left:400px;top:470px;padding:14px 34px 14px 64px;font-size:58px">
+    <small>Preço de referência</small>R$ 1.199,99</div>
+  <div class="abs card prod" data-in="60.1" data-r="2" style="left:90px;top:660px;width:900px;height:330px"><img src="assets/nimbus-27-coral.png"></div>
+  <div class="abs foto" data-in="60.6" data-r="-3" style="left:90px;top:1010px;width:300px;height:340px"><img src="assets/foto-nimbus-27.jpg" style="object-position:50% 62%"></div>
+  <div class="abs pilula" data-in="62.3" style="left:430px;top:1050px;font-size:34px">PureGEL</div>
+  <div class="abs pilula" data-in="62.7" style="left:430px;top:1140px;font-size:34px">FF BLAST PLUS ECO</div>
+  <div class="abs pilula" data-in="63.56" style="left:430px;top:1230px;font-size:34px;background:var(--royal-blue);color:var(--white)">Amortecimento e conforto</div>
+</section>
+
+<!-- 7. COMPARATIVO DE PREÇOS -->
+<section id="c7" class="cena papel" data-ini="71.95" data-fim="81.95">
+  <div class="abs pilula" data-in="72.1" style="left:90px;top:196px;font-size:40px;background:var(--brand-yellow)">Preço de referência</div>
+  <div id="barras" class="abs" style="left:90px;top:330px;width:900px"></div>
+  <div class="abs card" data-in="78.8" data-r="-2" style="left:90px;top:1120px;width:900px;padding:30px 40px;background:var(--magenta);color:var(--white)">
+    <div class="titulo" style="font-size:76px">Mais caro não garante adaptação</div></div>
+</section>
+
+<!-- 8. REVELAÇÃO -->
+<section id="c8" class="cena azul" data-ini="81.95" data-fim="91.05">
+  <div class="abs pilula" data-in="82.3" style="left:90px;top:196px;font-size:44px;background:var(--brand-yellow)">Meus favoritos de 2026</div>
+  <div id="conf" class="abs" style="left:0;top:0;width:1080px;height:1400px"></div>
+  <div class="abs" data-in="83.45" style="left:90px;top:330px;width:900px;height:500px">
+    <div class="abs card prod" style="left:0;top:0;width:900px;height:500px;border-color:var(--tinta);box-shadow:16px 16px 0 var(--brand-yellow)"><img src="assets/nimbus-27-coral.png" style="max-height:62%;margin-top:40px"></div>
+    <div class="abs contorno" style="left:36px;top:22px;font-size:120px;color:var(--magenta)">1º</div>
+    <div class="abs titulo" style="left:220px;top:52px;font-size:58px">ASICS GEL-NIMBUS 27</div>
+    <div class="abs pilula" data-in="85.5" style="left:36px;top:400px;font-size:36px">Pelo conforto</div>
+  </div>
+  <div class="abs" data-in="87.2" style="left:90px;top:880px;width:900px;height:430px">
+    <div class="abs card prod" style="left:0;top:0;width:900px;height:430px"><img src="assets/corre-5.png" style="max-height:56%;margin-top:40px"></div>
+    <div class="abs contorno" style="left:36px;top:22px;font-size:110px;color:var(--royal-blue)">2º</div>
+    <div class="abs titulo" style="left:220px;top:48px;font-size:58px">Olympikus Corre 5</div>
+    <div class="abs pilula" data-in="89.54" style="left:36px;top:330px;font-size:36px;background:var(--magenta);color:var(--white)">Melhor custo-benefício</div>
+  </div>
+</section>
+
+<!-- 9. FECHAMENTO -->
+<section id="c9" class="cena amarelo" data-ini="91.05" data-fim="100.0">
+  <div class="abs titulo" data-in="92.1" style="left:90px;top:300px;width:900px;font-size:118px">O melhor tênis é o que funciona para <span style="color:var(--magenta)">você</span>.</div>
+  <div class="abs pilula" data-in="93.66" data-r="-3" style="left:90px;top:900px;font-size:44px;background:var(--royal-blue);color:var(--white)">Não precisa ser o mais caro</div>
+  <div class="abs pilula" data-in="96.84" data-r="2" style="left:90px;top:1020px;font-size:44px">Faz sentido pro seu corpo</div>
+</section>
+
+<!-- 10. CTA -->
+<section id="c10" class="cena magenta" data-ini="100.0" data-fim="999">
+  <div class="abs card" data-in="101.0" data-r="-2" style="left:90px;top:260px;width:900px;padding:44px 48px">
+    <div class="titulo" style="font-size:100px">Qual foi o seu favorito de <span style="color:var(--royal-blue)">2026</span><span class="q">?</span></div></div>
+  <div class="abs card prod" data-in="101.4" style="left:90px;top:820px;width:420px;height:230px"><img src="assets/evo-sl-rio.png"></div>
+  <div class="abs card prod" data-in="101.55" style="left:570px;top:820px;width:420px;height:230px"><img src="assets/evo-sl-preto.png"></div>
+  <div class="abs card prod" data-in="101.7" style="left:90px;top:1090px;width:420px;height:230px"><img src="assets/corre-5.png"></div>
+  <div class="abs card prod" data-in="101.85" style="left:570px;top:1090px;width:420px;height:230px"><img src="assets/nimbus-27-coral.png"></div>
+</section>
+
+<!-- CAPA (só no render da capa) -->
+<section id="capa" class="cena amarelo">
+  <div class="abs pilula" style="left:90px;top:190px;background:var(--magenta);color:var(--white)">Review pessoal</div>
+  <div class="abs titulo" style="left:90px;top:300px;width:900px;font-size:122px">
+    Tênis de <span style="background:var(--white);border:8px solid var(--tinta);border-radius:22px;padding:0 14px;box-shadow:10px 10px 0 var(--tinta);display:inline-block;margin:10px 0">R$&nbsp;1.200</span> vale a pena<span class="q">?</span></div>
+  <div class="abs foto" style="left:600px;top:810px;width:390px;height:500px;transform:rotate(3deg)"><img src="assets/foto-evo-sl-preto.jpg" style="object-position:50% 40%"></div>
+  <div class="abs card prod" style="left:90px;top:820px;width:470px;height:230px;transform:rotate(-2deg)"><img src="assets/evo-sl-rio.png"></div>
+  <div class="abs card prod" style="left:90px;top:1080px;width:470px;height:230px;transform:rotate(1deg)"><img src="assets/nimbus-27-coral.png"></div>
+  <div class="abs card prod" style="left:120px;top:1350px;width:400px;height:200px;transform:rotate(-1deg)"><img src="assets/evo-sl-preto.png"></div>
+  <div class="abs card prod" style="left:560px;top:1350px;width:400px;height:200px;transform:rotate(2deg)"><img src="assets/corre-5.png"></div>
+  <div class="abs pilula" style="left:90px;top:700px;font-size:44px;background:var(--royal-blue);color:var(--white)">4 tênis · 400+ km</div>
+</section>
+
+<div id="legenda" class="abs"></div>
+<div id="rodape" class="abs">
+  <div id="assin" class="pilula">@taciana_serafim</div>
+  <div id="aviso">Preços de referência, sem descontos promocionais</div>
+</div>
+
+<script src="legendas.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const out3 = x => 1 - Math.pow(1 - x, 3);
+// pop-in com leve overshoot (escala uniforme, nunca deforma produto ou rosto)
+const back = x => { const c = 1.25; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+const POP = 0.42;
+
+// Hook: flashes das três fotos dela correndo
+const FOTOS = ['foto-corre-5.jpg', 'foto-nimbus-27.jpg', 'foto-evo-sl-preto.jpg'];
+$('flashes').innerHTML = [0, 1, 2].map(i =>
+  `<div class="abs foto fl" style="left:${[20, 300, 580][i]}px;top:${[30, 0, 40][i]}px;width:300px;height:450px" data-r="${[-5, 2, 6][i]}"><img src="assets/${FOTOS[i]}" style="object-position:50% 45%"></div>`).join('');
+
+// Comparativo: barras de preço
+const PRECOS = [
+  ['evo-sl-rio.png', 'EVO SL Rio', 1199.99], ['evo-sl-preto.png', 'EVO SL preto', 1199.99],
+  ['nimbus-27-coral.png', 'GEL-NIMBUS 27', 1199.99], ['corre-5.png', 'Corre 5', 599.99]];
+$('barras').innerHTML = PRECOS.map(([img, nome, v], i) => `
+  <div class="abs" data-in="${72.5 + i * 0.35}" style="left:0;top:${i * 190}px;width:900px;height:170px">
+    <div class="abs card prod" style="left:0;top:0;width:220px;height:150px;border-width:7px;box-shadow:8px 8px 0 var(--tinta);border-radius:24px"><img src="assets/${img}"></div>
+    <div class="abs titulo" style="left:250px;top:2px;font-size:34px;font-weight:800">${nome}</div>
+    <div class="abs barra" data-v="${v}" data-t="${72.6 + i * 0.35}" style="left:250px;top:50px;height:86px;width:0;background:${i === 3 ? 'var(--brand-yellow)' : 'var(--royal-blue)'};border:7px solid var(--tinta);border-radius:0 18px 18px 0;box-shadow:8px 8px 0 var(--tinta);box-sizing:border-box"></div>
+    <div class="abs titulo valor" style="top:66px;font-size:46px;white-space:nowrap">R$ ${v.toFixed(2).replace('.', ',').replace(/^(\d)(\d{3})/, '$1.$2')}</div>
+  </div>`).join('');
+
+// Confete discreto na revelação
+$('conf').innerHTML = Array.from({ length: 22 }, (_, i) => {
+  const cor = ['var(--brand-yellow)', 'var(--magenta)', 'var(--white)'][i % 3];
+  return `<div class="conf" data-i="${i}" style="background:${cor};border-radius:${i % 2 ? '50%' : '4px'}"></div>`;
+}).join('');
+const rnd = s => { const x = Math.sin(s * 99.13) * 43758.5453; return x - Math.floor(x); };
+
+// Legenda
+const LEG = window.LEGENDAS || [];
+function legenda(t) {
+  const b = LEG.find(l => t >= l.ini && t < l.fim);
+  const el = $('legenda');
+  if (!b) { el.innerHTML = ''; el._b = null; return; }
+  if (el._b !== b) {
+    el.innerHTML = '<div class="caixa">' + b.palavras.map(p => `<span class="w">${p.w}</span>`).join(' ') + '</div>';
+    el._b = b;
+  }
+  const ws = el.querySelectorAll('.w');
+  b.palavras.forEach((p, i) => {
+    ws[i].className = 'w' + (t >= p.ini ? (t < p.fim + 0.05 && (i === b.palavras.length - 1 || t < b.palavras[i + 1].ini) ? ' dita agora' : ' dita') : '');
+  });
+  const k = clamp((t - b.ini) / 0.18);
+  el.firstChild.style.transform = `scale(${0.92 + 0.08 * back(k)})`;
+  el.firstChild.style.opacity = clamp(k * 2);
+}
+
+function pop(el, t) {
+  const tin = parseFloat(el.dataset.in), r = parseFloat(el.dataset.r || 0);
+  const k = clamp((t - tin) / POP);
+  let s = k <= 0 ? 0 : back(k), o = clamp((t - tin) / 0.12);
+  if (el.dataset.out) { const ko = clamp((t - parseFloat(el.dataset.out)) / 0.25); o *= 1 - ko; s *= 1 - 0.15 * out3(ko); }
+  el.style.opacity = o;
+  el.style.transform = `rotate(${r}deg) scale(${Math.max(0, s)})`;
+}
+
+function setTime(t) {
+  document.querySelectorAll('.cena').forEach(c => {
+    if (c.id === 'capa') { c.style.visibility = 'hidden'; return; }
+    const ini = parseFloat(c.dataset.ini), fim = parseFloat(c.dataset.fim);
+    const vis = t >= ini && t < fim + 0.4;
+    c.style.visibility = vis ? 'visible' : 'hidden';
+    // entrada: painel sobe de baixo, cobrindo a cena anterior
+    const k = out3(clamp((t - ini) / 0.4));
+    c.style.clipPath = ini > 0 ? `inset(${(1 - k) * 100}% 0 0 0)` : 'none';
+    c.style.zIndex = Math.round(ini);
+  });
+  document.querySelectorAll('[data-in]').forEach(el => pop(el, t));
+
+  // hook: fotos piscam em sequência e ficam
+  document.querySelectorAll('.fl').forEach((el, i) => {
+    const tin = 1.0 + i * 0.75;
+    const k = clamp((t - tin) / POP);
+    const r = parseFloat(el.dataset.r);
+    // depois das três, uma de cada vez fica em destaque (flash)
+    const ciclo = t > 3.5 ? Math.floor((t - 3.5) / 0.9) % 3 : -1;
+    const destaque = ciclo === i ? 1.06 : 1;
+    el.style.opacity = clamp((t - tin) / 0.1);
+    el.style.transform = `rotate(${r}deg) scale(${k <= 0 ? 0 : back(k) * destaque})`;
+    el.style.zIndex = ciclo === i ? 5 : i;
+    el.style.filter = (ciclo >= 0 && ciclo !== i) ? 'brightness(.8)' : 'none';
+  });
+  // contador de km
+  $('km').textContent = Math.round(400 * out3(clamp((t - 6.9) / 1.6)));
+
+  // barras
+  document.querySelectorAll('.barra').forEach(b => {
+    const k = out3(clamp((t - parseFloat(b.dataset.t)) / 0.9));
+    const w = 360 * parseFloat(b.dataset.v) / 1199.99 * k;
+    b.style.width = w + 'px';
+    const val = b.parentNode.querySelector('.valor');
+    val.style.left = (250 + w + 22) + 'px';
+    val.style.opacity = clamp((t - parseFloat(b.dataset.t) - 0.5) / 0.3);
+  });
+
+  // confete: uma rajada curta e discreta no 1º lugar
+  document.querySelectorAll('.conf').forEach(c => {
+    const i = +c.dataset.i, t0 = 83.5 + rnd(i) * 0.3, d = t - t0;
+    if (d < 0 || d > 2.6) { c.style.opacity = 0; return; }
+    const ang = -Math.PI / 2 + (rnd(i + 7) - 0.5) * 2.4, v = 520 + rnd(i + 3) * 380;
+    const x = 540 + Math.cos(ang) * v * d, y = 420 + Math.sin(ang) * v * d + 560 * d * d;
+    c.style.opacity = clamp((2.6 - d) / 0.6);
+    c.style.transform = `translate(${x}px,${y}px) rotate(${d * 360 * (rnd(i) > .5 ? 1 : -1)}deg)`;
+  });
+
+  // aviso de preço só nas cenas com preço
+  $('aviso').style.opacity = (t >= 19.9 && t < 91.0) ? 1 : 0;
+  legenda(t);
+}
+
+function setCapa() {
+  document.querySelectorAll('.cena').forEach(c => { c.style.visibility = c.id === 'capa' ? 'visible' : 'hidden'; c.style.clipPath = 'none'; });
+  $('legenda').innerHTML = '';
+  $('aviso').style.opacity = 0;
+  $('capa').style.zIndex = 999;
+  $('rodape').style.top = '1600px'; $('rodape').style.zIndex = 1000;
+}
+window.setTime = setTime; window.setCapa = setCapa;
+if (!window.__RENDER__) { const t0 = performance.now(); const loop = () => { setTime((performance.now() - t0) / 1000); requestAnimationFrame(loop); }; loop(); }
+</script>
+</body></html>
