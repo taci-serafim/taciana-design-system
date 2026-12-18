@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Só 30% dos CMOs viram o retorno esperado da IA · 9:16</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap">
+<link rel="stylesheet" href="../../tokens/tokens.css">
+<style>
+/* Peça: 1080x1920, 30 fps, 6 s. Tokens em tokens/tokens.css (brand-yellow, magenta, royal-blue, ink). */
+:root{--b:8px;--shadow:14px}
+*{box-sizing:border-box}
+html,body{margin:0;background:#000}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--brand-yellow);
+  font-family:var(--font);color:var(--ink);padding:96px 80px 84px;display:flex;flex-direction:column;
+  transform-origin:0 0}
+.anim{opacity:0;will-change:transform,opacity}
+/* selos em pílula */
+.pills{display:flex;gap:20px;align-items:center}
+.pill{border:var(--b) solid var(--ink);border-radius:999px;padding:14px 32px;font-weight:800;font-size:32px;
+  letter-spacing:.08em;text-transform:uppercase;box-shadow:6px 6px 0 var(--ink);white-space:nowrap}
+.pill.blue{background:var(--royal-blue);color:#fff}
+.pill.pink{background:var(--magenta);color:#fff}
+.pill.white{background:#fff;text-transform:none;letter-spacing:.02em}
+h1{font-size:98px;line-height:.98;font-weight:900;letter-spacing:-.035em;margin:56px 0 48px}
+h1 .hl{background:var(--ink);color:var(--brand-yellow);padding:0 14px;border-radius:12px;
+  -webkit-box-decoration-break:clone;box-decoration-break:clone}
+/* cards com borda grossa e sombra dura deslocada */
+.card{background:#fff;border:var(--b) solid var(--ink);border-radius:36px;padding:36px 48px 44px}
+.card.main{box-shadow:var(--shadow) var(--shadow) 0 var(--magenta), calc(var(--shadow) + 0px) calc(var(--shadow) + 0px) 0 var(--b) var(--ink)}
+.card.second{margin-top:52px;background:var(--royal-blue);color:#fff;box-shadow:var(--shadow) var(--shadow) 0 var(--ink);
+  display:flex;align-items:center;gap:40px;padding:36px 44px}
+.num{font-size:360px;line-height:.86;font-weight:900;letter-spacing:-.06em;color:var(--royal-blue);
+  font-variant-numeric:tabular-nums;text-align:center;margin:8px 0 6px;-webkit-text-stroke:6px var(--ink);
+  paint-order:stroke fill;text-shadow:12px 12px 0 var(--magenta)}
+.num small{font-size:.62em;letter-spacing:-.04em}
+.cap{font-size:44px;font-weight:700;line-height:1.15;text-align:center;margin-top:18px}
+.cap b{color:var(--magenta);font-weight:900}
+.dots{display:flex;justify-content:center;gap:16px;margin-top:30px}
+.dot{width:62px;height:62px;border-radius:50%;border:6px solid var(--ink);background:#fff}
+.sq-wrap{display:grid;grid-template-columns:repeat(3,62px);gap:12px;flex:none}
+.sq{width:62px;height:62px;border:6px solid var(--ink);border-radius:12px;background:#fff}
+.second .big{font-size:120px;font-weight:900;line-height:.9;letter-spacing:-.04em;white-space:nowrap}
+.second .big span{color:var(--brand-yellow)}
+.second p{margin:10px 0 0;font-size:36px;line-height:1.2;font-weight:600}
+footer{margin-top:auto;display:flex;flex-direction:column;gap:26px}
+.fonte{font-size:27px;line-height:1.35;font-weight:600;border-top:6px solid var(--ink);padding-top:22px}
+.assin{display:flex;justify-content:space-between;align-items:center}
+.ast{font-size:64px;font-weight:900;color:var(--magenta);-webkit-text-stroke:3px var(--ink)}
+</style>
+</head>
+<body>
+<div id="stage">
+  <div class="pills">
+    <div class="pill blue anim" id="p1">Pesquisa Gartner</div>
+    <div class="pill pink anim" id="p2">Dez 2026</div>
+  </div>
+
+  <h1 class="anim" id="title">Só <span class="hl">30% dos CMOs</span> viram o retorno esperado da IA</h1>
+
+  <div class="card main anim" id="card1">
+    <div class="num"><span id="count">0</span><small>%</small></div>
+    <div class="dots" id="dots"></div>
+    <div class="cap">dos CMOs tiveram o retorno<br>que <b>esperavam</b> da IA</div>
+  </div>
+
+  <div class="card second anim" id="card2">
+    <div class="sq-wrap" id="sqs"></div>
+    <div>
+      <div class="big"><span id="count2">0</span> de 9</div>
+      <p>frentes de IA, em média, ainda em exploração ou implantação parcial</p>
+    </div>
+  </div>
+
+  <footer class="anim" id="foot">
+    <div class="fonte">Fonte: Gartner, pesquisa com 408 líderes seniores de marketing, jul a ago de 2026. Divulgada em 15/12/2026.</div>
+    <div class="assin">
+      <div class="pill white">@taciana_serafim</div>
+      <div class="ast">✱ ✱ ✱</div>
+    </div>
+  </footer>
+</div>
+
+<script>
+// Linha do tempo determinística: render(t) desenha o quadro no segundo t.
+// O render.mjs chama window.render(t) quadro a quadro; no navegador a peça toca em loop.
+const DUR = 6, FPS = 30;
+const C = {magenta:'var(--magenta)', blue:'var(--royal-blue)', yellow:'var(--brand-yellow)'};
+
+// cubic-bezier(0.22,1,0.36,1), o --ease dos tokens
+function bezier(x1,y1,x2,y2){
+  const cx=3*x1,bx=3*(x2-x1)-cx,ax=1-cx-bx,cy=3*y1,by=3*(y2-y1)-cy,ay=1-cy-by;
+  const X=t=>((ax*t+bx)*t+cx)*t, Y=t=>((ay*t+by)*t+cy)*t, dX=t=>(3*ax*t+2*bx)*t+cx;
+  return x=>{ if(x<=0)return 0; if(x>=1)return 1; let t=x; for(let i=0;i<8;i++){t-=(X(t)-x)/(dX(t)||1e-6);} return Y(Math.min(1,Math.max(0,t))); };
+}
+const ease = bezier(0.22,1,0.36,1);
+const prog = (t,a,b)=>Math.min(1,Math.max(0,(t-a)/(b-a)));
+
+const dots = document.getElementById('dots');
+for(let i=0;i<10;i++){const d=document.createElement('div');d.className='dot';dots.appendChild(d);}
+const sqs = document.getElementById('sqs');
+for(let i=0;i<9;i++){const s=document.createElement('div');s.className='sq';sqs.appendChild(s);}
+
+const $ = id=>document.getElementById(id);
+// entrada: fade + subida (24px nos tokens; usamos 48px no 9:16 por ser 2x a escala de referência)
+function enter(el,t,a,dur=0.7,dist=48){
+  const p=ease(prog(t,a,a+dur));
+  el.style.opacity=p; el.style.transform=`translateY(${(1-p)*dist}px)`;
+}
+function pop(el,t,a,dur=0.6){
+  const p=ease(prog(t,a,a+dur));
+  el.style.opacity=Math.min(1,p*1.6); el.style.transform=`translateY(${(1-p)*60}px) scale(${0.9+0.1*p})`;
+}
+
+window.render = function(t){
+  enter($('p1'),t,0.05); enter($('p2'),t,0.2);
+  enter($('title'),t,0.35,0.8);
+  pop($('card1'),t,0.9,0.7);
+  // número contando 0 → 30
+  const n = Math.round(30*ease(prog(t,1.1,2.5)));
+  $('count').textContent = n;
+  // 3 em cada 10 acendem
+  [...dots.children].forEach((d,i)=>{
+    const on = i<3 && t >= 2.3 + i*0.18;
+    d.style.background = on ? 'var(--magenta)' : '#fff';
+    const k = i<3 ? ease(prog(t,2.3+i*0.18,2.3+i*0.18+0.35)) : 1;
+    d.style.transform = i<3 && on ? `scale(${1.25-0.25*k})` : 'none';
+  });
+  pop($('card2'),t,3.0,0.7);
+  const m = Math.round(7*ease(prog(t,3.3,4.3)));
+  $('count2').textContent = m;
+  [...sqs.children].forEach((s,i)=>{
+    s.style.background = i < m ? 'var(--brand-yellow)' : '#fff';
+  });
+  enter($('foot'),t,3.9,0.7,32);
+  // respiro final: leve pulso no número
+  const pulse = t>4.8 ? 1+0.03*Math.sin((t-4.8)*Math.PI*1.6) : 1;
+  $('count').parentElement.style.transform = `scale(${pulse})`;
+};
+
+// ajusta a peça à janela quando aberta no navegador
+function fit(){ if(window.__RENDER__) return;
+  const s=Math.min(innerWidth/1080, innerHeight/1920); $('stage').style.transform=`scale(${s})`; }
+addEventListener('resize',fit); fit();
+
+if(!window.__RENDER__){
+  let t0=null;
+  const loop=ts=>{ if(t0===null)t0=ts; const t=((ts-t0)/1000)%(DUR+1); render(Math.min(t,DUR)); requestAnimationFrame(loop); };
+  requestAnimationFrame(loop);
+} else { render(0); }
+</script>
+</body>
+</html>
