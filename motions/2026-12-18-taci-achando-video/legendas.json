@@ -1,0 +1,1018 @@
+[
+ {
+  "ini": 1.15,
+  "fim": 1.86,
+  "palavras": [
+   {
+    "w": "Se",
+    "ini": 1.15,
+    "k": null
+   },
+   {
+    "w": "você",
+    "ini": 1.26,
+    "k": null
+   },
+   {
+    "w": "trabalha",
+    "ini": 1.56,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 1.88,
+  "fim": 2.92,
+  "palavras": [
+   {
+    "w": "com",
+    "ini": 1.88,
+    "k": null
+   },
+   {
+    "w": "marketing",
+    "ini": 2.1,
+    "k": "m"
+   },
+   {
+    "w": "e",
+    "ini": 2.62,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 2.94,
+  "fim": 3.66,
+  "palavras": [
+   {
+    "w": "está",
+    "ini": 2.94,
+    "k": null
+   },
+   {
+    "w": "esperando",
+    "ini": 3.14,
+    "k": null
+   },
+   {
+    "w": "a",
+    "ini": 3.48,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 3.68,
+  "fim": 4.52,
+  "palavras": [
+   {
+    "w": "vaga",
+    "ini": 3.68,
+    "k": "y"
+   },
+   {
+    "w": "perfeita",
+    "ini": 3.96,
+    "k": "y"
+   }
+  ]
+ },
+ {
+  "ini": 4.54,
+  "fim": 5.54,
+  "palavras": [
+   {
+    "w": "aparecer",
+    "ini": 4.54,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 5.56,
+  "fim": 6.02,
+  "palavras": [
+   {
+    "w": "eu",
+    "ini": 5.56,
+    "k": null
+   },
+   {
+    "w": "tenho",
+    "ini": 5.62,
+    "k": null
+   },
+   {
+    "w": "uma",
+    "ini": 5.78,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 6.04,
+  "fim": 6.34,
+  "palavras": [
+   {
+    "w": "notícia",
+    "ini": 6.04,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 6.36,
+  "fim": 7.74,
+  "palavras": [
+   {
+    "w": "desconfortável",
+    "ini": 6.36,
+    "k": "m"
+   }
+  ]
+ },
+ {
+  "ini": 7.76,
+  "fim": 8.96,
+  "palavras": [
+   {
+    "w": "Ela",
+    "ini": 7.76,
+    "k": null
+   },
+   {
+    "w": "não",
+    "ini": 7.98,
+    "k": null
+   },
+   {
+    "w": "vem",
+    "ini": 8.4,
+    "k": "y"
+   }
+  ]
+ },
+ {
+  "ini": 8.98,
+  "fim": 9.86,
+  "palavras": [
+   {
+    "w": "Eu",
+    "ini": 8.98,
+    "k": null
+   },
+   {
+    "w": "mapeei",
+    "ini": 9.2,
+    "k": null
+   },
+   {
+    "w": "mais",
+    "ini": 9.56,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 9.88,
+  "fim": 10.7,
+  "palavras": [
+   {
+    "w": "de",
+    "ini": 9.88,
+    "k": null
+   },
+   {
+    "w": "100",
+    "ini": 10.08,
+    "k": "y"
+   },
+   {
+    "w": "vagas",
+    "ini": 10.32,
+    "k": "y"
+   }
+  ]
+ },
+ {
+  "ini": 10.72,
+  "fim": 11.88,
+  "palavras": [
+   {
+    "w": "de",
+    "ini": 10.72,
+    "k": null
+   },
+   {
+    "w": "CRO",
+    "ini": 11.0,
+    "k": "m"
+   }
+  ]
+ },
+ {
+  "ini": 11.9,
+  "fim": 12.86,
+  "palavras": [
+   {
+    "w": "Growth",
+    "ini": 11.9,
+    "k": "m"
+   }
+  ]
+ },
+ {
+  "ini": 12.92,
+  "fim": 14.18,
+  "palavras": [
+   {
+    "w": "SEO",
+    "ini": 12.92,
+    "k": "m"
+   },
+   {
+    "w": "e",
+    "ini": 13.26,
+    "k": null
+   },
+   {
+    "w": "Produto",
+    "ini": 13.72,
+    "k": "m"
+   }
+  ]
+ },
+ {
+  "ini": 14.2,
+  "fim": 14.8,
+  "palavras": [
+   {
+    "w": "nas",
+    "ini": 14.2,
+    "k": null
+   },
+   {
+    "w": "últimas",
+    "ini": 14.4,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 14.82,
+  "fim": 15.52,
+  "palavras": [
+   {
+    "w": "semanas",
+    "ini": 14.82,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 15.54,
+  "fim": 15.98,
+  "palavras": [
+   {
+    "w": "E",
+    "ini": 15.54,
+    "k": null
+   },
+   {
+    "w": "o",
+    "ini": 15.62,
+    "k": null
+   },
+   {
+    "w": "padrão",
+    "ini": 15.8,
+    "k": "y"
+   }
+  ]
+ },
+ {
+  "ini": 16.0,
+  "fim": 16.92,
+  "palavras": [
+   {
+    "w": "é",
+    "ini": 16.0,
+    "k": null
+   },
+   {
+    "w": "claro",
+    "ini": 16.22,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 16.94,
+  "fim": 17.8,
+  "palavras": [
+   {
+    "w": "As",
+    "ini": 16.94,
+    "k": null
+   },
+   {
+    "w": "empresas",
+    "ini": 17.18,
+    "k": null
+   },
+   {
+    "w": "não",
+    "ini": 17.52,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 17.82,
+  "fim": 18.62,
+  "palavras": [
+   {
+    "w": "estão",
+    "ini": 17.82,
+    "k": null
+   },
+   {
+    "w": "procurando",
+    "ini": 18.04,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 18.64,
+  "fim": 19.36,
+  "palavras": [
+   {
+    "w": "quem",
+    "ini": 18.64,
+    "k": null
+   },
+   {
+    "w": "sabe",
+    "ini": 18.94,
+    "k": null
+   },
+   {
+    "w": "a",
+    "ini": 19.16,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 19.38,
+  "fim": 20.0,
+  "palavras": [
+   {
+    "w": "ferramenta",
+    "ini": 19.38,
+    "k": "m"
+   },
+   {
+    "w": "da",
+    "ini": 19.76,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 20.02,
+  "fim": 20.76,
+  "palavras": [
+   {
+    "w": "moda",
+    "ini": 20.02,
+    "k": "m"
+   }
+  ]
+ },
+ {
+  "ini": 20.78,
+  "fim": 21.52,
+  "palavras": [
+   {
+    "w": "Estão",
+    "ini": 20.78,
+    "k": null
+   },
+   {
+    "w": "procurando",
+    "ini": 21.0,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 21.54,
+  "fim": 22.0,
+  "palavras": [
+   {
+    "w": "quem",
+    "ini": 21.54,
+    "k": null
+   },
+   {
+    "w": "prova",
+    "ini": 21.78,
+    "k": "y"
+   }
+  ]
+ },
+ {
+  "ini": 22.02,
+  "fim": 23.12,
+  "palavras": [
+   {
+    "w": "resultado",
+    "ini": 22.02,
+    "k": "y"
+   }
+  ]
+ },
+ {
+  "ini": 23.3,
+  "fim": 24.04,
+  "palavras": [
+   {
+    "w": "Quem",
+    "ini": 23.3,
+    "k": null
+   },
+   {
+    "w": "mostra",
+    "ini": 23.46,
+    "k": null
+   },
+   {
+    "w": "um",
+    "ini": 23.84,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 24.06,
+  "fim": 24.82,
+  "palavras": [
+   {
+    "w": "teste",
+    "ini": 24.06,
+    "k": "m"
+   }
+  ]
+ },
+ {
+  "ini": 24.84,
+  "fim": 25.72,
+  "palavras": [
+   {
+    "w": "um",
+    "ini": 24.84,
+    "k": null
+   },
+   {
+    "w": "número",
+    "ini": 25.0,
+    "k": "y"
+   }
+  ]
+ },
+ {
+  "ini": 25.74,
+  "fim": 26.22,
+  "palavras": [
+   {
+    "w": "um",
+    "ini": 25.74,
+    "k": null
+   },
+   {
+    "w": "antes",
+    "ini": 25.86,
+    "k": "m"
+   },
+   {
+    "w": "e",
+    "ini": 26.06,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 26.24,
+  "fim": 26.64,
+  "palavras": [
+   {
+    "w": "depois",
+    "ini": 26.24,
+    "k": "m"
+   }
+  ]
+ },
+ {
+  "ini": 26.66,
+  "fim": 28.32,
+  "palavras": [
+   {
+    "w": "Currículo",
+    "ini": 26.66,
+    "k": "m"
+   },
+   {
+    "w": "bonito",
+    "ini": 27.62,
+    "k": "m"
+   }
+  ]
+ },
+ {
+  "ini": 28.34,
+  "fim": 29.5,
+  "palavras": [
+   {
+    "w": "qualquer",
+    "ini": 28.34,
+    "k": null
+   },
+   {
+    "w": "um",
+    "ini": 28.56,
+    "k": null
+   },
+   {
+    "w": "monta",
+    "ini": 28.72,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 29.52,
+  "fim": 30.18,
+  "palavras": [
+   {
+    "w": "Portfólio",
+    "ini": 29.52,
+    "k": "y"
+   },
+   {
+    "w": "com",
+    "ini": 30.0,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 30.2,
+  "fim": 31.2,
+  "palavras": [
+   {
+    "w": "evidência",
+    "ini": 30.2,
+    "k": "y"
+   },
+   {
+    "w": "quase",
+    "ini": 31.0,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 31.22,
+  "fim": 32.34,
+  "palavras": [
+   {
+    "w": "ninguém",
+    "ini": 31.22,
+    "k": "m"
+   },
+   {
+    "w": "tem",
+    "ini": 31.58,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 32.36,
+  "fim": 33.68,
+  "palavras": [
+   {
+    "w": "Então",
+    "ini": 32.36,
+    "k": null
+   },
+   {
+    "w": "faz",
+    "ini": 32.54,
+    "k": null
+   },
+   {
+    "w": "assim",
+    "ini": 32.74,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 33.7,
+  "fim": 34.12,
+  "palavras": [
+   {
+    "w": "Escolhe",
+    "ini": 33.7,
+    "k": null
+   },
+   {
+    "w": "um",
+    "ini": 33.9,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 34.14,
+  "fim": 34.88,
+  "palavras": [
+   {
+    "w": "projeto",
+    "ini": 34.14,
+    "k": "y"
+   }
+  ]
+ },
+ {
+  "ini": 34.9,
+  "fim": 35.24,
+  "palavras": [
+   {
+    "w": "rode",
+    "ini": 34.9,
+    "k": null
+   },
+   {
+    "w": "um",
+    "ini": 35.02,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 35.26,
+  "fim": 35.82,
+  "palavras": [
+   {
+    "w": "experimento",
+    "ini": 35.26,
+    "k": "m"
+   }
+  ]
+ },
+ {
+  "ini": 35.84,
+  "fim": 36.7,
+  "palavras": [
+   {
+    "w": "pequeno",
+    "ini": 35.84,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 36.72,
+  "fim": 37.26,
+  "palavras": [
+   {
+    "w": "publique",
+    "ini": 36.72,
+    "k": "m"
+   },
+   {
+    "w": "o",
+    "ini": 36.98,
+    "k": null
+   },
+   {
+    "w": "que",
+    "ini": 37.08,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 37.28,
+  "fim": 38.22,
+  "palavras": [
+   {
+    "w": "aprendeu",
+    "ini": 37.28,
+    "k": null
+   },
+   {
+    "w": "e",
+    "ini": 37.74,
+    "k": null
+   },
+   {
+    "w": "marque",
+    "ini": 37.98,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 38.24,
+  "fim": 38.84,
+  "palavras": [
+   {
+    "w": "um",
+    "ini": 38.24,
+    "k": null
+   },
+   {
+    "w": "café",
+    "ini": 38.5,
+    "k": "y"
+   },
+   {
+    "w": "com",
+    "ini": 38.64,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 38.86,
+  "fim": 40.04,
+  "palavras": [
+   {
+    "w": "alguém",
+    "ini": 38.86,
+    "k": null
+   },
+   {
+    "w": "da",
+    "ini": 39.08,
+    "k": null
+   },
+   {
+    "w": "área",
+    "ini": 39.36,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 40.06,
+  "fim": 41.06,
+  "palavras": [
+   {
+    "w": "Um",
+    "ini": 40.06,
+    "k": null
+   },
+   {
+    "w": "projeto",
+    "ini": 40.24,
+    "k": "y"
+   }
+  ]
+ },
+ {
+  "ini": 41.08,
+  "fim": 41.6,
+  "palavras": [
+   {
+    "w": "um",
+    "ini": 41.08,
+    "k": null
+   },
+   {
+    "w": "post",
+    "ini": 41.14,
+    "k": "m"
+   },
+   {
+    "w": "e",
+    "ini": 41.44,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 41.62,
+  "fim": 42.56,
+  "palavras": [
+   {
+    "w": "um",
+    "ini": 41.62,
+    "k": null
+   },
+   {
+    "w": "café",
+    "ini": 41.86,
+    "k": "y"
+   }
+  ]
+ },
+ {
+  "ini": 42.62,
+  "fim": 43.32,
+  "palavras": [
+   {
+    "w": "É",
+    "ini": 42.62,
+    "k": null
+   },
+   {
+    "w": "assim",
+    "ini": 42.8,
+    "k": null
+   },
+   {
+    "w": "que",
+    "ini": 43.06,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 43.34,
+  "fim": 43.94,
+  "palavras": [
+   {
+    "w": "carreira",
+    "ini": 43.34,
+    "k": "m"
+   },
+   {
+    "w": "se",
+    "ini": 43.56,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 43.96,
+  "fim": 45.78,
+  "palavras": [
+   {
+    "w": "constrói",
+    "ini": 43.96,
+    "k": null
+   },
+   {
+    "w": "em",
+    "ini": 44.16,
+    "k": null
+   },
+   {
+    "w": "2027",
+    "ini": 44.34,
+    "k": "y"
+   }
+  ]
+ },
+ {
+  "ini": 45.86,
+  "fim": 46.76,
+  "palavras": [
+   {
+    "w": "Medindo",
+    "ini": 45.86,
+    "k": "y"
+   }
+  ]
+ },
+ {
+  "ini": 46.78,
+  "fim": 47.66,
+  "palavras": [
+   {
+    "w": "mostrando",
+    "ini": 46.78,
+    "k": "m"
+   },
+   {
+    "w": "e",
+    "ini": 47.14,
+    "k": null
+   },
+   {
+    "w": "se",
+    "ini": 47.4,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 47.68,
+  "fim": 48.68,
+  "palavras": [
+   {
+    "w": "conectando",
+    "ini": 47.68,
+    "k": "y"
+   }
+  ]
+ },
+ {
+  "ini": 48.7,
+  "fim": 49.46,
+  "palavras": [
+   {
+    "w": "Me",
+    "ini": 48.7,
+    "k": null
+   },
+   {
+    "w": "segue",
+    "ini": 48.88,
+    "k": "y"
+   },
+   {
+    "w": "para",
+    "ini": 49.08,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 49.48,
+  "fim": 50.6,
+  "palavras": [
+   {
+    "w": "CRO",
+    "ini": 49.48,
+    "k": "m"
+   }
+  ]
+ },
+ {
+  "ini": 50.62,
+  "fim": 51.36,
+  "palavras": [
+   {
+    "w": "Marketing",
+    "ini": 50.62,
+    "k": "m"
+   },
+   {
+    "w": "e",
+    "ini": 50.98,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 51.38,
+  "fim": 51.94,
+  "palavras": [
+   {
+    "w": "Carreira",
+    "ini": 51.38,
+    "k": "m"
+   },
+   {
+    "w": "com",
+    "ini": 51.74,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 51.96,
+  "fim": 52.58,
+  "palavras": [
+   {
+    "w": "Número",
+    "ini": 51.96,
+    "k": "y"
+   }
+  ]
+ },
+ {
+  "ini": 52.6,
+  "fim": 53.72,
+  "palavras": [
+   {
+    "w": "Sem",
+    "ini": 52.6,
+    "k": null
+   },
+   {
+    "w": "achismo",
+    "ini": 52.7,
+    "k": "y"
+   }
+  ]
+ }
+]
