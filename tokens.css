@@ -1,0 +1,8 @@
+:root{
+  --ink:#12101C; --paper:#F7F6F2; --white:#FFFFFF;
+  --pink:#E0007A; --purple:#6C26DC; --orange:#FF6900;
+  --teal:#009696; --yellow:#FFC400; --grey:#696973; --dark:#141026;
+  --font:"Inter",system-ui,sans-serif;
+  --ease:cubic-bezier(0.22,1,0.36,1);
+}
+:root{--brand-yellow:#FFDC42;--magenta:#FF4698;--royal-blue:#1447E6}
