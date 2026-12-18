@@ -13,7 +13,7 @@ Narração original dela (`assets/narracao.m4a`, 104 s), sem voz sintética e se
 |---|---|
 | 0 a 13 s | Hook "Tênis de R$ 1.200 vale a pena?", flashes das fotos, contador 400+ km |
 | 13 a 19,6 s | Contexto: 4 tênis, 400+ km, 1 favorito, produtos 2x2 |
-| 19,6 a 33 s | Adidas EVO SL edição Rio, R$ 1.199,99, Lightstrike Pro (sem foto dela, não há foto com esse tênis) |
+| 19,6 a 33 s | Adidas EVO SL edição Rio, R$ 1.199,99, Lightstrike Pro, foto dela com o roxo/coral |
 | 33 a 45 s | Adidas EVO SL preto, R$ 1.199,99, foto dela com o preto |
 | 45 a 59 s | Olympikus Corre 5, R$ 599,99, PY-VA, foto dela com o Corre 5 |
 | 59 a 72 s | ASICS GEL-NIMBUS 27 coral, R$ 1.199,99, PureGEL e FF BLAST PLUS ECO, foto dela com o coral |
@@ -23,6 +23,15 @@ Narração original dela (`assets/narracao.m4a`, 104 s), sem voz sintética e se
 | 100 s ao fim | CTA: Qual foi o seu favorito de 2026? |
 
 Aviso "Preços de referência, sem descontos promocionais" no rodapé enquanto há preço na tela.
+
+## Stickers de reação
+Recortes do rosto dela com contorno branco, sem corpo, feitos das fotos reais (`assets/sticker-*.png`). Nenhuma expressão foi gerada ou alterada: cada sticker usa a expressão que já estava na foto.
+- Sorriso, na abertura: foto com o EVO SL preto
+- Surpresa, no preço do Corre 5: foto com o Nimbus 27 (boca aberta)
+- Reflexão, no comparativo: foto com o EVO SL Rio
+- Comemoração, no ranking: foto com o Corre 5 (risada)
+
+`segmenta_fotos.py` gera a máscara da pessoa (rembg, modelo u2net_human_seg, local) e `recorta_stickers.py` corta cabeça e cabelo e aplica o contorno.
 
 ## Arquivos
 - `index.html` peça inteira controlada por `setTime(t)`; `setCapa()` para a capa. Usa `tokens/tokens.css`.
