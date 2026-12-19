@@ -1,6 +1,6 @@
 # Kit da última corrida de 2026, 9:16
 
-Vídeo vertical da Taciana abrindo o kit da 24ª e última corrida do ano (Track&Field Run Series, Parque Villa-Lobos), com motion do Taci Achando?. Assinatura @taci_achando. Render: `renders/kit-ultima-corrida-9x16.mp4`, 1080x1920, 30 fps, H.264 + AAC, 134,6 s. O MP4 (mais de 100 MB) passa do limite de 100 MB do GitHub e fica fora do repositório: está nos arquivos do projeto, em `motions/2026-12-19-kit-ultima-corrida/`. Capa: `renders/kit-ultima-corrida-9x16-capa.png`.
+Vídeo vertical da Taciana abrindo o kit da 24ª e última corrida do ano (Track&Field Run Series, Parque Villa-Lobos), com motion do Taci Achando?. Assinatura @taci_achando. Render: `renders/kit-ultima-corrida-9x16.mp4`, 1080x1920, 30 fps, H.264 + AAC, 136,2 s. O MP4 (mais de 100 MB) passa do limite de 100 MB do GitHub e fica fora do repositório: está nos arquivos do projeto, em `motions/2026-12-19-kit-ultima-corrida/`. Capa: `renders/kit-ultima-corrida-9x16-capa.png`.
 
 ## Estrutura
 | Tempo | Cena | O que acontece |
@@ -12,8 +12,9 @@ Vídeo vertical da Taciana abrindo o kit da 24ª e última corrida do ano (Track
 | 69 a 87 s | 03 POR QUE EU CORRI | B-roll 2x, perder peso, cuidar da ansiedade, 2026 |
 | 87 a 89 s | Cartão | "Um conselho pra você", painel azul royal, 1,6 s |
 | 89 a 118 s | 04 CONSELHO | No rosto: lesão, cuidado para não se lesionar, saúde mental em 2027, sua turma, vai doer no bolso |
-| 118 a 129 s | Conclusão | Áudio enviado pela Taciana (`conclusao.m4a`): me segue e comenta sua última corrida do ano e a de 2027. Painel amarelo com a foto dela, pílulas sincronizadas com a fala |
-| 129 a 134,6 s | Fechamento | "Vamos nos ver no próximo ano" e cartão final amarelo com a selfie dela na largada (recorte do b1), Me segue para mais |
+| 118 a 122 s | Fechamento | "Vamos nos ver no próximo ano... vou dar mais dicas também" |
+| 122 a 133,6 s | Conclusão | Áudio enviado pela Taciana (`conclusao.m4a`): me segue e comenta sua última corrida do ano e a de 2027. Painel amarelo com a foto dela, pílulas sincronizadas com a fala |
+| 133,6 a 136,2 s | Cartão final | Selfie dela na largada (recorte do b1), Me segue para mais |
 
 Fala dela sempre em 1,1x a 1,3x com o tom original (atempo). Áudio normalizado para -14 LUFS.
 

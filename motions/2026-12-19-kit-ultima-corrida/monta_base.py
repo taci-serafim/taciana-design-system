@@ -58,10 +58,10 @@ EDL = [
     ("conselho", 303.02, 310.30, 1.15, "fala"),    # fica a dica pra 2027, saúde mental
     ("conselho", 314.60, 319.85, 1.15, "fala"),    # busca a sua turma...
     ("conselho", 320.00, 323.78, 1.15, "fala"),    # vai doer o seu bolso
-    ("conclusao",  0.55,  11.95, 1.00, "painel", "conclusao.m4a"),  # áudio enviado: me segue e comenta
     ("fechamento", 335.10, 340.05, 1.10, "fala"),  # Vamos nos ver no próximo ano... mais dicas
+    ("conclusao",  0.55,  11.95, 1.00, "painel", "conclusao.m4a"),  # áudio enviado: me segue e comenta, depois de "vou dar mais dicas"
 ]
-CAUDA = 1.0  # segura o último quadro no cartão final
+CAUDA = 2.6  # cartão final Me segue, depois do áudio da conclusão
 
 # B-roll 2x: (arquivo, início no arquivo) em sequência até cobrir a cena
 BROLL = {
@@ -127,7 +127,7 @@ cenas = {}
 for c in clips:
     s = cenas.setdefault(c["cena"], {"ini": c["ini"], "fim": c["fim"]})
     s["fim"] = c["fim"]
-cenas["fechamento"]["fim"] = round(TOTAL, 3)
+cenas[clips[-1]["cena"]]["fim"] = round(TOTAL, 3)
 
 # B-roll 2x
 for cena, fontes in BROLL.items():
@@ -219,7 +219,7 @@ for j, b in enumerate(blocos):
                      "palavras": [{"w": x["w"], "ini": round(x["ini"], 3), "k": x["k"]} for x in b]})
 
 json.dump(legendas, open(os.path.join(D, "legendas.json"), "w"), ensure_ascii=False, indent=1)
-json.dump({"fps": FPS, "total": round(TOTAL, 3), "cenas": cenas,
+json.dump({"fps": FPS, "total": round(TOTAL, 3), "final": clips[-1]["fim"], "cenas": cenas,
            "clipes": [{k: v for k, v in c.items() if k != "arquivo"} for c in clips]},
           open(os.path.join(D, "timeline.json"), "w"), ensure_ascii=False, indent=1)
 

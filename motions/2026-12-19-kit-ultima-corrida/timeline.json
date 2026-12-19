@@ -1,6 +1,7 @@
 {
  "fps": 30,
- "total": 134.604,
+ "total": 136.204,
+ "final": 133.604,
  "cenas": {
   "intro": {
    "ini": 0.0,
@@ -34,13 +35,13 @@
    "ini": 88.783,
    "fim": 117.704
   },
-  "conclusao": {
-   "ini": 117.704,
-   "fim": 129.104
-  },
   "fechamento": {
-   "ini": 129.104,
-   "fim": 134.604
+   "ini": 117.704,
+   "fim": 122.204
+  },
+  "conclusao": {
+   "ini": 122.204,
+   "fim": 136.204
   }
  },
  "clipes": [
@@ -305,24 +306,24 @@
    "rotulo": null
   },
   {
-   "cena": "conclusao",
-   "src_ini": 0.55,
-   "src_fim": 11.95,
-   "vel": 1.0,
-   "tipo": "painel",
-   "ini": 117.704,
-   "fim": 129.104,
-   "rotulo": "conclusao.m4a"
-  },
-  {
    "cena": "fechamento",
    "src_ini": 335.1,
    "src_fim": 340.05,
    "vel": 1.1,
    "tipo": "fala",
-   "ini": 129.104,
-   "fim": 133.604,
+   "ini": 117.704,
+   "fim": 122.204,
    "rotulo": null
+  },
+  {
+   "cena": "conclusao",
+   "src_ini": 0.55,
+   "src_fim": 11.95,
+   "vel": 1.0,
+   "tipo": "painel",
+   "ini": 122.204,
+   "fim": 133.604,
+   "rotulo": "conclusao.m4a"
   }
  ]
 }

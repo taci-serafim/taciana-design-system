@@ -2224,7 +2224,7 @@
  },
  {
   "ini": 117.356,
-  "fim": 117.834,
+  "fim": 117.739,
   "cena": "conselho",
   "palavras": [
    {
@@ -2235,152 +2235,174 @@
   ]
  },
  {
-  "ini": 117.854,
-  "fim": 118.894,
-  "cena": "conclusao",
+  "ini": 117.759,
+  "fim": 118.375,
+  "cena": "fechamento",
   "palavras": [
    {
-    "w": "Quero",
-    "ini": 117.854,
+    "w": "Vamos",
+    "ini": 117.759,
+    "k": null
+   },
+   {
+    "w": "nos",
+    "ini": 117.959,
     "k": null
    },
    {
     "w": "ver",
-    "ini": 118.454,
+    "ini": 118.231,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 118.395,
+  "fim": 118.993,
+  "cena": "fechamento",
+  "palavras": [
+   {
+    "w": "no",
+    "ini": 118.395,
+    "k": null
+   },
+   {
+    "w": "próximo",
+    "ini": 118.595,
+    "k": "y"
+   },
+   {
+    "w": "ano",
+    "ini": 118.795,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 119.013,
+  "fim": 119.739,
+  "cena": "fechamento",
+  "palavras": [
+   {
+    "w": "com",
+    "ini": 119.013,
+    "k": null
+   },
+   {
+    "w": "muitas",
+    "ini": 119.231,
+    "k": null
+   },
+   {
+    "w": "outras",
+    "ini": 119.486,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 119.759,
+  "fim": 120.666,
+  "cena": "fechamento",
+  "palavras": [
+   {
+    "w": "corridas",
+    "ini": 119.759,
+    "k": "m"
+   }
+  ]
+ },
+ {
+  "ini": 120.686,
+  "fim": 121.12,
+  "cena": "fechamento",
+  "palavras": [
+   {
+    "w": "Eu",
+    "ini": 120.686,
+    "k": null
+   },
+   {
+    "w": "vou",
+    "ini": 120.777,
+    "k": null
+   },
+   {
+    "w": "dar",
+    "ini": 120.959,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 121.14,
+  "fim": 122.334,
+  "cena": "fechamento",
+  "palavras": [
+   {
+    "w": "mais",
+    "ini": 121.14,
+    "k": null
+   },
+   {
+    "w": "dicas",
+    "ini": 121.395,
+    "k": "m"
+   },
+   {
+    "w": "também",
+    "ini": 121.722,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 122.354,
+  "fim": 123.394,
+  "cena": "conclusao",
+  "palavras": [
+   {
+    "w": "Quero",
+    "ini": 122.354,
+    "k": null
+   },
+   {
+    "w": "ver",
+    "ini": 122.954,
     "k": null
    },
    {
     "w": "todo",
-    "ini": 118.734,
+    "ini": 123.234,
     "k": null
    }
   ]
  },
  {
-  "ini": 118.914,
-  "fim": 120.154,
-  "cena": "conclusao",
-  "palavras": [
-   {
-    "w": "mundo",
-    "ini": 118.914,
-    "k": null
-   },
-   {
-    "w": "me",
-    "ini": 119.174,
-    "k": null
-   },
-   {
-    "w": "seguindo",
-    "ini": 119.474,
-    "k": "m"
-   }
-  ]
- },
- {
-  "ini": 120.174,
-  "fim": 120.994,
-  "cena": "conclusao",
-  "palavras": [
-   {
-    "w": "e",
-    "ini": 120.174,
-    "k": null
-   },
-   {
-    "w": "comentando",
-    "ini": 120.454,
-    "k": "m"
-   }
-  ]
- },
- {
-  "ini": 121.014,
-  "fim": 121.894,
-  "cena": "conclusao",
-  "palavras": [
-   {
-    "w": "também",
-    "ini": 121.014,
-    "k": null
-   },
-   {
-    "w": "aqui",
-    "ini": 121.374,
-    "k": null
-   },
-   {
-    "w": "no",
-    "ini": 121.694,
-    "k": null
-   }
-  ]
- },
- {
-  "ini": 121.914,
-  "fim": 123.374,
-  "cena": "conclusao",
-  "palavras": [
-   {
-    "w": "vídeo",
-    "ini": 121.914,
-    "k": null
-   },
-   {
-    "w": "qual",
-    "ini": 122.434,
-    "k": null
-   },
-   {
-    "w": "foi",
-    "ini": 122.934,
-    "k": null
-   }
-  ]
- },
- {
-  "ini": 123.394,
-  "fim": 123.794,
-  "cena": "conclusao",
-  "palavras": [
-   {
-    "w": "sua",
-    "ini": 123.394,
-    "k": null
-   },
-   {
-    "w": "última",
-    "ini": 123.394,
-    "k": "m"
-   }
-  ]
- },
- {
-  "ini": 123.814,
+  "ini": 123.414,
   "fim": 124.654,
   "cena": "conclusao",
   "palavras": [
    {
-    "w": "corrida",
-    "ini": 123.814,
+    "w": "mundo",
+    "ini": 123.414,
     "k": null
    },
    {
-    "w": "no",
-    "ini": 124.254,
+    "w": "me",
+    "ini": 123.674,
     "k": null
    },
    {
-    "w": "ano",
-    "ini": 124.474,
-    "k": null
+    "w": "seguindo",
+    "ini": 123.974,
+    "k": "m"
    }
   ]
  },
  {
   "ini": 124.674,
-  "fim": 125.414,
+  "fim": 125.494,
   "cena": "conclusao",
   "palavras": [
    {
@@ -2389,209 +2411,187 @@
     "k": null
    },
    {
-    "w": "qual",
-    "ini": 125.034,
+    "w": "comentando",
+    "ini": 124.954,
+    "k": "m"
+   }
+  ]
+ },
+ {
+  "ini": 125.514,
+  "fim": 126.394,
+  "cena": "conclusao",
+  "palavras": [
+   {
+    "w": "também",
+    "ini": 125.514,
     "k": null
    },
    {
-    "w": "a",
-    "ini": 125.194,
+    "w": "aqui",
+    "ini": 125.874,
+    "k": null
+   },
+   {
+    "w": "no",
+    "ini": 126.194,
     "k": null
    }
   ]
  },
  {
-  "ini": 125.434,
-  "fim": 126.214,
+  "ini": 126.414,
+  "fim": 127.874,
+  "cena": "conclusao",
+  "palavras": [
+   {
+    "w": "vídeo",
+    "ini": 126.414,
+    "k": null
+   },
+   {
+    "w": "qual",
+    "ini": 126.934,
+    "k": null
+   },
+   {
+    "w": "foi",
+    "ini": 127.434,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 127.894,
+  "fim": 128.294,
+  "cena": "conclusao",
+  "palavras": [
+   {
+    "w": "sua",
+    "ini": 127.894,
+    "k": null
+   },
+   {
+    "w": "última",
+    "ini": 127.894,
+    "k": "m"
+   }
+  ]
+ },
+ {
+  "ini": 128.314,
+  "fim": 129.154,
   "cena": "conclusao",
   "palavras": [
    {
     "w": "corrida",
-    "ini": 125.434,
+    "ini": 128.314,
+    "k": null
+   },
+   {
+    "w": "no",
+    "ini": 128.754,
+    "k": null
+   },
+   {
+    "w": "ano",
+    "ini": 128.974,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 129.174,
+  "fim": 129.914,
+  "cena": "conclusao",
+  "palavras": [
+   {
+    "w": "e",
+    "ini": 129.174,
+    "k": null
+   },
+   {
+    "w": "qual",
+    "ini": 129.534,
+    "k": null
+   },
+   {
+    "w": "a",
+    "ini": 129.694,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 129.934,
+  "fim": 130.714,
+  "cena": "conclusao",
+  "palavras": [
+   {
+    "w": "corrida",
+    "ini": 129.934,
     "k": null
    },
    {
     "w": "que",
-    "ini": 125.714,
+    "ini": 130.214,
     "k": null
    },
    {
     "w": "você",
-    "ini": 125.914,
+    "ini": 130.414,
     "k": null
    }
   ]
  },
  {
-  "ini": 126.234,
-  "fim": 127.474,
+  "ini": 130.734,
+  "fim": 131.974,
   "cena": "conclusao",
   "palavras": [
    {
     "w": "pretende",
-    "ini": 126.234,
+    "ini": 130.734,
     "k": "m"
    },
    {
     "w": "fazer",
-    "ini": 127.034,
+    "ini": 131.534,
     "k": null
    }
   ]
  },
  {
-  "ini": 127.494,
-  "fim": 128.094,
+  "ini": 131.994,
+  "fim": 132.594,
   "cena": "conclusao",
   "palavras": [
    {
     "w": "no",
-    "ini": 127.494,
+    "ini": 131.994,
     "k": null
    },
    {
     "w": "ano",
-    "ini": 127.674,
+    "ini": 132.174,
     "k": null
    },
    {
     "w": "de",
-    "ini": 127.814,
+    "ini": 132.314,
     "k": null
    }
   ]
  },
  {
-  "ini": 128.114,
-  "fim": 129.139,
+  "ini": 132.614,
+  "fim": 133.864,
   "cena": "conclusao",
   "palavras": [
    {
     "w": "2027",
-    "ini": 128.114,
+    "ini": 132.614,
     "k": "y"
-   }
-  ]
- },
- {
-  "ini": 129.159,
-  "fim": 129.775,
-  "cena": "fechamento",
-  "palavras": [
-   {
-    "w": "Vamos",
-    "ini": 129.159,
-    "k": null
-   },
-   {
-    "w": "nos",
-    "ini": 129.359,
-    "k": null
-   },
-   {
-    "w": "ver",
-    "ini": 129.631,
-    "k": null
-   }
-  ]
- },
- {
-  "ini": 129.795,
-  "fim": 130.393,
-  "cena": "fechamento",
-  "palavras": [
-   {
-    "w": "no",
-    "ini": 129.795,
-    "k": null
-   },
-   {
-    "w": "próximo",
-    "ini": 129.995,
-    "k": "y"
-   },
-   {
-    "w": "ano",
-    "ini": 130.195,
-    "k": null
-   }
-  ]
- },
- {
-  "ini": 130.413,
-  "fim": 131.139,
-  "cena": "fechamento",
-  "palavras": [
-   {
-    "w": "com",
-    "ini": 130.413,
-    "k": null
-   },
-   {
-    "w": "muitas",
-    "ini": 130.631,
-    "k": null
-   },
-   {
-    "w": "outras",
-    "ini": 130.886,
-    "k": null
-   }
-  ]
- },
- {
-  "ini": 131.159,
-  "fim": 132.066,
-  "cena": "fechamento",
-  "palavras": [
-   {
-    "w": "corridas",
-    "ini": 131.159,
-    "k": "m"
-   }
-  ]
- },
- {
-  "ini": 132.086,
-  "fim": 132.52,
-  "cena": "fechamento",
-  "palavras": [
-   {
-    "w": "Eu",
-    "ini": 132.086,
-    "k": null
-   },
-   {
-    "w": "vou",
-    "ini": 132.177,
-    "k": null
-   },
-   {
-    "w": "dar",
-    "ini": 132.359,
-    "k": null
-   }
-  ]
- },
- {
-  "ini": 132.54,
-  "fim": 134.009,
-  "cena": "fechamento",
-  "palavras": [
-   {
-    "w": "mais",
-    "ini": 132.54,
-    "k": null
-   },
-   {
-    "w": "dicas",
-    "ini": 132.795,
-    "k": "m"
-   },
-   {
-    "w": "também",
-    "ini": 133.122,
-    "k": null
    }
   ]
  }

@@ -191,7 +191,7 @@ function monta(timeline,legendas){
   ];
   $('fx').innerHTML=MOM.map((m,i)=>`<div class="abs esc" id="m${i}" style="left:${m.x}px;top:${m.y}px;${m.s?`width:${m.s}px;height:${m.s}px`:''}${m.conta!==undefined?';width:1080px;text-align:center':''}">${
     m.svg?SVG[m.svg](C[m.cor]):m.conta!==undefined?`<div class="txt" style="font-size:380px;color:#FF4698;-webkit-text-stroke:20px #0B0B0B"><span id="conta${i}">0</span></div><div class="pilula am" style="font-size:60px;margin-top:10px">corridas em 2026</div>`:m.html}</div>`).join('');
-  TL.FINAL=quando('Eu',1,S.fechamento.ini+1);   // "Eu vou dar mais dicas": entra o cartão final
+  TL.FINAL=TL.final;   // cartão final entra quando termina o áudio da conclusão
   return {final:TL.FINAL};
 }
 
