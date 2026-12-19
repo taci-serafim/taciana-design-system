@@ -1,0 +1,268 @@
+[
+ {
+  "id": 0,
+  "seek": 0,
+  "start": 0.6999999999999995,
+  "end": 6.66,
+  "text": " Quero ver todo mundo me seguindo e comentando também aqui no vídeo qual foi a sua última",
+  "tokens": [
+   50364,
+   2326,
+   2032,
+   1306,
+   5149,
+   7968,
+   385,
+   8878,
+   10306,
+   308,
+   14541,
+   1806,
+   6274,
+   3871,
+   572,
+   8071,
+   4101,
+   6901,
+   257,
+   8233,
+   28118,
+   50716
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.27200330098470055,
+  "compression_ratio": 1.2615384615384615,
+  "no_speech_prob": 0.16590259969234467,
+  "words": [
+   {
+    "word": " Quero",
+    "start": 0.6999999999999995,
+    "end": 1.3,
+    "probability": 0.6996903568506241
+   },
+   {
+    "word": " ver",
+    "start": 1.3,
+    "end": 1.58,
+    "probability": 0.9871487021446228
+   },
+   {
+    "word": " todo",
+    "start": 1.58,
+    "end": 1.76,
+    "probability": 0.9905046820640564
+   },
+   {
+    "word": " mundo",
+    "start": 1.76,
+    "end": 2.02,
+    "probability": 0.9908532500267029
+   },
+   {
+    "word": " me",
+    "start": 2.02,
+    "end": 2.32,
+    "probability": 0.9915990829467773
+   },
+   {
+    "word": " seguindo",
+    "start": 2.32,
+    "end": 3.02,
+    "probability": 0.9958568513393402
+   },
+   {
+    "word": " e",
+    "start": 3.02,
+    "end": 3.3,
+    "probability": 0.9554475545883179
+   },
+   {
+    "word": " comentando",
+    "start": 3.3,
+    "end": 3.86,
+    "probability": 0.9925388395786285
+   },
+   {
+    "word": " também",
+    "start": 3.86,
+    "end": 4.22,
+    "probability": 0.8811832666397095
+   },
+   {
+    "word": " aqui",
+    "start": 4.22,
+    "end": 4.54,
+    "probability": 0.9447821974754333
+   },
+   {
+    "word": " no",
+    "start": 4.54,
+    "end": 4.76,
+    "probability": 0.9940409064292908
+   },
+   {
+    "word": " vídeo",
+    "start": 4.76,
+    "end": 5.28,
+    "probability": 0.9882224202156067
+   },
+   {
+    "word": " qual",
+    "start": 5.28,
+    "end": 5.78,
+    "probability": 0.7325984835624695
+   },
+   {
+    "word": " foi",
+    "start": 5.78,
+    "end": 6.04,
+    "probability": 0.9982138872146606
+   },
+   {
+    "word": " a",
+    "start": 6.04,
+    "end": 6.24,
+    "probability": 0.17555217444896698
+   },
+   {
+    "word": " sua",
+    "start": 6.24,
+    "end": 6.24,
+    "probability": 0.9800862073898315
+   },
+   {
+    "word": " última",
+    "start": 6.24,
+    "end": 6.66,
+    "probability": 0.9446908235549927
+   }
+  ]
+ },
+ {
+  "id": 1,
+  "seek": 0,
+  "start": 6.66,
+  "end": 11.76,
+  "text": " corrida no ano e qual a corrida que você pretende fazer no ano de 2027.",
+  "tokens": [
+   50716,
+   38576,
+   2887,
+   572,
+   19816,
+   308,
+   4101,
+   257,
+   38576,
+   2887,
+   631,
+   2723,
+   1162,
+   5445,
+   6736,
+   572,
+   19816,
+   368,
+   945,
+   10076,
+   13,
+   50968
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.27200330098470055,
+  "compression_ratio": 1.2615384615384615,
+  "no_speech_prob": 0.16590259969234467,
+  "words": [
+   {
+    "word": " corrida",
+    "start": 6.66,
+    "end": 7.1,
+    "probability": 0.9934007823467255
+   },
+   {
+    "word": " no",
+    "start": 7.1,
+    "end": 7.32,
+    "probability": 0.7720387578010559
+   },
+   {
+    "word": " ano",
+    "start": 7.32,
+    "end": 7.52,
+    "probability": 0.9989245533943176
+   },
+   {
+    "word": " e",
+    "start": 7.52,
+    "end": 7.88,
+    "probability": 0.8831644058227539
+   },
+   {
+    "word": " qual",
+    "start": 7.88,
+    "end": 8.04,
+    "probability": 0.9681639075279236
+   },
+   {
+    "word": " a",
+    "start": 8.04,
+    "end": 8.28,
+    "probability": 0.8190307021141052
+   },
+   {
+    "word": " corrida",
+    "start": 8.28,
+    "end": 8.56,
+    "probability": 0.9978274703025818
+   },
+   {
+    "word": " que",
+    "start": 8.56,
+    "end": 8.76,
+    "probability": 0.9916883111000061
+   },
+   {
+    "word": " você",
+    "start": 8.76,
+    "end": 9.08,
+    "probability": 0.9971740245819092
+   },
+   {
+    "word": " pretende",
+    "start": 9.08,
+    "end": 9.88,
+    "probability": 0.9948724806308746
+   },
+   {
+    "word": " fazer",
+    "start": 9.88,
+    "end": 10.34,
+    "probability": 0.9944827556610107
+   },
+   {
+    "word": " no",
+    "start": 10.34,
+    "end": 10.52,
+    "probability": 0.965748131275177
+   },
+   {
+    "word": " ano",
+    "start": 10.52,
+    "end": 10.66,
+    "probability": 0.9979189038276672
+   },
+   {
+    "word": " de",
+    "start": 10.66,
+    "end": 10.96,
+    "probability": 0.9887457489967346
+   },
+   {
+    "word": " 2027.",
+    "start": 10.96,
+    "end": 11.76,
+    "probability": 0.9554870128631592
+   }
+  ]
+ }
+]

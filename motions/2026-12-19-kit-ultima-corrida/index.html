@@ -39,7 +39,7 @@ body{width:1080px;height:1920px;overflow:hidden;position:relative;font-family:"I
 #itens .pilula{font-size:50px}
 
 /* PiP do rosto no B-roll: o vídeo entra pelo ffmpeg, aqui só o aro */
-#aro{left:52px;top:248px;width:316px;height:316px;border-radius:50%;border:12px solid var(--tinta);box-sizing:border-box;
+#aro{left:40px;top:240px;width:464px;height:464px;border-radius:50%;border:12px solid var(--tinta);box-sizing:border-box;
   box-shadow:12px 12px 0 var(--magenta)}
 
 /* Cartão final */
@@ -56,6 +56,25 @@ body{width:1080px;height:1920px;overflow:hidden;position:relative;font-family:"I
 </style></head><body>
 
 <div id="cena">
+  <!-- CARTÃO "UM CONSELHO PRA VOCÊ" (antes do conselho) -->
+  <div id="cartao" class="painel" style="background:var(--royal-blue);display:none">
+    <div class="faixa abs" id="ca-f1" style="top:300px"></div>
+    <div class="faixa abs" id="ca-f2" style="top:1470px;background:var(--magenta);color:var(--white)"></div>
+    <div class="abs pilula am" id="ca-n" style="left:50%;top:560px;font-size:52px">04</div>
+    <div class="abs palavra txt" id="ca-um" style="top:720px;font-size:118px;white-space:nowrap;color:var(--brand-yellow)">UM CONSELHO</div>
+    <div class="abs palavra txt" id="ca-pra" style="top:890px;font-size:190px;white-space:nowrap;color:var(--magenta)">PRA VOCÊ</div>
+    <div class="abs" id="ca-ast" style="left:840px;top:1120px;width:170px;height:170px"></div>
+  </div>
+  <!-- CONCLUSÃO: me segue e comenta (áudio enviado pela Taciana) -->
+  <div id="conclusao" class="painel" style="background:var(--brand-yellow);display:none">
+    <div class="faixa abs" id="co-f" style="top:240px;background:var(--royal-blue);color:var(--white);height:120px;font-size:54px"></div>
+    <div class="abs" id="co-foto" style="left:330px;top:390px;width:420px;height:420px;border-radius:50%;overflow:hidden;border:12px solid var(--tinta);box-shadow:16px 16px 0 var(--magenta);box-sizing:border-box;background:var(--tinta)">
+      <img src="assets/capa-foto.jpg" style="width:100%;height:100%;object-fit:cover;object-position:50% 18%;display:block;transform:scale(1.25);transform-origin:50% 22%"></div>
+    <div class="abs pilula mg" id="co-segue" style="left:50%;top:770px;font-size:60px">Me segue ✱</div>
+    <div class="abs pilula br" id="co-q1" style="left:60px;top:930px;font-size:56px;padding:26px 40px">Sua última corrida do ano<span style="color:var(--magenta)">?</span></div>
+    <div class="abs pilula az" id="co-q2" style="left:120px;top:1110px;font-size:56px;padding:26px 40px">Sua corrida de 2027<span style="color:var(--brand-yellow)">?</span></div>
+    <div class="abs txt" id="co-com" style="left:870px;top:1150px;font-size:200px;color:var(--magenta)">?</div>
+  </div>
   <!-- elementos de cena, montados pelo script -->
   <div id="fx"></div>
   <div id="aro" class="abs esc"></div>
@@ -108,7 +127,8 @@ const back=x=>{const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
 const inn=x=>x*x*x;
 const $=id=>document.getElementById(id);
 function faixa(el,txt,n=24){el.innerHTML=Array(n).fill(`<span>${txt}</span><span>✱</span>`).join('');}
-faixa($('ab-f1'),'TACI ACHANDO?');faixa($('ab-f2'),'TACI ACHANDO?');faixa($('fi-f'),'ME SEGUE');faixa($('cp-f'),'TACI ACHANDO?');
+faixa($('ab-f1'),'TACI ACHANDO?');faixa($('ab-f2'),'TACI ACHANDO?');faixa($('fi-f'),'ME SEGUE');faixa($('cp-f'),'TACI ACHANDO?');faixa($('ca-f1'),'TACI ACHANDO?');faixa($('ca-f2'),'CONSELHO');faixa($('co-f'),'COMENTA AQUI');
+$('ca-ast').innerHTML='';
 
 const SVG={
   asterisco:c=>`<svg viewBox="-60 -60 120 120" width="100%" height="100%"><g stroke="${C.ink}" stroke-width="10" stroke-linejoin="round">
@@ -149,13 +169,12 @@ function monta(timeline,legendas){
     {t:q('Parque'),dur:3.2,svg:'seta',cor:'yellow',x:850,y:1040,s:170,r:180,dx:60,dy:-60},
     {t:q('empolgada')-.2,dur:1.6,svg:'asterisco',cor:'magenta',x:900,y:1120,s:130},
     // ano (B-roll): número grande como prova
-    {t:q('24',1,S.ano.ini),dur:S.ano.fim-q('24',1,S.ano.ini)-.1,conta:24,x:0,y:560},
-    {t:q('24',1,S.ano.ini)+.3,dur:S.ano.fim-q('24',1,S.ano.ini)-.4,html:'<div class="rodape">Fonte: corridas da Taciana em 2026</div>',x:300,y:1290,r:0},
-    {t:q('três',1,S.ano.ini),dur:S.ano.fim-q('três',1,S.ano.ini)-.1,html:'<div class="pilula br" style="font-size:52px">Plano: <s style="text-decoration-thickness:8px;text-decoration-color:#FF4698">3 ou 4</s></div>',x:540,y:1140,r:-4},
+    {t:q('24',1,S.ano.ini),dur:S.ano.fim-q('24',1,S.ano.ini)-.1,conta:24,x:0,y:740},
+    {t:q('três',1,S.ano.ini),dur:S.ano.fim-q('três',1,S.ano.ini)-.1,html:'<div class="pilula br" style="font-size:52px">Plano: <s style="text-decoration-thickness:8px;text-decoration-color:#FF4698">3 ou 4</s></div>',x:560,y:580,r:-4},
     {t:q('marido'),dur:2.2,svg:'asterisco',cor:'yellow',x:880,y:300,s:140},
     // por que (B-roll)
-    {t:q('peso'),dur:S.porque.fim-q('peso')-.1,html:'<div class="pilula am" style="font-size:58px">Perder peso</div>',x:80,y:720,r:-4},
-    {t:q('ansiedade',1,S.porque.ini),dur:S.porque.fim-q('ansiedade',1,S.porque.ini)-.1,html:'<div class="pilula mg" style="font-size:58px">Cuidar da ansiedade</div>',x:200,y:880,r:3},
+    {t:q('peso'),dur:S.porque.fim-q('peso')-.1,html:'<div class="pilula am" style="font-size:58px">Perder peso</div>',x:80,y:770,r:-4},
+    {t:q('ansiedade',1,S.porque.ini),dur:S.porque.fim-q('ansiedade',1,S.porque.ini)-.1,html:'<div class="pilula mg" style="font-size:58px">Cuidar da ansiedade</div>',x:200,y:920,r:3},
     {t:q('2026',1,S.porque.ini),dur:S.porque.fim-q('2026',1,S.porque.ini)-.1,html:'<div class="txt" style="font-size:220px;color:#FFDC42">2026</div>',x:250,y:1060,r:-3},
     // conselho (no rosto)
     {t:q('machucando'),dur:3.6,html:'<div class="pilula br">Lesão desde setembro</div>',x:60,y:1110,r:-3},
@@ -171,13 +190,13 @@ function monta(timeline,legendas){
     {t:q('próximo',1,S.fechamento.ini),dur:2.2,html:'<div class="pilula am">Até 2027 ✱</div>',x:60,y:1110,r:-3},
   ];
   $('fx').innerHTML=MOM.map((m,i)=>`<div class="abs esc" id="m${i}" style="left:${m.x}px;top:${m.y}px;${m.s?`width:${m.s}px;height:${m.s}px`:''}${m.conta!==undefined?';width:1080px;text-align:center':''}">${
-    m.svg?SVG[m.svg](C[m.cor]):m.conta!==undefined?`<div class="txt" style="font-size:440px;color:#FF4698;-webkit-text-stroke:20px #0B0B0B"><span id="conta${i}">0</span></div><div class="pilula am" style="font-size:60px;margin-top:10px">corridas em 2026</div>`:m.html}</div>`).join('');
+    m.svg?SVG[m.svg](C[m.cor]):m.conta!==undefined?`<div class="txt" style="font-size:380px;color:#FF4698;-webkit-text-stroke:20px #0B0B0B"><span id="conta${i}">0</span></div><div class="pilula am" style="font-size:60px;margin-top:10px">corridas em 2026</div>`:m.html}</div>`).join('');
   TL.FINAL=quando('Eu',1,S.fechamento.ini+1);   // "Eu vou dar mais dicas": entra o cartão final
   return {final:TL.FINAL};
 }
 
 function cenaEm(t){for(const [k,v] of Object.entries(TL.cenas))if(t>=v.ini&&t<v.fim)return k;return 'fechamento';}
-const TAGS={intro:null,kit:['01','O KIT'],ultima:['01','O KIT'],ano:['02','MEU ANO'],porque:['03','POR QUE EU CORRI'],conselho:['04','CONSELHO'],fechamento:null};
+const TAGS={cartao:null,conclusao:null,intro:null,kit:['01','O KIT'],ultima:['01','O KIT'],ano:['02','MEU ANO'],porque:['03','POR QUE EU CORRI'],conselho:['04','CONSELHO'],fechamento:null};
 
 function setTime(t){
   const S=TL.cenas, cena=cenaEm(t);
@@ -196,6 +215,34 @@ function setTime(t){
     $('ab-sub').style.transform=`translateX(-50%) translateY(${(1-s)*60}px) rotate(-2deg)`;$('ab-sub').style.opacity=s;
     $('ab-ano').style.transform=`translateX(-50%) scale(${back(y)}) rotate(3deg)`;$('ab-ano').style.opacity=clamp(y*2);
   } else ab.style.display='none';
+
+  // cartão "um conselho pra você"
+  const ca=$('cartao'), C0=S.cartao;
+  if(t>=C0.ini&&t<C0.fim+.01){ca.style.display='block';const u=t-C0.ini,d=C0.fim-C0.ini;
+    const ent=out(p(u,0,.22)), sai=out(p(u,d-.28,d));
+    ca.style.clipPath=`circle(${ent*150}% at 50% 50%)`;ca.style.transform=`translateY(${-sai*1920}px)`;
+    $('ca-f1').style.transform=`translateX(${-200-u*260}px) rotate(-3deg)`;$('ca-f2').style.transform=`translateX(${-400+u*260}px) rotate(3deg)`;
+    const a=back(p(u,.08,.4)),b=back(p(u,.22,.55)),n=back(p(u,.05,.3)),x=back(p(u,.35,.7));
+    $('ca-n').style.transform=`translateX(-50%) scale(${n}) rotate(-4deg)`;
+    $('ca-um').style.transform=`translateX(${(1-a)*-900}px) rotate(${(1-a)*-6}deg)`;
+    $('ca-pra').style.transform=`translateX(${(1-b)*900}px) scale(${.7+.3*b}) rotate(${(1-b)*6-2}deg)`;
+    $('ca-ast').innerHTML=SVG.asterisco(C.yellow);$('ca-ast').style.transform=`scale(${x}) rotate(${u*120}deg)`;
+  } else ca.style.display='none';
+
+  // conclusão: me segue e comenta
+  const co=$('conclusao'), K=S.conclusao;
+  if(t>=K.ini&&t<K.fim+.01){co.style.display='block';const u=t-K.ini;
+    const ent=out(p(u,0,.35));co.style.transform=`translateY(${(1-ent)*1920}px)`;
+    $('co-f').style.transform=`translateX(${-300-u*200}px) rotate(-3deg)`;
+    const f=back(p(u,.2,.55));$('co-foto').style.transform=`scale(${f}) rotate(${(1-f)*-12+Math.sin(u*1.5)*2}deg)`;
+    const tS=quando('seguindo',1,K.ini), t1=quando('qual',1,K.ini), t2=quando('qual',2,K.ini);
+    const s1=back(p(t,tS-.1,tS+.25)), q1=back(p(t,t1,t1+.35)), q2=back(p(t,t2,t2+.35)), cm=back(p(t,quando('comentando',1,K.ini),quando('comentando',1,K.ini)+.4));
+    const pul=1+.04*Math.sin(Math.max(0,t-tS)*8);
+    $('co-segue').style.transform=`translateX(-50%) scale(${s1*pul}) rotate(-3deg)`;
+    $('co-q1').style.transform=`translateX(${(1-q1)*-1100}px) rotate(-2deg)`;
+    $('co-q2').style.transform=`translateX(${(1-q2)*1100}px) rotate(2deg)`;
+    $('co-com').style.transform=`scale(${cm}) rotate(${12+Math.sin(u*4)*6}deg)`;
+  } else co.style.display='none';
 
   // selo da assinatura
   const se=back(p(t,1.8,2.25));

@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "total": 121.604,
+ "total": 134.604,
  "cenas": {
   "intro": {
    "ini": 0.0,
@@ -26,13 +26,21 @@
    "broll_ini": 69.609,
    "broll_fim": 87.183
   },
-  "conselho": {
+  "cartao": {
    "ini": 87.183,
-   "fim": 116.104
+   "fim": 88.783
+  },
+  "conselho": {
+   "ini": 88.783,
+   "fim": 117.704
+  },
+  "conclusao": {
+   "ini": 117.704,
+   "fim": 129.104
   },
   "fechamento": {
-   "ini": 116.104,
-   "fim": 121.604
+   "ini": 129.104,
+   "fim": 134.604
   }
  },
  "clipes": [
@@ -227,13 +235,23 @@
    "rotulo": null
   },
   {
+   "cena": "cartao",
+   "src_ini": 0.0,
+   "src_fim": 1.6,
+   "vel": 1.0,
+   "tipo": "painel",
+   "ini": 87.183,
+   "fim": 88.783,
+   "rotulo": null
+  },
+  {
    "cena": "conselho",
    "src_ini": 242.15,
    "src_fim": 248.3,
    "vel": 1.15,
    "tipo": "fala",
-   "ini": 87.183,
-   "fim": 92.531,
+   "ini": 88.783,
+   "fim": 94.131,
    "rotulo": null
   },
   {
@@ -242,8 +260,8 @@
    "src_fim": 256.32,
    "vel": 1.15,
    "tipo": "fala",
-   "ini": 92.531,
-   "fim": 97.591,
+   "ini": 94.131,
+   "fim": 99.191,
    "rotulo": null
   },
   {
@@ -252,8 +270,8 @@
    "src_fim": 262.4,
    "vel": 1.15,
    "tipo": "fala",
-   "ini": 97.591,
-   "fim": 101.922,
+   "ini": 99.191,
+   "fim": 103.522,
    "rotulo": null
   },
   {
@@ -262,8 +280,8 @@
    "src_fim": 310.3,
    "vel": 1.15,
    "tipo": "fala",
-   "ini": 101.922,
-   "fim": 108.252,
+   "ini": 103.522,
+   "fim": 109.852,
    "rotulo": null
   },
   {
@@ -272,8 +290,8 @@
    "src_fim": 319.85,
    "vel": 1.15,
    "tipo": "fala",
-   "ini": 108.252,
-   "fim": 112.817,
+   "ini": 109.852,
+   "fim": 114.417,
    "rotulo": null
   },
   {
@@ -282,9 +300,19 @@
    "src_fim": 323.78,
    "vel": 1.15,
    "tipo": "fala",
-   "ini": 112.817,
-   "fim": 116.104,
+   "ini": 114.417,
+   "fim": 117.704,
    "rotulo": null
+  },
+  {
+   "cena": "conclusao",
+   "src_ini": 0.55,
+   "src_fim": 11.95,
+   "vel": 1.0,
+   "tipo": "painel",
+   "ini": 117.704,
+   "fim": 129.104,
+   "rotulo": "conclusao.m4a"
   },
   {
    "cena": "fechamento",
@@ -292,8 +320,8 @@
    "src_fim": 340.05,
    "vel": 1.1,
    "tipo": "fala",
-   "ini": 116.104,
-   "fim": 120.604,
+   "ini": 129.104,
+   "fim": 133.604,
    "rotulo": null
   }
  ]

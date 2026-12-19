@@ -28,6 +28,7 @@ FPS, W, H = 30, 1080, 1920
 # fala   = fala dela em velocidade levemente maior, áudio limpo
 # rapido = trecho de mostrar o kit acelerado, áudio baixinho
 # item   = um item do kit em 2x, com o nome dele na tela
+# painel = tela cheia de motion (o vídeo fica por baixo, preto); áudio do arquivo indicado ou silêncio
 # ---------------------------------------------------------------------------
 EDL = [
     ("intro",      0.80,   7.25, 1.15, "fala"),    # E aí pessoal, chegou a hora... esse é o último
@@ -50,12 +51,14 @@ EDL = [
     ("ano",       24.75,  40.50, 1.15, "fala"),    # esse ano foram 24 corridas...
     ("porque",   280.05, 300.15, 1.15, "fala"),    # perder peso e cuidar da ansiedade
     ("porque",   302.30, 303.10, 1.15, "fala"),    # ansiedade.
+    ("cartao",     0.00,   1.60, 1.00, "painel"),  # cartão "Um conselho pra você", sem fala
     ("conselho", 242.15, 248.30, 1.15, "fala"),    # faz uns três meses... me machucando
     ("conselho", 250.50, 256.32, 1.15, "fala"),    # uma das coisas que eu aconselho...
     ("conselho", 257.42, 262.40, 1.15, "fala"),    # no próximo ano é tomar cuidado...
     ("conselho", 303.02, 310.30, 1.15, "fala"),    # fica a dica pra 2027, saúde mental
     ("conselho", 314.60, 319.85, 1.15, "fala"),    # busca a sua turma...
     ("conselho", 320.00, 323.78, 1.15, "fala"),    # vai doer o seu bolso
+    ("conclusao",  0.55,  11.95, 1.00, "painel", "conclusao.m4a"),  # áudio enviado: me segue e comenta
     ("fechamento", 335.10, 340.05, 1.10, "fala"),  # Vamos nos ver no próximo ano... mais dicas
 ]
 CAUDA = 1.0  # segura o último quadro no cartão final
@@ -91,12 +94,18 @@ clips, t = [], 0.0
 for i, (cena, a, b, v, tipo, *rotulo) in enumerate(EDL):
     dur = (b - a) / v
     out = os.path.join(WORK, "clips", f"{i:02d}.mov")
-    vol = {"fala": 1.0, "item": 0.35, "rapido": 0.22}[tipo]
-    vf = f"trim={a}:{b},setpts=(PTS-STARTPTS)/{v},scale={W}:{H}:flags=lanczos,fps={FPS}"
-    af = (f"atrim={a}:{b},asetpts=PTS-STARTPTS,{atempo(v)},volume={vol},"
-          f"afade=t=in:d=0.03,afade=t=out:st={max(0, dur - 0.04):.3f}:d=0.04")
-    ff("-i", MAIN, "-filter_complex", f"[0:v]{vf}[v];[0:a]{af}[a]", "-map", "[v]", "-map", "[a]",
-       "-t", f"{dur:.4f}", *ENC, out)
+    fade = f"afade=t=in:d=0.03,afade=t=out:st={max(0, dur - 0.04):.3f}:d=0.04"
+    if tipo == "painel":
+        audio = ["-i", os.path.join(SRC, rotulo[0])] if rotulo else ["-f", "lavfi", "-i", "anullsrc=r=48000:cl=mono"]
+        ff("-f", "lavfi", "-i", f"color=c=black:s={W}x{H}:r={FPS}", *audio, "-filter_complex",
+           f"[1:a]atrim={a}:{b},asetpts=PTS-STARTPTS,apad,{fade}[a]", "-map", "0:v", "-map", "[a]",
+           "-t", f"{dur:.4f}", *ENC, out)
+    else:
+        vol = {"fala": 1.0, "item": 0.35, "rapido": 0.22}[tipo]
+        vf = f"trim={a}:{b},setpts=(PTS-STARTPTS)/{v},scale={W}:{H}:flags=lanczos,fps={FPS}"
+        af = f"atrim={a}:{b},asetpts=PTS-STARTPTS,{atempo(v)},volume={vol},{fade}"
+        ff("-i", MAIN, "-filter_complex", f"[0:v]{vf}[v];[0:a]{af}[a]", "-map", "[v]", "-map", "[a]",
+           "-t", f"{dur:.4f}", *ENC, out)
     clips.append({"cena": cena, "src_ini": a, "src_fim": b, "vel": v, "tipo": tipo,
                   "ini": round(t, 3), "fim": round(t + dur, 3), "arquivo": out, "rotulo": rotulo[0] if rotulo else None})
     t += dur
@@ -147,6 +156,10 @@ ff("-ss", 2.0, "-i", os.path.join(SRC, "b1.mp4"), "-an", "-vf",
 # legendas: palavras do Whisper levadas para o tempo final
 segs = json.load(open(os.path.join(D, "transcricao-whisper.json")))
 palavras = [{"w": w["word"].strip(), "ini": w["start"], "fim": w["end"]} for s in segs for w in s["words"]]
+# conclusão: áudio separado. Texto validado pela Taciana: "qual foi sua última corrida" (sem o "a" que o Whisper ouviu)
+conc = [{"w": w["word"].strip(), "ini": w["start"], "fim": w["end"]}
+        for s in json.load(open(os.path.join(D, "transcricao-conclusao.json"))) for w in s["words"]]
+conc = [w for i, w in enumerate(conc) if not (w["w"] == "a" and i + 1 < len(conc) and conc[i + 1]["w"] == "sua")]
 
 CORRIGE = {  # o Whisper errou nomes e algumas palavras
     "Ranseres.": "Run Series.", "crescido": "tecido", "Vem": "vem", "-Lobos.": "Villa-Lobos.",
@@ -164,13 +177,16 @@ DESTAQUE = {
     "aconselho": "y", "cuidado": "m", "lesionar": "y", "2027": "y", "saúde": "m", "mental": "m",
     "turma": "y", "vibe": "m", "esporte": "y", "bolso": "m", "doer": "y", "próximo": "y", "dicas": "m",
     "feliz": "m", "último": "y", "unboxing": "m", "kit": "y",
+    "seguindo": "m", "comentando": "m", "pretende": "m",   # conclusão é sobre fundo amarelo
 }
 def limpa(w): return re.sub(r"[^\wÀ-ú]", "", w).lower()
 
 finais = []
 for c in clips:
-    if c["tipo"] != "fala": continue
-    for p in palavras:
+    if c["tipo"] == "painel" and c["rotulo"] == "conclusao.m4a": fonte = conc
+    elif c["tipo"] == "fala": fonte = palavras
+    else: continue
+    for p in fonte:
         if not (c["src_ini"] - 0.05 <= p["ini"] <= c["src_fim"] - 0.12): continue
         if p["w"] in DESCARTA: continue
         w = CORRIGE.get(p["w"], p["w"])

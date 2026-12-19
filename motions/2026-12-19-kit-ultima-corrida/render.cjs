@@ -10,7 +10,7 @@ const D = __dirname, R = path.join(D, 'renders'), WORK = process.argv[2];
 const TL = JSON.parse(fs.readFileSync(path.join(D, 'timeline.json'), 'utf8'));
 const LEG = JSON.parse(fs.readFileSync(path.join(D, 'legendas.json'), 'utf8'));
 const FPS = TL.fps, TOTAL = Math.round(TL.total * FPS);
-const PIP = { x: 64, y: 260, d: 292, crop: '760:760:160:150' };   // rosto dela dentro do aro do index.html
+const PIP = { x: 52, y: 252, d: 440, crop: '760:760:160:150' };   // rosto dela dentro do aro do index.html
 const SELFIE = { x: 330, y: 270, atraso: 0.5 };                     // janela da polaroid no cartão final
 fs.mkdirSync(R, { recursive: true });
 
