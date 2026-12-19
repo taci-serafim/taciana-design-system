@@ -1,0 +1,2359 @@
+[
+ {
+  "ini": 0.087,
+  "fim": 1.267,
+  "cena": "intro",
+  "palavras": [
+   {
+    "w": "E",
+    "ini": 0.087,
+    "k": null
+   },
+   {
+    "w": "aí",
+    "ini": 0.661,
+    "k": null
+   },
+   {
+    "w": "pessoal",
+    "ini": 0.887,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 1.287,
+  "fim": 1.771,
+  "cena": "intro",
+  "palavras": [
+   {
+    "w": "chegou",
+    "ini": 1.287,
+    "k": null
+   },
+   {
+    "w": "a",
+    "ini": 1.548,
+    "k": null
+   },
+   {
+    "w": "hora",
+    "ini": 1.704,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 1.791,
+  "fim": 2.38,
+  "cena": "intro",
+  "palavras": [
+   {
+    "w": "de",
+    "ini": 1.791,
+    "k": null
+   },
+   {
+    "w": "mais",
+    "ini": 1.983,
+    "k": null
+   },
+   {
+    "w": "um",
+    "ini": 2.122,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 2.4,
+  "fim": 3.754,
+  "cena": "intro",
+  "palavras": [
+   {
+    "w": "unboxing",
+    "ini": 2.4,
+    "k": "m"
+   },
+   {
+    "w": "de",
+    "ini": 3.2,
+    "k": null
+   },
+   {
+    "w": "kit",
+    "ini": 3.617,
+    "k": "y"
+   }
+  ]
+ },
+ {
+  "ini": 3.774,
+  "fim": 4.693,
+  "cena": "intro",
+  "palavras": [
+   {
+    "w": "de",
+    "ini": 3.774,
+    "k": null
+   },
+   {
+    "w": "corrida",
+    "ini": 4.07,
+    "k": null
+   },
+   {
+    "w": "e",
+    "ini": 4.417,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 4.713,
+  "fim": 5.215,
+  "cena": "intro",
+  "palavras": [
+   {
+    "w": "esse",
+    "ini": 4.713,
+    "k": null
+   },
+   {
+    "w": "é",
+    "ini": 4.922,
+    "k": null
+   },
+   {
+    "w": "o",
+    "ini": 5.096,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 5.235,
+  "fim": 5.624,
+  "cena": "intro",
+  "palavras": [
+   {
+    "w": "último",
+    "ini": 5.235,
+    "k": "y"
+   }
+  ]
+ },
+ {
+  "ini": 5.644,
+  "fim": 6.946,
+  "cena": "intro",
+  "palavras": [
+   {
+    "w": "24ª",
+    "ini": 5.644,
+    "k": "y"
+   },
+   {
+    "w": "corrida",
+    "ini": 6.218,
+    "k": null
+   },
+   {
+    "w": "desse",
+    "ini": 6.635,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 6.966,
+  "fim": 8.163,
+  "cena": "intro",
+  "palavras": [
+   {
+    "w": "ano",
+    "ini": 6.966,
+    "k": null
+   },
+   {
+    "w": "e",
+    "ini": 7.435,
+    "k": null
+   },
+   {
+    "w": "eu",
+    "ini": 8.061,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 8.183,
+  "fim": 9.52,
+  "cena": "intro",
+  "palavras": [
+   {
+    "w": "tô",
+    "ini": 8.183,
+    "k": null
+   },
+   {
+    "w": "muito",
+    "ini": 8.305,
+    "k": null
+   },
+   {
+    "w": "feliz",
+    "ini": 8.583,
+    "k": "m"
+   }
+  ]
+ },
+ {
+  "ini": 12.201,
+  "fim": 12.812,
+  "cena": "kit",
+  "palavras": [
+   {
+    "w": "Eu",
+    "ini": 12.201,
+    "k": null
+   },
+   {
+    "w": "guardo",
+    "ini": 12.324,
+    "k": null
+   },
+   {
+    "w": "todos",
+    "ini": 12.617,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 12.832,
+  "fim": 13.32,
+  "cena": "kit",
+  "palavras": [
+   {
+    "w": "os",
+    "ini": 12.832,
+    "k": null
+   },
+   {
+    "w": "meus",
+    "ini": 12.986,
+    "k": null
+   },
+   {
+    "w": "números",
+    "ini": 13.094,
+    "k": "y"
+   }
+  ]
+ },
+ {
+  "ini": 13.34,
+  "fim": 13.858,
+  "cena": "kit",
+  "palavras": [
+   {
+    "w": "de",
+    "ini": 13.34,
+    "k": null
+   },
+   {
+    "w": "peito",
+    "ini": 13.555,
+    "k": "m"
+   },
+   {
+    "w": "acho",
+    "ini": 13.755,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 13.878,
+  "fim": 14.474,
+  "cena": "kit",
+  "palavras": [
+   {
+    "w": "super",
+    "ini": 13.878,
+    "k": null
+   },
+   {
+    "w": "legal",
+    "ini": 14.124,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 14.494,
+  "fim": 15.412,
+  "cena": "kit",
+  "palavras": [
+   {
+    "w": "marcar",
+    "ini": 14.494,
+    "k": null
+   },
+   {
+    "w": "quanto",
+    "ini": 15.155,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 15.432,
+  "fim": 15.904,
+  "cena": "kit",
+  "palavras": [
+   {
+    "w": "tempo",
+    "ini": 15.432,
+    "k": null
+   },
+   {
+    "w": "eu",
+    "ini": 15.617,
+    "k": null
+   },
+   {
+    "w": "fiz",
+    "ini": 15.786,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 15.924,
+  "fim": 16.489,
+  "cena": "kit",
+  "palavras": [
+   {
+    "w": "em",
+    "ini": 15.924,
+    "k": null
+   },
+   {
+    "w": "cada",
+    "ini": 16.094,
+    "k": null
+   },
+   {
+    "w": "um",
+    "ini": 16.294,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 16.509,
+  "fim": 17.058,
+  "cena": "kit",
+  "palavras": [
+   {
+    "w": "deles",
+    "ini": 16.509,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 17.078,
+  "fim": 17.843,
+  "cena": "kit",
+  "palavras": [
+   {
+    "w": "Eu",
+    "ini": 17.078,
+    "k": null
+   },
+   {
+    "w": "amo",
+    "ini": 17.309,
+    "k": "m"
+   },
+   {
+    "w": "essas",
+    "ini": 17.586,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 17.863,
+  "fim": 18.427,
+  "cena": "kit",
+  "palavras": [
+   {
+    "w": "camisetas",
+    "ini": 17.863,
+    "k": null
+   },
+   {
+    "w": "da",
+    "ini": 18.247,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 18.447,
+  "fim": 19.273,
+  "cena": "kit",
+  "palavras": [
+   {
+    "w": "Run Series",
+    "ini": 18.447,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 19.293,
+  "fim": 20.196,
+  "cena": "kit",
+  "palavras": [
+   {
+    "w": "Eu",
+    "ini": 19.293,
+    "k": null
+   },
+   {
+    "w": "sou",
+    "ini": 19.801,
+    "k": null
+   },
+   {
+    "w": "muito",
+    "ini": 19.94,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 20.216,
+  "fim": 20.92,
+  "cena": "kit",
+  "palavras": [
+   {
+    "w": "chata",
+    "ini": 20.216,
+    "k": null
+   },
+   {
+    "w": "com",
+    "ini": 20.463,
+    "k": null
+   },
+   {
+    "w": "relação",
+    "ini": 20.663,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 20.94,
+  "fim": 22.104,
+  "cena": "kit",
+  "palavras": [
+   {
+    "w": "a",
+    "ini": 20.94,
+    "k": null
+   },
+   {
+    "w": "tecido",
+    "ini": 21.201,
+    "k": "m"
+   },
+   {
+    "w": "e",
+    "ini": 21.632,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 22.124,
+  "fim": 22.873,
+  "cena": "kit",
+  "palavras": [
+   {
+    "w": "elas",
+    "ini": 22.124,
+    "k": null
+   },
+   {
+    "w": "têm",
+    "ini": 22.616,
+    "k": null
+   },
+   {
+    "w": "um",
+    "ini": 22.755,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 22.893,
+  "fim": 23.427,
+  "cena": "kit",
+  "palavras": [
+   {
+    "w": "tecido",
+    "ini": 22.893,
+    "k": "m"
+   },
+   {
+    "w": "de",
+    "ini": 23.109,
+    "k": null
+   },
+   {
+    "w": "muita",
+    "ini": 23.278,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 23.447,
+  "fim": 24.265,
+  "cena": "kit",
+  "palavras": [
+   {
+    "w": "qualidade",
+    "ini": 23.447,
+    "k": "y"
+   }
+  ]
+ },
+ {
+  "ini": 24.285,
+  "fim": 24.804,
+  "cena": "kit",
+  "palavras": [
+   {
+    "w": "Eu",
+    "ini": 24.285,
+    "k": null
+   },
+   {
+    "w": "gosto",
+    "ini": 24.455,
+    "k": null
+   },
+   {
+    "w": "de",
+    "ini": 24.639,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 24.824,
+  "fim": 25.712,
+  "cena": "kit",
+  "palavras": [
+   {
+    "w": "pegar",
+    "ini": 24.824,
+    "k": null
+   },
+   {
+    "w": "os",
+    "ini": 25.055,
+    "k": null
+   },
+   {
+    "w": "kits",
+    "ini": 25.439,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 25.732,
+  "fim": 26.481,
+  "cena": "kit",
+  "palavras": [
+   {
+    "w": "premium",
+    "ini": 25.732,
+    "k": "y"
+   }
+  ]
+ },
+ {
+  "ini": 26.501,
+  "fim": 27.05,
+  "cena": "kit",
+  "palavras": [
+   {
+    "w": "porque",
+    "ini": 26.501,
+    "k": null
+   },
+   {
+    "w": "vem",
+    "ini": 26.916,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 27.07,
+  "fim": 28.096,
+  "cena": "kit",
+  "palavras": [
+   {
+    "w": "bastante",
+    "ini": 27.07,
+    "k": null
+   },
+   {
+    "w": "coisa",
+    "ini": 27.485,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 28.116,
+  "fim": 28.881,
+  "cena": "kit",
+  "palavras": [
+   {
+    "w": "e",
+    "ini": 28.116,
+    "k": null
+   },
+   {
+    "w": "além",
+    "ini": 28.439,
+    "k": null
+   },
+   {
+    "w": "disso",
+    "ini": 28.655,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 28.901,
+  "fim": 29.465,
+  "cena": "kit",
+  "palavras": [
+   {
+    "w": "também",
+    "ini": 28.901,
+    "k": null
+   },
+   {
+    "w": "vem",
+    "ini": 29.162,
+    "k": null
+   },
+   {
+    "w": "as",
+    "ini": 29.332,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 29.485,
+  "fim": 29.927,
+  "cena": "kit",
+  "palavras": [
+   {
+    "w": "camisetas",
+    "ini": 29.485,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 29.947,
+  "fim": 30.927,
+  "cena": "kit",
+  "palavras": [
+   {
+    "w": "Finisher",
+    "ini": 29.947,
+    "k": "m"
+   },
+   {
+    "w": "que",
+    "ini": 30.347,
+    "k": null
+   },
+   {
+    "w": "eu",
+    "ini": 30.516,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 30.947,
+  "fim": 32.005,
+  "cena": "kit",
+  "palavras": [
+   {
+    "w": "adoro",
+    "ini": 30.947,
+    "k": null
+   },
+   {
+    "w": "e",
+    "ini": 31.424,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 37.47,
+  "fim": 38.127,
+  "cena": "kit",
+  "palavras": [
+   {
+    "w": "esse",
+    "ini": 37.47,
+    "k": null
+   },
+   {
+    "w": "gelzinho",
+    "ini": 37.655,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 38.147,
+  "fim": 39.758,
+  "cena": "kit",
+  "palavras": [
+   {
+    "w": "carbo",
+    "ini": 38.147,
+    "k": "m"
+   },
+   {
+    "w": "sabor",
+    "ini": 38.547,
+    "k": null
+   },
+   {
+    "w": "cacau",
+    "ini": 38.963,
+    "k": "y"
+   }
+  ]
+ },
+ {
+  "ini": 39.778,
+  "fim": 40.527,
+  "cena": "kit",
+  "palavras": [
+   {
+    "w": "foi",
+    "ini": 39.778,
+    "k": null
+   },
+   {
+    "w": "um",
+    "ini": 40.147,
+    "k": null
+   },
+   {
+    "w": "dos",
+    "ini": 40.363,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 40.547,
+  "fim": 41.327,
+  "cena": "kit",
+  "palavras": [
+   {
+    "w": "melhores",
+    "ini": 40.547,
+    "k": "y"
+   },
+   {
+    "w": "que",
+    "ini": 40.963,
+    "k": null
+   },
+   {
+    "w": "eu",
+    "ini": 41.178,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 41.347,
+  "fim": 42.112,
+  "cena": "kit",
+  "palavras": [
+   {
+    "w": "provei",
+    "ini": 41.347,
+    "k": null
+   },
+   {
+    "w": "esse",
+    "ini": 41.67,
+    "k": null
+   },
+   {
+    "w": "ano",
+    "ini": 41.886,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 42.132,
+  "fim": 42.589,
+  "cena": "kit",
+  "palavras": [
+   {
+    "w": "Eu",
+    "ini": 42.132,
+    "k": null
+   },
+   {
+    "w": "super",
+    "ini": 42.378,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 42.609,
+  "fim": 44.259,
+  "cena": "kit",
+  "palavras": [
+   {
+    "w": "recomendo",
+    "ini": 42.609,
+    "k": "m"
+   }
+  ]
+ },
+ {
+  "ini": 50.209,
+  "fim": 50.589,
+  "cena": "ultima",
+  "palavras": [
+   {
+    "w": "Essa",
+    "ini": 50.209,
+    "k": null
+   },
+   {
+    "w": "é",
+    "ini": 50.348,
+    "k": null
+   },
+   {
+    "w": "a",
+    "ini": 50.591,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 50.609,
+  "fim": 51.128,
+  "cena": "ultima",
+  "palavras": [
+   {
+    "w": "minha",
+    "ini": 50.609,
+    "k": null
+   },
+   {
+    "w": "última",
+    "ini": 50.782,
+    "k": "m"
+   }
+  ]
+ },
+ {
+  "ini": 51.148,
+  "fim": 51.858,
+  "cena": "ultima",
+  "palavras": [
+   {
+    "w": "corrida",
+    "ini": 51.148,
+    "k": null
+   },
+   {
+    "w": "vai",
+    "ini": 51.739,
+    "k": null
+   },
+   {
+    "w": "ser",
+    "ini": 51.739,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 51.878,
+  "fim": 52.536,
+  "cena": "ultima",
+  "palavras": [
+   {
+    "w": "no",
+    "ini": 51.878,
+    "k": null
+   },
+   {
+    "w": "Parque",
+    "ini": 52.017,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 52.556,
+  "fim": 52.867,
+  "cena": "ultima",
+  "palavras": [
+   {
+    "w": "Villa-Lobos",
+    "ini": 52.556,
+    "k": "y"
+   }
+  ]
+ },
+ {
+  "ini": 52.887,
+  "fim": 54.293,
+  "cena": "ultima",
+  "palavras": [
+   {
+    "w": "Eu",
+    "ini": 52.887,
+    "k": null
+   },
+   {
+    "w": "estou",
+    "ini": 52.956,
+    "k": null
+   },
+   {
+    "w": "muito",
+    "ini": 53.165,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 54.435,
+  "fim": 55.336,
+  "cena": "ultima",
+  "palavras": [
+   {
+    "w": "muito",
+    "ini": 54.435,
+    "k": null
+   },
+   {
+    "w": "empolgada",
+    "ini": 54.713,
+    "k": "m"
+   }
+  ]
+ },
+ {
+  "ini": 55.356,
+  "fim": 56.119,
+  "cena": "ano",
+  "palavras": [
+   {
+    "w": "esse",
+    "ini": 55.356,
+    "k": null
+   },
+   {
+    "w": "ano",
+    "ini": 55.565,
+    "k": null
+   },
+   {
+    "w": "foram",
+    "ini": 55.791,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 56.139,
+  "fim": 58.206,
+  "cena": "ano",
+  "palavras": [
+   {
+    "w": "24",
+    "ini": 56.139,
+    "k": "y"
+   },
+   {
+    "w": "corridas",
+    "ini": 56.8,
+    "k": "m"
+   },
+   {
+    "w": "e",
+    "ini": 57.826,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 58.226,
+  "fim": 59.076,
+  "cena": "ano",
+  "palavras": [
+   {
+    "w": "eu",
+    "ini": 58.226,
+    "k": null
+   },
+   {
+    "w": "tinha",
+    "ini": 58.4,
+    "k": null
+   },
+   {
+    "w": "pensado",
+    "ini": 58.609,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 59.096,
+  "fim": 60.797,
+  "cena": "ano",
+  "palavras": [
+   {
+    "w": "em",
+    "ini": 59.096,
+    "k": null
+   },
+   {
+    "w": "fazer",
+    "ini": 59.356,
+    "k": null
+   },
+   {
+    "w": "três",
+    "ini": 60.139,
+    "k": "m"
+   }
+  ]
+ },
+ {
+  "ini": 60.817,
+  "fim": 61.771,
+  "cena": "ano",
+  "palavras": [
+   {
+    "w": "quatro",
+    "ini": 60.817,
+    "k": "m"
+   },
+   {
+    "w": "corridas",
+    "ini": 61.183,
+    "k": "m"
+   }
+  ]
+ },
+ {
+  "ini": 61.791,
+  "fim": 62.363,
+  "cena": "ano",
+  "palavras": [
+   {
+    "w": "acabei",
+    "ini": 61.791,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 62.383,
+  "fim": 63.528,
+  "cena": "ano",
+  "palavras": [
+   {
+    "w": "surpreendendo",
+    "ini": 62.383,
+    "k": "y"
+   },
+   {
+    "w": "a",
+    "ini": 63.356,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 63.548,
+  "fim": 64.136,
+  "cena": "ano",
+  "palavras": [
+   {
+    "w": "todos",
+    "ini": 63.548,
+    "k": null
+   },
+   {
+    "w": "inclusive",
+    "ini": 63.878,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 64.156,
+  "fim": 64.797,
+  "cena": "ano",
+  "palavras": [
+   {
+    "w": "a",
+    "ini": 64.156,
+    "k": null
+   },
+   {
+    "w": "mim",
+    "ini": 64.365,
+    "k": null
+   },
+   {
+    "w": "mesmo",
+    "ini": 64.73,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 64.817,
+  "fim": 65.493,
+  "cena": "ano",
+  "palavras": [
+   {
+    "w": "inclusive",
+    "ini": 64.817,
+    "k": null
+   },
+   {
+    "w": "o",
+    "ini": 65.287,
+    "k": null
+   },
+   {
+    "w": "meu",
+    "ini": 65.391,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 65.513,
+  "fim": 66.85,
+  "cena": "ano",
+  "palavras": [
+   {
+    "w": "marido",
+    "ini": 65.513,
+    "k": "m"
+   },
+   {
+    "w": "fazendo",
+    "ini": 66.591,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 66.87,
+  "fim": 68.502,
+  "cena": "ano",
+  "palavras": [
+   {
+    "w": "tantas",
+    "ini": 66.87,
+    "k": null
+   },
+   {
+    "w": "corridas",
+    "ini": 67.983,
+    "k": "m"
+   }
+  ]
+ },
+ {
+  "ini": 68.522,
+  "fim": 69.032,
+  "cena": "ano",
+  "palavras": [
+   {
+    "w": "assim",
+    "ini": 68.522,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 69.052,
+  "fim": 69.572,
+  "cena": "porque",
+  "palavras": [
+   {
+    "w": "E",
+    "ini": 69.052,
+    "k": null
+   },
+   {
+    "w": "a",
+    "ini": 69.174,
+    "k": null
+   },
+   {
+    "w": "corrida",
+    "ini": 69.383,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 69.592,
+  "fim": 71.015,
+  "cena": "porque",
+  "palavras": [
+   {
+    "w": "pra",
+    "ini": 69.592,
+    "k": null
+   },
+   {
+    "w": "mim",
+    "ini": 69.783,
+    "k": null
+   },
+   {
+    "w": "foi",
+    "ini": 70.479,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 71.035,
+  "fim": 72.059,
+  "cena": "porque",
+  "palavras": [
+   {
+    "w": "uma",
+    "ini": 71.035,
+    "k": null
+   },
+   {
+    "w": "forma",
+    "ini": 71.296,
+    "k": null
+   },
+   {
+    "w": "também",
+    "ini": 71.592,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 72.079,
+  "fim": 72.893,
+  "cena": "porque",
+  "palavras": [
+   {
+    "w": "de",
+    "ini": 72.079,
+    "k": null
+   },
+   {
+    "w": "me",
+    "ini": 72.322,
+    "k": null
+   },
+   {
+    "w": "ajudar",
+    "ini": 72.548,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 72.913,
+  "fim": 73.832,
+  "cena": "porque",
+  "palavras": [
+   {
+    "w": "a",
+    "ini": 72.913,
+    "k": null
+   },
+   {
+    "w": "perder",
+    "ini": 73.279,
+    "k": null
+   },
+   {
+    "w": "peso",
+    "ini": 73.557,
+    "k": "y"
+   }
+  ]
+ },
+ {
+  "ini": 73.852,
+  "fim": 75.259,
+  "cena": "porque",
+  "palavras": [
+   {
+    "w": "nesse",
+    "ini": 73.852,
+    "k": null
+   },
+   {
+    "w": "ano",
+    "ini": 74.235,
+    "k": null
+   },
+   {
+    "w": "e",
+    "ini": 74.566,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 75.279,
+  "fim": 75.815,
+  "cena": "porque",
+  "palavras": [
+   {
+    "w": "cuidar",
+    "ini": 75.279,
+    "k": null
+   },
+   {
+    "w": "da",
+    "ini": 75.609,
+    "k": null
+   },
+   {
+    "w": "minha",
+    "ini": 75.679,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 75.835,
+  "fim": 76.685,
+  "cena": "porque",
+  "palavras": [
+   {
+    "w": "ansiedade",
+    "ini": 75.835,
+    "k": "m"
+   }
+  ]
+ },
+ {
+  "ini": 76.705,
+  "fim": 77.554,
+  "cena": "porque",
+  "palavras": [
+   {
+    "w": "Eu",
+    "ini": 76.705,
+    "k": null
+   },
+   {
+    "w": "tenho",
+    "ini": 76.826,
+    "k": null
+   },
+   {
+    "w": "um",
+    "ini": 77.226,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 77.574,
+  "fim": 78.267,
+  "cena": "porque",
+  "palavras": [
+   {
+    "w": "diagnóstico",
+    "ini": 77.574,
+    "k": "m"
+   },
+   {
+    "w": "de",
+    "ini": 78.096,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 78.287,
+  "fim": 79.311,
+  "cena": "porque",
+  "palavras": [
+   {
+    "w": "ansiedade",
+    "ini": 78.287,
+    "k": "m"
+   }
+  ]
+ },
+ {
+  "ini": 79.331,
+  "fim": 80.128,
+  "cena": "porque",
+  "palavras": [
+   {
+    "w": "faz",
+    "ini": 79.331,
+    "k": null
+   },
+   {
+    "w": "muitos",
+    "ini": 79.522,
+    "k": null
+   },
+   {
+    "w": "anos",
+    "ini": 79.939,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 80.148,
+  "fim": 80.441,
+  "cena": "porque",
+  "palavras": [
+   {
+    "w": "que",
+    "ini": 80.148,
+    "k": null
+   },
+   {
+    "w": "eu",
+    "ini": 80.287,
+    "k": null
+   },
+   {
+    "w": "tenho",
+    "ini": 80.357,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 80.461,
+  "fim": 81.259,
+  "cena": "porque",
+  "palavras": [
+   {
+    "w": "ansiedade",
+    "ini": 80.461,
+    "k": "m"
+   },
+   {
+    "w": "e",
+    "ini": 80.966,
+    "k": null
+   },
+   {
+    "w": "a",
+    "ini": 81.035,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 81.279,
+  "fim": 82.511,
+  "cena": "porque",
+  "palavras": [
+   {
+    "w": "corrida",
+    "ini": 81.279,
+    "k": null
+   },
+   {
+    "w": "foi",
+    "ini": 81.818,
+    "k": null
+   },
+   {
+    "w": "uma",
+    "ini": 82.183,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 82.531,
+  "fim": 83.415,
+  "cena": "porque",
+  "palavras": [
+   {
+    "w": "das",
+    "ini": 82.531,
+    "k": null
+   },
+   {
+    "w": "coisas",
+    "ini": 82.809,
+    "k": null
+   },
+   {
+    "w": "que",
+    "ini": 83.122,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 83.435,
+  "fim": 84.232,
+  "cena": "porque",
+  "palavras": [
+   {
+    "w": "mais",
+    "ini": 83.435,
+    "k": null
+   },
+   {
+    "w": "me",
+    "ini": 83.8,
+    "k": null
+   },
+   {
+    "w": "ajudou",
+    "ini": 84.061,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 84.252,
+  "fim": 84.806,
+  "cena": "porque",
+  "palavras": [
+   {
+    "w": "no",
+    "ini": 84.252,
+    "k": null
+   },
+   {
+    "w": "ano",
+    "ini": 84.392,
+    "k": null
+   },
+   {
+    "w": "de",
+    "ini": 84.566,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 84.826,
+  "fim": 86.502,
+  "cena": "porque",
+  "palavras": [
+   {
+    "w": "2026",
+    "ini": 84.826,
+    "k": "y"
+   },
+   {
+    "w": "com",
+    "ini": 85.992,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 86.522,
+  "fim": 87.189,
+  "cena": "porque",
+  "palavras": [
+   {
+    "w": "ansiedade",
+    "ini": 86.522,
+    "k": "m"
+   }
+  ]
+ },
+ {
+  "ini": 87.209,
+  "fim": 88.459,
+  "cena": "conselho",
+  "palavras": [
+   {
+    "w": "Faz",
+    "ini": 87.209,
+    "k": null
+   },
+   {
+    "w": "uns",
+    "ini": 87.922,
+    "k": null
+   },
+   {
+    "w": "três",
+    "ini": 88.253,
+    "k": "m"
+   }
+  ]
+ },
+ {
+  "ini": 88.479,
+  "fim": 89.311,
+  "cena": "conselho",
+  "palavras": [
+   {
+    "w": "meses",
+    "ini": 88.479,
+    "k": null
+   },
+   {
+    "w": "desde",
+    "ini": 89.035,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 89.331,
+  "fim": 90.337,
+  "cena": "conselho",
+  "palavras": [
+   {
+    "w": "setembro",
+    "ini": 89.331,
+    "k": "y"
+   }
+  ]
+ },
+ {
+  "ini": 90.687,
+  "fim": 91.154,
+  "cena": "conselho",
+  "palavras": [
+   {
+    "w": "que",
+    "ini": 90.687,
+    "k": null
+   },
+   {
+    "w": "eu",
+    "ini": 90.826,
+    "k": null
+   },
+   {
+    "w": "acabei",
+    "ini": 90.948,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 91.174,
+  "fim": 92.059,
+  "cena": "conselho",
+  "palavras": [
+   {
+    "w": "me",
+    "ini": 91.174,
+    "k": null
+   },
+   {
+    "w": "machucando",
+    "ini": 91.418,
+    "k": "m"
+   },
+   {
+    "w": "da",
+    "ini": 91.887,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 92.079,
+  "fim": 92.546,
+  "cena": "conselho",
+  "palavras": [
+   {
+    "w": "corrida",
+    "ini": 92.079,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 92.566,
+  "fim": 92.963,
+  "cena": "conselho",
+  "palavras": [
+   {
+    "w": "Então",
+    "ini": 92.566,
+    "k": null
+   },
+   {
+    "w": "uma",
+    "ini": 92.67,
+    "k": null
+   },
+   {
+    "w": "das",
+    "ini": 92.809,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 92.983,
+  "fim": 94.946,
+  "cena": "conselho",
+  "palavras": [
+   {
+    "w": "coisas",
+    "ini": 92.983,
+    "k": null
+   },
+   {
+    "w": "que",
+    "ini": 93.261,
+    "k": null
+   },
+   {
+    "w": "eu",
+    "ini": 93.905,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 94.966,
+  "fim": 95.52,
+  "cena": "conselho",
+  "palavras": [
+   {
+    "w": "aconselho",
+    "ini": 94.966,
+    "k": "y"
+   },
+   {
+    "w": "todo",
+    "ini": 95.331,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 95.54,
+  "fim": 96.163,
+  "cena": "conselho",
+  "palavras": [
+   {
+    "w": "mundo",
+    "ini": 95.54,
+    "k": null
+   },
+   {
+    "w": "que",
+    "ini": 95.714,
+    "k": null
+   },
+   {
+    "w": "pensa",
+    "ini": 95.87,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 96.183,
+  "fim": 97.588,
+  "cena": "conselho",
+  "palavras": [
+   {
+    "w": "em",
+    "ini": 96.183,
+    "k": null
+   },
+   {
+    "w": "fazer",
+    "ini": 96.722,
+    "k": null
+   },
+   {
+    "w": "corrida",
+    "ini": 97.088,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 97.608,
+  "fim": 98.597,
+  "cena": "conselho",
+  "palavras": [
+   {
+    "w": "no",
+    "ini": 97.608,
+    "k": null
+   },
+   {
+    "w": "próximo",
+    "ini": 97.73,
+    "k": "y"
+   },
+   {
+    "w": "ano",
+    "ini": 97.991,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 98.617,
+  "fim": 99.484,
+  "cena": "conselho",
+  "palavras": [
+   {
+    "w": "é",
+    "ini": 98.617,
+    "k": null
+   },
+   {
+    "w": "tomar",
+    "ini": 98.687,
+    "k": null
+   },
+   {
+    "w": "cuidado",
+    "ini": 98.878,
+    "k": "m"
+   }
+  ]
+ },
+ {
+  "ini": 99.504,
+  "fim": 101.362,
+  "cena": "conselho",
+  "palavras": [
+   {
+    "w": "para",
+    "ini": 99.504,
+    "k": null
+   },
+   {
+    "w": "não",
+    "ini": 100.478,
+    "k": null
+   },
+   {
+    "w": "se",
+    "ini": 100.687,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 101.382,
+  "fim": 101.919,
+  "cena": "conselho",
+  "palavras": [
+   {
+    "w": "lesionar",
+    "ini": 101.382,
+    "k": "y"
+   }
+  ]
+ },
+ {
+  "ini": 101.939,
+  "fim": 102.702,
+  "cena": "conselho",
+  "palavras": [
+   {
+    "w": "Então",
+    "ini": 101.939,
+    "k": null
+   },
+   {
+    "w": "fica",
+    "ini": 102.235,
+    "k": null
+   },
+   {
+    "w": "a",
+    "ini": 102.548,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 102.722,
+  "fim": 104.024,
+  "cena": "conselho",
+  "palavras": [
+   {
+    "w": "dica",
+    "ini": 102.722,
+    "k": null
+   },
+   {
+    "w": "pra",
+    "ini": 103.383,
+    "k": null
+   },
+   {
+    "w": "quem",
+    "ini": 103.661,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 104.044,
+  "fim": 104.911,
+  "cena": "conselho",
+  "palavras": [
+   {
+    "w": "quer",
+    "ini": 104.044,
+    "k": null
+   },
+   {
+    "w": "começar",
+    "ini": 104.322,
+    "k": null
+   },
+   {
+    "w": "um",
+    "ini": 104.739,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 104.931,
+  "fim": 106.198,
+  "cena": "conselho",
+  "palavras": [
+   {
+    "w": "2027",
+    "ini": 104.931,
+    "k": "y"
+   },
+   {
+    "w": "também",
+    "ini": 105.783,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 106.218,
+  "fim": 107.102,
+  "cena": "conselho",
+  "palavras": [
+   {
+    "w": "pensando",
+    "ini": 106.218,
+    "k": null
+   },
+   {
+    "w": "na",
+    "ini": 106.722,
+    "k": null
+   },
+   {
+    "w": "sua",
+    "ini": 106.983,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 107.122,
+  "fim": 108.302,
+  "cena": "conselho",
+  "palavras": [
+   {
+    "w": "saúde",
+    "ini": 107.122,
+    "k": "m"
+   },
+   {
+    "w": "mental",
+    "ini": 107.365,
+    "k": "m"
+   }
+  ]
+ },
+ {
+  "ini": 108.322,
+  "fim": 108.858,
+  "cena": "conselho",
+  "palavras": [
+   {
+    "w": "Busca",
+    "ini": 108.322,
+    "k": null
+   },
+   {
+    "w": "a",
+    "ini": 108.565,
+    "k": null
+   },
+   {
+    "w": "sua",
+    "ini": 108.687,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 108.878,
+  "fim": 109.536,
+  "cena": "conselho",
+  "palavras": [
+   {
+    "w": "turma",
+    "ini": 108.878,
+    "k": "y"
+   },
+   {
+    "w": "busca",
+    "ini": 109.365,
+    "k": null
+   },
+   {
+    "w": "a",
+    "ini": 109.417,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 109.556,
+  "fim": 110.58,
+  "cena": "conselho",
+  "palavras": [
+   {
+    "w": "sua",
+    "ini": 109.556,
+    "k": null
+   },
+   {
+    "w": "vibe",
+    "ini": 109.678,
+    "k": "m"
+   }
+  ]
+ },
+ {
+  "ini": 110.6,
+  "fim": 110.91,
+  "cena": "conselho",
+  "palavras": [
+   {
+    "w": "busca",
+    "ini": 110.6,
+    "k": null
+   },
+   {
+    "w": "seu",
+    "ini": 110.687,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 110.93,
+  "fim": 111.954,
+  "cena": "conselho",
+  "palavras": [
+   {
+    "w": "esporte",
+    "ini": 110.93,
+    "k": "y"
+   },
+   {
+    "w": "porque",
+    "ini": 111.852,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 111.974,
+  "fim": 112.832,
+  "cena": "conselho",
+  "palavras": [
+   {
+    "w": "faz",
+    "ini": 111.974,
+    "k": null
+   },
+   {
+    "w": "muito",
+    "ini": 112.13,
+    "k": null
+   },
+   {
+    "w": "bem",
+    "ini": 112.565,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 112.852,
+  "fim": 113.823,
+  "cena": "conselho",
+  "palavras": [
+   {
+    "w": "Só",
+    "ini": 112.852,
+    "k": null
+   },
+   {
+    "w": "saiba",
+    "ini": 113.356,
+    "k": null
+   },
+   {
+    "w": "de",
+    "ini": 113.721,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 113.843,
+  "fim": 114.797,
+  "cena": "conselho",
+  "palavras": [
+   {
+    "w": "uma",
+    "ini": 113.843,
+    "k": null
+   },
+   {
+    "w": "coisa",
+    "ini": 114.017,
+    "k": null
+   },
+   {
+    "w": "vai",
+    "ini": 114.521,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 114.817,
+  "fim": 115.736,
+  "cena": "conselho",
+  "palavras": [
+   {
+    "w": "doer",
+    "ini": 114.817,
+    "k": "y"
+   },
+   {
+    "w": "o",
+    "ini": 115.217,
+    "k": null
+   },
+   {
+    "w": "seu",
+    "ini": 115.339,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 115.756,
+  "fim": 116.139,
+  "cena": "conselho",
+  "palavras": [
+   {
+    "w": "bolso",
+    "ini": 115.756,
+    "k": "m"
+   }
+  ]
+ },
+ {
+  "ini": 116.159,
+  "fim": 116.775,
+  "cena": "fechamento",
+  "palavras": [
+   {
+    "w": "Vamos",
+    "ini": 116.159,
+    "k": null
+   },
+   {
+    "w": "nos",
+    "ini": 116.359,
+    "k": null
+   },
+   {
+    "w": "ver",
+    "ini": 116.631,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 116.795,
+  "fim": 117.393,
+  "cena": "fechamento",
+  "palavras": [
+   {
+    "w": "no",
+    "ini": 116.795,
+    "k": null
+   },
+   {
+    "w": "próximo",
+    "ini": 116.995,
+    "k": "y"
+   },
+   {
+    "w": "ano",
+    "ini": 117.195,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 117.413,
+  "fim": 118.139,
+  "cena": "fechamento",
+  "palavras": [
+   {
+    "w": "com",
+    "ini": 117.413,
+    "k": null
+   },
+   {
+    "w": "muitas",
+    "ini": 117.631,
+    "k": null
+   },
+   {
+    "w": "outras",
+    "ini": 117.886,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 118.159,
+  "fim": 119.066,
+  "cena": "fechamento",
+  "palavras": [
+   {
+    "w": "corridas",
+    "ini": 118.159,
+    "k": "m"
+   }
+  ]
+ },
+ {
+  "ini": 119.086,
+  "fim": 119.52,
+  "cena": "fechamento",
+  "palavras": [
+   {
+    "w": "Eu",
+    "ini": 119.086,
+    "k": null
+   },
+   {
+    "w": "vou",
+    "ini": 119.177,
+    "k": null
+   },
+   {
+    "w": "dar",
+    "ini": 119.359,
+    "k": null
+   }
+  ]
+ },
+ {
+  "ini": 119.54,
+  "fim": 121.009,
+  "cena": "fechamento",
+  "palavras": [
+   {
+    "w": "mais",
+    "ini": 119.54,
+    "k": null
+   },
+   {
+    "w": "dicas",
+    "ini": 119.795,
+    "k": "m"
+   },
+   {
+    "w": "também",
+    "ini": 120.122,
+    "k": null
+   }
+  ]
+ }
+]

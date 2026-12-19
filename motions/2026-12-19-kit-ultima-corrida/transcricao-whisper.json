@@ -1,0 +1,6017 @@
+[
+ {
+  "id": 0,
+  "seek": 0,
+  "start": 0.9000000000000004,
+  "end": 8.7,
+  "text": " E aí pessoal chegou a hora de mais um unboxing de kit de corrida e esse é o último é o 23º,",
+  "tokens": [
+   50364,
+   462,
+   7461,
+   24811,
+   36799,
+   257,
+   15098,
+   368,
+   2420,
+   1105,
+   26266,
+   368,
+   8260,
+   368,
+   38576,
+   2887,
+   308,
+   6755,
+   1136,
+   277,
+   21013,
+   1136,
+   277,
+   6673,
+   27244,
+   11,
+   50818
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.24639923189893181,
+  "compression_ratio": 1.4564102564102563,
+  "no_speech_prob": 0.3509271442890167,
+  "words": [
+   {
+    "word": " E",
+    "start": 0.9000000000000004,
+    "end": 1.56,
+    "probability": 0.704226553440094
+   },
+   {
+    "word": " aí",
+    "start": 1.56,
+    "end": 1.82,
+    "probability": 0.8603181838989258
+   },
+   {
+    "word": " pessoal",
+    "start": 1.82,
+    "end": 2.28,
+    "probability": 0.6775940656661987
+   },
+   {
+    "word": " chegou",
+    "start": 2.28,
+    "end": 2.58,
+    "probability": 0.6194220781326294
+   },
+   {
+    "word": " a",
+    "start": 2.58,
+    "end": 2.76,
+    "probability": 0.9198731780052185
+   },
+   {
+    "word": " hora",
+    "start": 2.76,
+    "end": 2.86,
+    "probability": 0.9928542971611023
+   },
+   {
+    "word": " de",
+    "start": 2.86,
+    "end": 3.08,
+    "probability": 0.9946920275688171
+   },
+   {
+    "word": " mais",
+    "start": 3.08,
+    "end": 3.24,
+    "probability": 0.9699966907501221
+   },
+   {
+    "word": " um",
+    "start": 3.24,
+    "end": 3.56,
+    "probability": 0.9918419122695923
+   },
+   {
+    "word": " unboxing",
+    "start": 3.56,
+    "end": 4.48,
+    "probability": 0.8960013389587402
+   },
+   {
+    "word": " de",
+    "start": 4.48,
+    "end": 4.96,
+    "probability": 0.9665451049804688
+   },
+   {
+    "word": " kit",
+    "start": 4.96,
+    "end": 5.14,
+    "probability": 0.8865659236907959
+   },
+   {
+    "word": " de",
+    "start": 5.14,
+    "end": 5.48,
+    "probability": 0.990620493888855
+   },
+   {
+    "word": " corrida",
+    "start": 5.48,
+    "end": 5.88,
+    "probability": 0.9971238672733307
+   },
+   {
+    "word": " e",
+    "start": 5.88,
+    "end": 6.22,
+    "probability": 0.5173325538635254
+   },
+   {
+    "word": " esse",
+    "start": 6.22,
+    "end": 6.46,
+    "probability": 0.9870991110801697
+   },
+   {
+    "word": " é",
+    "start": 6.46,
+    "end": 6.66,
+    "probability": 0.9953627586364746
+   },
+   {
+    "word": " o",
+    "start": 6.66,
+    "end": 6.82,
+    "probability": 0.9762207269668579
+   },
+   {
+    "word": " último",
+    "start": 6.82,
+    "end": 7.18,
+    "probability": 0.8805371522903442
+   },
+   {
+    "word": " é",
+    "start": 7.18,
+    "end": 7.64,
+    "probability": 0.657139241695404
+   },
+   {
+    "word": " o",
+    "start": 7.64,
+    "end": 7.72,
+    "probability": 0.6040624380111694
+   },
+   {
+    "word": " 23º,",
+    "start": 7.72,
+    "end": 8.7,
+    "probability": 0.8341520428657532
+   }
+  ]
+ },
+ {
+  "id": 1,
+  "seek": 0,
+  "start": 10.0,
+  "end": 16.92,
+  "text": " 24º, 24ª corrida desse ano e eu tô muito feliz e eu vou compartilhar com vocês o que",
+  "tokens": [
+   50818,
+   4022,
+   27244,
+   11,
+   4022,
+   126,
+   103,
+   38576,
+   2887,
+   17864,
+   19816,
+   308,
+   2228,
+   20683,
+   4945,
+   28544,
+   308,
+   2228,
+   6008,
+   40204,
+   5854,
+   395,
+   10522,
+   277,
+   631,
+   51228
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.24639923189893181,
+  "compression_ratio": 1.4564102564102563,
+  "no_speech_prob": 0.3509271442890167,
+  "words": [
+   {
+    "word": " 24º,",
+    "start": 10.0,
+    "end": 10.66,
+    "probability": 0.956987738609314
+   },
+   {
+    "word": " 24ª",
+    "start": 10.66,
+    "end": 11.32,
+    "probability": 0.8274480700492859
+   },
+   {
+    "word": " corrida",
+    "start": 11.32,
+    "end": 11.8,
+    "probability": 0.9952116012573242
+   },
+   {
+    "word": " desse",
+    "start": 11.8,
+    "end": 12.18,
+    "probability": 0.8087654113769531
+   },
+   {
+    "word": " ano",
+    "start": 12.18,
+    "end": 12.72,
+    "probability": 0.9982751607894897
+   },
+   {
+    "word": " e",
+    "start": 12.72,
+    "end": 13.44,
+    "probability": 0.7876173257827759
+   },
+   {
+    "word": " eu",
+    "start": 13.44,
+    "end": 13.58,
+    "probability": 0.9858890175819397
+   },
+   {
+    "word": " tô",
+    "start": 13.58,
+    "end": 13.72,
+    "probability": 0.7753564715385437
+   },
+   {
+    "word": " muito",
+    "start": 13.72,
+    "end": 14.04,
+    "probability": 0.9991679191589355
+   },
+   {
+    "word": " feliz",
+    "start": 14.04,
+    "end": 14.6,
+    "probability": 0.9985089898109436
+   },
+   {
+    "word": " e",
+    "start": 14.6,
+    "end": 15.26,
+    "probability": 0.9154048562049866
+   },
+   {
+    "word": " eu",
+    "start": 15.26,
+    "end": 15.46,
+    "probability": 0.7696359157562256
+   },
+   {
+    "word": " vou",
+    "start": 15.46,
+    "end": 15.68,
+    "probability": 0.9982794523239136
+   },
+   {
+    "word": " compartilhar",
+    "start": 15.68,
+    "end": 16.18,
+    "probability": 0.9976228475570679
+   },
+   {
+    "word": " com",
+    "start": 16.18,
+    "end": 16.34,
+    "probability": 0.9948851466178894
+   },
+   {
+    "word": " vocês",
+    "start": 16.34,
+    "end": 16.62,
+    "probability": 0.9874438643455505
+   },
+   {
+    "word": " o",
+    "start": 16.62,
+    "end": 16.78,
+    "probability": 0.9623330235481262
+   },
+   {
+    "word": " que",
+    "start": 16.78,
+    "end": 16.92,
+    "probability": 0.9981212019920349
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "seek": 0,
+  "start": 16.92,
+  "end": 24.5,
+  "text": " veio nesse kit. É um kit muito bacana é do Circuit Run Series da TrackField e eu tô muito feliz",
+  "tokens": [
+   51228,
+   41164,
+   18270,
+   8260,
+   13,
+   4922,
+   1105,
+   8260,
+   4945,
+   6857,
+   2095,
+   1136,
+   360,
+   36939,
+   8950,
+   13934,
+   1120,
+   31903,
+   37,
+   1789,
+   308,
+   2228,
+   20683,
+   4945,
+   28544,
+   51590
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.24639923189893181,
+  "compression_ratio": 1.4564102564102563,
+  "no_speech_prob": 0.3509271442890167,
+  "words": [
+   {
+    "word": " veio",
+    "start": 16.92,
+    "end": 17.04,
+    "probability": 0.9141895771026611
+   },
+   {
+    "word": " nesse",
+    "start": 17.04,
+    "end": 17.38,
+    "probability": 0.9752166867256165
+   },
+   {
+    "word": " kit.",
+    "start": 17.38,
+    "end": 17.9,
+    "probability": 0.9688237309455872
+   },
+   {
+    "word": " É",
+    "start": 17.9,
+    "end": 18.4,
+    "probability": 0.8216265439987183
+   },
+   {
+    "word": " um",
+    "start": 18.4,
+    "end": 18.52,
+    "probability": 0.9943732023239136
+   },
+   {
+    "word": " kit",
+    "start": 18.52,
+    "end": 18.76,
+    "probability": 0.9908460974693298
+   },
+   {
+    "word": " muito",
+    "start": 18.76,
+    "end": 19.2,
+    "probability": 0.9935101866722107
+   },
+   {
+    "word": " bacana",
+    "start": 19.2,
+    "end": 19.66,
+    "probability": 0.9932956099510193
+   },
+   {
+    "word": " é",
+    "start": 19.66,
+    "end": 19.82,
+    "probability": 0.47019052505493164
+   },
+   {
+    "word": " do",
+    "start": 19.82,
+    "end": 20.02,
+    "probability": 0.9617374539375305
+   },
+   {
+    "word": " Circuit",
+    "start": 20.02,
+    "end": 20.84,
+    "probability": 0.5524515509605408
+   },
+   {
+    "word": " Run",
+    "start": 20.84,
+    "end": 21.5,
+    "probability": 0.8812835216522217
+   },
+   {
+    "word": " Series",
+    "start": 21.5,
+    "end": 22.04,
+    "probability": 0.6428064703941345
+   },
+   {
+    "word": " da",
+    "start": 22.04,
+    "end": 22.68,
+    "probability": 0.9089376926422119
+   },
+   {
+    "word": " TrackField",
+    "start": 22.68,
+    "end": 23.34,
+    "probability": 0.7606587906678518
+   },
+   {
+    "word": " e",
+    "start": 23.34,
+    "end": 23.56,
+    "probability": 0.6905090808868408
+   },
+   {
+    "word": " eu",
+    "start": 23.56,
+    "end": 23.68,
+    "probability": 0.9820042252540588
+   },
+   {
+    "word": " tô",
+    "start": 23.68,
+    "end": 23.78,
+    "probability": 0.9445959329605103
+   },
+   {
+    "word": " muito",
+    "start": 23.78,
+    "end": 24.06,
+    "probability": 0.9990455508232117
+   },
+   {
+    "word": " feliz",
+    "start": 24.06,
+    "end": 24.5,
+    "probability": 0.999097466468811
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "seek": 2450,
+  "start": 24.5,
+  "end": 32.88,
+  "text": " porque esse ano foram 24 corridas e eu tinha pensado em fazer três, quatro corridas, acabei",
+  "tokens": [
+   50364,
+   4021,
+   6755,
+   19816,
+   23102,
+   4022,
+   20322,
+   296,
+   308,
+   2228,
+   13574,
+   6099,
+   1573,
+   846,
+   6736,
+   20779,
+   11,
+   30583,
+   20322,
+   296,
+   11,
+   696,
+   12449,
+   50784
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.22734887259347097,
+  "compression_ratio": 1.491891891891892,
+  "no_speech_prob": 0.10605649650096893,
+  "words": [
+   {
+    "word": " porque",
+    "start": 24.5,
+    "end": 24.8,
+    "probability": 0.2774808704853058
+   },
+   {
+    "word": " esse",
+    "start": 24.8,
+    "end": 25.04,
+    "probability": 0.9292547106742859
+   },
+   {
+    "word": " ano",
+    "start": 25.04,
+    "end": 25.3,
+    "probability": 0.998002827167511
+   },
+   {
+    "word": " foram",
+    "start": 25.3,
+    "end": 25.7,
+    "probability": 0.9803187251091003
+   },
+   {
+    "word": " 24",
+    "start": 25.7,
+    "end": 26.46,
+    "probability": 0.9088593125343323
+   },
+   {
+    "word": " corridas",
+    "start": 26.46,
+    "end": 27.64,
+    "probability": 0.9927177429199219
+   },
+   {
+    "word": " e",
+    "start": 27.64,
+    "end": 28.1,
+    "probability": 0.8083841800689697
+   },
+   {
+    "word": " eu",
+    "start": 28.1,
+    "end": 28.3,
+    "probability": 0.9831898212432861
+   },
+   {
+    "word": " tinha",
+    "start": 28.3,
+    "end": 28.54,
+    "probability": 0.9794054627418518
+   },
+   {
+    "word": " pensado",
+    "start": 28.54,
+    "end": 29.1,
+    "probability": 0.9938092231750488
+   },
+   {
+    "word": " em",
+    "start": 29.1,
+    "end": 29.4,
+    "probability": 0.9946080446243286
+   },
+   {
+    "word": " fazer",
+    "start": 29.4,
+    "end": 30.3,
+    "probability": 0.9975716471672058
+   },
+   {
+    "word": " três,",
+    "start": 30.3,
+    "end": 31.08,
+    "probability": 0.44175800681114197
+   },
+   {
+    "word": " quatro",
+    "start": 31.08,
+    "end": 31.5,
+    "probability": 0.997636079788208
+   },
+   {
+    "word": " corridas,",
+    "start": 31.5,
+    "end": 32.1,
+    "probability": 0.9941884279251099
+   },
+   {
+    "word": " acabei",
+    "start": 32.2,
+    "end": 32.88,
+    "probability": 0.9835578799247742
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "seek": 2450,
+  "start": 32.88,
+  "end": 39.94,
+  "text": " surpreendendo a todos, inclusive a mim, mesmo inclusive o meu marido, fazendo tantas corridas",
+  "tokens": [
+   50784,
+   1022,
+   3712,
+   521,
+   3999,
+   257,
+   6321,
+   11,
+   13429,
+   257,
+   12247,
+   11,
+   9082,
+   13429,
+   277,
+   9230,
+   1849,
+   2925,
+   11,
+   20741,
+   12095,
+   296,
+   20322,
+   296,
+   51144
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.22734887259347097,
+  "compression_ratio": 1.491891891891892,
+  "no_speech_prob": 0.10605649650096893,
+  "words": [
+   {
+    "word": " surpreendendo",
+    "start": 32.88,
+    "end": 34.0,
+    "probability": 0.9913877546787262
+   },
+   {
+    "word": " a",
+    "start": 34.0,
+    "end": 34.22,
+    "probability": 0.9457381963729858
+   },
+   {
+    "word": " todos,",
+    "start": 34.22,
+    "end": 34.42,
+    "probability": 0.9608697295188904
+   },
+   {
+    "word": " inclusive",
+    "start": 34.6,
+    "end": 34.92,
+    "probability": 0.9758358597755432
+   },
+   {
+    "word": " a",
+    "start": 34.92,
+    "end": 35.16,
+    "probability": 0.94489586353302
+   },
+   {
+    "word": " mim,",
+    "start": 35.16,
+    "end": 35.34,
+    "probability": 0.9908279180526733
+   },
+   {
+    "word": " mesmo",
+    "start": 35.58,
+    "end": 35.68,
+    "probability": 0.9274358153343201
+   },
+   {
+    "word": " inclusive",
+    "start": 35.68,
+    "end": 36.22,
+    "probability": 0.6204037666320801
+   },
+   {
+    "word": " o",
+    "start": 36.22,
+    "end": 36.34,
+    "probability": 0.6015878319740295
+   },
+   {
+    "word": " meu",
+    "start": 36.34,
+    "end": 36.48,
+    "probability": 0.9979270696640015
+   },
+   {
+    "word": " marido,",
+    "start": 36.48,
+    "end": 37.38,
+    "probability": 0.9964536726474762
+   },
+   {
+    "word": " fazendo",
+    "start": 37.72,
+    "end": 38.04,
+    "probability": 0.9962106943130493
+   },
+   {
+    "word": " tantas",
+    "start": 38.04,
+    "end": 39.32,
+    "probability": 0.958437979221344
+   },
+   {
+    "word": " corridas",
+    "start": 39.32,
+    "end": 39.94,
+    "probability": 0.972729504108429
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "seek": 2450,
+  "start": 39.94,
+  "end": 47.84,
+  "text": " assim. Vamos ver o que vem nesse kit, eu ainda não abri, mas vamos dar uma olhada juntos",
+  "tokens": [
+   51144,
+   8249,
+   13,
+   10894,
+   1306,
+   277,
+   631,
+   19053,
+   18270,
+   8260,
+   11,
+   2228,
+   11804,
+   2431,
+   410,
+   470,
+   11,
+   2300,
+   5295,
+   4072,
+   2772,
+   2545,
+   71,
+   1538,
+   33868,
+   51518
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.22734887259347097,
+  "compression_ratio": 1.491891891891892,
+  "no_speech_prob": 0.10605649650096893,
+  "words": [
+   {
+    "word": " assim.",
+    "start": 39.94,
+    "end": 40.48,
+    "probability": 0.8678593039512634
+   },
+   {
+    "word": " Vamos",
+    "start": 41.28,
+    "end": 41.68,
+    "probability": 0.9232370257377625
+   },
+   {
+    "word": " ver",
+    "start": 41.68,
+    "end": 42.26,
+    "probability": 0.9967427849769592
+   },
+   {
+    "word": " o",
+    "start": 42.26,
+    "end": 42.38,
+    "probability": 0.9937297105789185
+   },
+   {
+    "word": " que",
+    "start": 42.38,
+    "end": 42.5,
+    "probability": 0.9982240796089172
+   },
+   {
+    "word": " vem",
+    "start": 42.5,
+    "end": 42.58,
+    "probability": 0.9816849827766418
+   },
+   {
+    "word": " nesse",
+    "start": 42.58,
+    "end": 42.82,
+    "probability": 0.9797924757003784
+   },
+   {
+    "word": " kit,",
+    "start": 42.82,
+    "end": 43.04,
+    "probability": 0.9749080538749695
+   },
+   {
+    "word": " eu",
+    "start": 43.04,
+    "end": 43.14,
+    "probability": 0.9596173167228699
+   },
+   {
+    "word": " ainda",
+    "start": 43.14,
+    "end": 43.36,
+    "probability": 0.9968166947364807
+   },
+   {
+    "word": " não",
+    "start": 43.36,
+    "end": 43.6,
+    "probability": 0.9973239898681641
+   },
+   {
+    "word": " abri,",
+    "start": 43.6,
+    "end": 44.36,
+    "probability": 0.9764289259910583
+   },
+   {
+    "word": " mas",
+    "start": 44.64,
+    "end": 45.56,
+    "probability": 0.9734077453613281
+   },
+   {
+    "word": " vamos",
+    "start": 45.56,
+    "end": 46.32,
+    "probability": 0.9591417908668518
+   },
+   {
+    "word": " dar",
+    "start": 46.32,
+    "end": 46.64,
+    "probability": 0.9965670108795166
+   },
+   {
+    "word": " uma",
+    "start": 46.64,
+    "end": 46.76,
+    "probability": 0.9970495700836182
+   },
+   {
+    "word": " olhada",
+    "start": 46.76,
+    "end": 47.12,
+    "probability": 0.998431384563446
+   },
+   {
+    "word": " juntos",
+    "start": 47.12,
+    "end": 47.84,
+    "probability": 0.9863982796669006
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "seek": 4784,
+  "start": 48.519999999999996,
+  "end": 56.8,
+  "text": " e também falar um pouquinho sobre corrida. Que o número de peito sempre... Eu guardo todos os meus",
+  "tokens": [
+   50364,
+   308,
+   6274,
+   13536,
+   1105,
+   31114,
+   5473,
+   38576,
+   2887,
+   13,
+   4493,
+   277,
+   14959,
+   368,
+   520,
+   3528,
+   9553,
+   485,
+   2186,
+   6290,
+   78,
+   6321,
+   3003,
+   28033,
+   50832
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.2806905746459961,
+  "compression_ratio": 1.4607329842931938,
+  "no_speech_prob": 0.25939270853996277,
+  "words": [
+   {
+    "word": " e",
+    "start": 48.519999999999996,
+    "end": 49.18,
+    "probability": 0.14588607847690582
+   },
+   {
+    "word": " também",
+    "start": 49.18,
+    "end": 49.62,
+    "probability": 0.8056098818778992
+   },
+   {
+    "word": " falar",
+    "start": 49.62,
+    "end": 49.9,
+    "probability": 0.9744773507118225
+   },
+   {
+    "word": " um",
+    "start": 49.9,
+    "end": 50.06,
+    "probability": 0.9694766402244568
+   },
+   {
+    "word": " pouquinho",
+    "start": 50.06,
+    "end": 50.48,
+    "probability": 0.9852761626243591
+   },
+   {
+    "word": " sobre",
+    "start": 50.48,
+    "end": 51.38,
+    "probability": 0.9682714343070984
+   },
+   {
+    "word": " corrida.",
+    "start": 51.38,
+    "end": 52.1,
+    "probability": 0.8923360705375671
+   },
+   {
+    "word": " Que",
+    "start": 52.56,
+    "end": 52.68,
+    "probability": 0.1358644813299179
+   },
+   {
+    "word": " o",
+    "start": 52.68,
+    "end": 52.84,
+    "probability": 0.840542197227478
+   },
+   {
+    "word": " número",
+    "start": 52.84,
+    "end": 53.22,
+    "probability": 0.984565019607544
+   },
+   {
+    "word": " de",
+    "start": 53.22,
+    "end": 53.54,
+    "probability": 0.9976104497909546
+   },
+   {
+    "word": " peito",
+    "start": 53.54,
+    "end": 54.14,
+    "probability": 0.9889934062957764
+   },
+   {
+    "word": " sempre...",
+    "start": 54.14,
+    "end": 55.64,
+    "probability": 0.5106499642133713
+   },
+   {
+    "word": " Eu",
+    "start": 55.64,
+    "end": 55.8,
+    "probability": 0.6574174165725708
+   },
+   {
+    "word": " guardo",
+    "start": 55.8,
+    "end": 56.18,
+    "probability": 0.9936513006687164
+   },
+   {
+    "word": " todos",
+    "start": 56.18,
+    "end": 56.46,
+    "probability": 0.9887499809265137
+   },
+   {
+    "word": " os",
+    "start": 56.46,
+    "end": 56.66,
+    "probability": 0.9943715333938599
+   },
+   {
+    "word": " meus",
+    "start": 56.66,
+    "end": 56.8,
+    "probability": 0.9529712200164795
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "seek": 4784,
+  "start": 56.8,
+  "end": 64.68,
+  "text": " números de peito, acho super legal marcar quanto tempo eu fiz em cada um deles. Famosa camiseta,",
+  "tokens": [
+   50832,
+   36545,
+   368,
+   520,
+   3528,
+   11,
+   14253,
+   1687,
+   5089,
+   1849,
+   6166,
+   17820,
+   8972,
+   2228,
+   21000,
+   846,
+   8411,
+   1105,
+   30789,
+   13,
+   479,
+   2151,
+   64,
+   1945,
+   271,
+   7664,
+   11,
+   51202
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.2806905746459961,
+  "compression_ratio": 1.4607329842931938,
+  "no_speech_prob": 0.25939270853996277,
+  "words": [
+   {
+    "word": " números",
+    "start": 56.8,
+    "end": 57.12,
+    "probability": 0.9737557768821716
+   },
+   {
+    "word": " de",
+    "start": 57.12,
+    "end": 57.4,
+    "probability": 0.9971629977226257
+   },
+   {
+    "word": " peito,",
+    "start": 57.4,
+    "end": 57.64,
+    "probability": 0.9931612014770508
+   },
+   {
+    "word": " acho",
+    "start": 57.66,
+    "end": 57.82,
+    "probability": 0.770693838596344
+   },
+   {
+    "word": " super",
+    "start": 57.82,
+    "end": 58.14,
+    "probability": 0.9777547717094421
+   },
+   {
+    "word": " legal",
+    "start": 58.14,
+    "end": 58.62,
+    "probability": 0.8587309718132019
+   },
+   {
+    "word": " marcar",
+    "start": 58.62,
+    "end": 59.48,
+    "probability": 0.8904795944690704
+   },
+   {
+    "word": " quanto",
+    "start": 59.48,
+    "end": 59.84,
+    "probability": 0.9566066265106201
+   },
+   {
+    "word": " tempo",
+    "start": 59.84,
+    "end": 60.08,
+    "probability": 0.9969300627708435
+   },
+   {
+    "word": " eu",
+    "start": 60.08,
+    "end": 60.3,
+    "probability": 0.8123729228973389
+   },
+   {
+    "word": " fiz",
+    "start": 60.3,
+    "end": 60.48,
+    "probability": 0.9946885108947754
+   },
+   {
+    "word": " em",
+    "start": 60.48,
+    "end": 60.7,
+    "probability": 0.9893108606338501
+   },
+   {
+    "word": " cada",
+    "start": 60.7,
+    "end": 60.96,
+    "probability": 0.9979526996612549
+   },
+   {
+    "word": " um",
+    "start": 60.96,
+    "end": 61.24,
+    "probability": 0.9973875880241394
+   },
+   {
+    "word": " deles.",
+    "start": 61.24,
+    "end": 61.74,
+    "probability": 0.9989759922027588
+   },
+   {
+    "word": " Famosa",
+    "start": 62.82,
+    "end": 63.48,
+    "probability": 0.7843915720780691
+   },
+   {
+    "word": " camiseta,",
+    "start": 63.48,
+    "end": 64.68,
+    "probability": 0.9787622888882955
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "seek": 4784,
+  "start": 66.02,
+  "end": 72.2,
+  "text": " e eu amo essas camisetas da Ranseres. Eu sou muito chata com relação a tecido,",
+  "tokens": [
+   51202,
+   308,
+   2228,
+   43155,
+   19277,
+   1945,
+   271,
+   35120,
+   1120,
+   497,
+   599,
+   9931,
+   13,
+   2186,
+   6926,
+   4945,
+   417,
+   3274,
+   395,
+   28177,
+   257,
+   535,
+   17994,
+   11,
+   51588
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.2806905746459961,
+  "compression_ratio": 1.4607329842931938,
+  "no_speech_prob": 0.25939270853996277,
+  "words": [
+   {
+    "word": " e",
+    "start": 66.02,
+    "end": 66.28,
+    "probability": 0.8190252184867859
+   },
+   {
+    "word": " eu",
+    "start": 66.28,
+    "end": 66.58,
+    "probability": 0.996810257434845
+   },
+   {
+    "word": " amo",
+    "start": 66.58,
+    "end": 66.94,
+    "probability": 0.9963300824165344
+   },
+   {
+    "word": " essas",
+    "start": 66.94,
+    "end": 67.3,
+    "probability": 0.9834403991699219
+   },
+   {
+    "word": " camisetas",
+    "start": 67.3,
+    "end": 67.8,
+    "probability": 0.99059530099233
+   },
+   {
+    "word": " da",
+    "start": 67.8,
+    "end": 68.06,
+    "probability": 0.9838565587997437
+   },
+   {
+    "word": " Ranseres.",
+    "start": 68.06,
+    "end": 68.74,
+    "probability": 0.37792393068472546
+   },
+   {
+    "word": " Eu",
+    "start": 69.16,
+    "end": 69.82,
+    "probability": 0.9529078602790833
+   },
+   {
+    "word": " sou",
+    "start": 69.82,
+    "end": 70.0,
+    "probability": 0.9925092458724976
+   },
+   {
+    "word": " muito",
+    "start": 70.0,
+    "end": 70.36,
+    "probability": 0.9957192540168762
+   },
+   {
+    "word": " chata",
+    "start": 70.36,
+    "end": 70.68,
+    "probability": 0.9969705939292908
+   },
+   {
+    "word": " com",
+    "start": 70.68,
+    "end": 70.94,
+    "probability": 0.9866729974746704
+   },
+   {
+    "word": " relação",
+    "start": 70.94,
+    "end": 71.3,
+    "probability": 0.9988752007484436
+   },
+   {
+    "word": " a",
+    "start": 71.3,
+    "end": 71.64,
+    "probability": 0.9269699454307556
+   },
+   {
+    "word": " tecido,",
+    "start": 71.64,
+    "end": 72.2,
+    "probability": 0.9899834394454956
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "seek": 7220,
+  "start": 72.2,
+  "end": 78.46,
+  "text": " e elas têm um crescido de muita qualidade, então além da estampa também",
+  "tokens": [
+   50364,
+   308,
+   23003,
+   24277,
+   1105,
+   20964,
+   17994,
+   368,
+   21025,
+   41501,
+   11,
+   9071,
+   30388,
+   1120,
+   871,
+   26625,
+   6274,
+   50664
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.3194756565323795,
+  "compression_ratio": 1.4926108374384237,
+  "no_speech_prob": 0.31486964225769043,
+  "words": [
+   {
+    "word": " e",
+    "start": 72.2,
+    "end": 72.84,
+    "probability": 0.1255573332309723
+   },
+   {
+    "word": " elas",
+    "start": 72.84,
+    "end": 73.48,
+    "probability": 0.908979058265686
+   },
+   {
+    "word": " têm",
+    "start": 73.48,
+    "end": 73.66,
+    "probability": 0.4283641576766968
+   },
+   {
+    "word": " um",
+    "start": 73.66,
+    "end": 73.84,
+    "probability": 0.8382314443588257
+   },
+   {
+    "word": " crescido",
+    "start": 73.84,
+    "end": 74.12,
+    "probability": 0.4878350794315338
+   },
+   {
+    "word": " de",
+    "start": 74.12,
+    "end": 74.34,
+    "probability": 0.9757064580917358
+   },
+   {
+    "word": " muita",
+    "start": 74.34,
+    "end": 74.56,
+    "probability": 0.9764528870582581
+   },
+   {
+    "word": " qualidade,",
+    "start": 74.56,
+    "end": 75.52,
+    "probability": 0.9969544410705566
+   },
+   {
+    "word": " então",
+    "start": 75.52,
+    "end": 76.62,
+    "probability": 0.864050030708313
+   },
+   {
+    "word": " além",
+    "start": 76.62,
+    "end": 76.98,
+    "probability": 0.6059617400169373
+   },
+   {
+    "word": " da",
+    "start": 76.98,
+    "end": 77.24,
+    "probability": 0.9909384250640869
+   },
+   {
+    "word": " estampa",
+    "start": 77.24,
+    "end": 77.6,
+    "probability": 0.9806453585624695
+   },
+   {
+    "word": " também",
+    "start": 77.6,
+    "end": 78.46,
+    "probability": 0.8466424345970154
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "seek": 7220,
+  "start": 78.46,
+  "end": 83.94,
+  "text": " ser bem bacana e as cores, eles vão alternando as cores entre as corridas.",
+  "tokens": [
+   50664,
+   816,
+   7577,
+   6857,
+   2095,
+   308,
+   382,
+   24826,
+   11,
+   10244,
+   18766,
+   5400,
+   1806,
+   382,
+   24826,
+   3962,
+   382,
+   20322,
+   296,
+   13,
+   50928
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.3194756565323795,
+  "compression_ratio": 1.4926108374384237,
+  "no_speech_prob": 0.31486964225769043,
+  "words": [
+   {
+    "word": " ser",
+    "start": 78.46,
+    "end": 79.12,
+    "probability": 0.17545361816883087
+   },
+   {
+    "word": " bem",
+    "start": 79.12,
+    "end": 79.34,
+    "probability": 0.9943727254867554
+   },
+   {
+    "word": " bacana",
+    "start": 79.34,
+    "end": 79.74,
+    "probability": 0.9977615475654602
+   },
+   {
+    "word": " e",
+    "start": 79.74,
+    "end": 79.9,
+    "probability": 0.41406992077827454
+   },
+   {
+    "word": " as",
+    "start": 79.9,
+    "end": 80.04,
+    "probability": 0.972101628780365
+   },
+   {
+    "word": " cores,",
+    "start": 80.04,
+    "end": 80.34,
+    "probability": 0.9886626601219177
+   },
+   {
+    "word": " eles",
+    "start": 80.36,
+    "end": 80.6,
+    "probability": 0.7823701500892639
+   },
+   {
+    "word": " vão",
+    "start": 80.6,
+    "end": 80.82,
+    "probability": 0.9888880848884583
+   },
+   {
+    "word": " alternando",
+    "start": 80.82,
+    "end": 81.28,
+    "probability": 0.9982320070266724
+   },
+   {
+    "word": " as",
+    "start": 81.28,
+    "end": 81.48,
+    "probability": 0.8941840529441833
+   },
+   {
+    "word": " cores",
+    "start": 81.48,
+    "end": 81.66,
+    "probability": 0.993732750415802
+   },
+   {
+    "word": " entre",
+    "start": 81.66,
+    "end": 82.0,
+    "probability": 0.9788604378700256
+   },
+   {
+    "word": " as",
+    "start": 82.0,
+    "end": 82.22,
+    "probability": 0.9956596493721008
+   },
+   {
+    "word": " corridas.",
+    "start": 82.22,
+    "end": 83.94,
+    "probability": 0.9870854616165161
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "seek": 7220,
+  "start": 84.04,
+  "end": 92.88,
+  "text": " Temos aqui um chazinho, chazinho muito bom, café que não pode faltar.",
+  "tokens": [
+   50928,
+   314,
+   4485,
+   3871,
+   1105,
+   417,
+   921,
+   7775,
+   11,
+   417,
+   921,
+   7775,
+   4945,
+   7957,
+   11,
+   25118,
+   631,
+   2431,
+   7468,
+   37108,
+   289,
+   13,
+   51384
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.3194756565323795,
+  "compression_ratio": 1.4926108374384237,
+  "no_speech_prob": 0.31486964225769043,
+  "words": [
+   {
+    "word": " Temos",
+    "start": 84.04,
+    "end": 84.48,
+    "probability": 0.9888576865196228
+   },
+   {
+    "word": " aqui",
+    "start": 84.48,
+    "end": 84.74,
+    "probability": 0.9864187836647034
+   },
+   {
+    "word": " um",
+    "start": 84.74,
+    "end": 85.0,
+    "probability": 0.9785510301589966
+   },
+   {
+    "word": " chazinho,",
+    "start": 85.0,
+    "end": 86.84,
+    "probability": 0.8983862598737081
+   },
+   {
+    "word": " chazinho",
+    "start": 87.78,
+    "end": 88.3,
+    "probability": 0.895983099937439
+   },
+   {
+    "word": " muito",
+    "start": 88.3,
+    "end": 88.68,
+    "probability": 0.988728404045105
+   },
+   {
+    "word": " bom,",
+    "start": 88.68,
+    "end": 89.4,
+    "probability": 0.9979807734489441
+   },
+   {
+    "word": " café",
+    "start": 90.12,
+    "end": 90.38,
+    "probability": 0.9756704568862915
+   },
+   {
+    "word": " que",
+    "start": 90.38,
+    "end": 90.6,
+    "probability": 0.9003633856773376
+   },
+   {
+    "word": " não",
+    "start": 90.6,
+    "end": 90.84,
+    "probability": 0.9989595413208008
+   },
+   {
+    "word": " pode",
+    "start": 90.84,
+    "end": 91.12,
+    "probability": 0.9983131885528564
+   },
+   {
+    "word": " faltar.",
+    "start": 91.12,
+    "end": 92.88,
+    "probability": 0.9975553154945374
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "seek": 7220,
+  "start": 93.6,
+  "end": 98.92,
+  "text": " Nossa, veio bastante coisa nesse kit. Eu gosto de pegar os kits premium, porque",
+  "tokens": [
+   51384,
+   36016,
+   11,
+   41164,
+   14651,
+   9614,
+   18270,
+   8260,
+   13,
+   2186,
+   32022,
+   368,
+   22418,
+   3003,
+   22095,
+   12049,
+   11,
+   4021,
+   51678
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.3194756565323795,
+  "compression_ratio": 1.4926108374384237,
+  "no_speech_prob": 0.31486964225769043,
+  "words": [
+   {
+    "word": " Nossa,",
+    "start": 93.6,
+    "end": 93.68,
+    "probability": 0.984673261642456
+   },
+   {
+    "word": " veio",
+    "start": 93.86,
+    "end": 93.88,
+    "probability": 0.8949808478355408
+   },
+   {
+    "word": " bastante",
+    "start": 93.88,
+    "end": 94.38,
+    "probability": 0.9960863590240479
+   },
+   {
+    "word": " coisa",
+    "start": 94.38,
+    "end": 94.68,
+    "probability": 0.9951788187026978
+   },
+   {
+    "word": " nesse",
+    "start": 94.68,
+    "end": 94.94,
+    "probability": 0.9794548749923706
+   },
+   {
+    "word": " kit.",
+    "start": 94.94,
+    "end": 95.22,
+    "probability": 0.9699613451957703
+   },
+   {
+    "word": " Eu",
+    "start": 95.5,
+    "end": 95.72,
+    "probability": 0.9892405867576599
+   },
+   {
+    "word": " gosto",
+    "start": 95.72,
+    "end": 95.96,
+    "probability": 0.9987577199935913
+   },
+   {
+    "word": " de",
+    "start": 95.96,
+    "end": 96.2,
+    "probability": 0.9993008375167847
+   },
+   {
+    "word": " pegar",
+    "start": 96.2,
+    "end": 96.5,
+    "probability": 0.997006356716156
+   },
+   {
+    "word": " os",
+    "start": 96.5,
+    "end": 97.0,
+    "probability": 0.44975176453590393
+   },
+   {
+    "word": " kits",
+    "start": 97.0,
+    "end": 97.38,
+    "probability": 0.9226570725440979
+   },
+   {
+    "word": " premium,",
+    "start": 97.38,
+    "end": 97.92,
+    "probability": 0.38383471965789795
+   },
+   {
+    "word": " porque",
+    "start": 98.38,
+    "end": 98.92,
+    "probability": 0.9689844846725464
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "seek": 9892,
+  "start": 98.92,
+  "end": 107.52,
+  "text": " Vem bastante coisa e além disso também vem as camisetas Finisher que eu adoro e que eu gosto de colecionar.",
+  "tokens": [
+   50364,
+   691,
+   443,
+   14651,
+   9614,
+   308,
+   30388,
+   20088,
+   6274,
+   19053,
+   382,
+   1945,
+   271,
+   35120,
+   3773,
+   9807,
+   631,
+   2228,
+   614,
+   10780,
+   308,
+   631,
+   2228,
+   32022,
+   368,
+   45139,
+   10015,
+   289,
+   13,
+   50782
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.35876286824544273,
+  "compression_ratio": 1.424731182795699,
+  "no_speech_prob": 0.24131304025650024,
+  "words": [
+   {
+    "word": " Vem",
+    "start": 98.92,
+    "end": 99.12,
+    "probability": 0.5011270046234131
+   },
+   {
+    "word": " bastante",
+    "start": 99.12,
+    "end": 99.66,
+    "probability": 0.8889462351799011
+   },
+   {
+    "word": " coisa",
+    "start": 99.66,
+    "end": 100.48,
+    "probability": 0.9712954759597778
+   },
+   {
+    "word": " e",
+    "start": 100.48,
+    "end": 100.9,
+    "probability": 0.26526015996932983
+   },
+   {
+    "word": " além",
+    "start": 100.9,
+    "end": 101.18,
+    "probability": 0.7148981690406799
+   },
+   {
+    "word": " disso",
+    "start": 101.18,
+    "end": 101.5,
+    "probability": 0.9913702011108398
+   },
+   {
+    "word": " também",
+    "start": 101.5,
+    "end": 101.84,
+    "probability": 0.9023113250732422
+   },
+   {
+    "word": " vem",
+    "start": 101.84,
+    "end": 102.06,
+    "probability": 0.5243253707885742
+   },
+   {
+    "word": " as",
+    "start": 102.06,
+    "end": 102.26,
+    "probability": 0.9886524081230164
+   },
+   {
+    "word": " camisetas",
+    "start": 102.26,
+    "end": 102.86,
+    "probability": 0.9870310425758362
+   },
+   {
+    "word": " Finisher",
+    "start": 102.86,
+    "end": 103.38,
+    "probability": 0.7112506777048111
+   },
+   {
+    "word": " que",
+    "start": 103.38,
+    "end": 103.6,
+    "probability": 0.7683896422386169
+   },
+   {
+    "word": " eu",
+    "start": 103.6,
+    "end": 104.16,
+    "probability": 0.9910907745361328
+   },
+   {
+    "word": " adoro",
+    "start": 104.16,
+    "end": 104.78,
+    "probability": 0.9833048582077026
+   },
+   {
+    "word": " e",
+    "start": 104.78,
+    "end": 105.92,
+    "probability": 0.6611753106117249
+   },
+   {
+    "word": " que",
+    "start": 105.92,
+    "end": 106.04,
+    "probability": 0.9423874020576477
+   },
+   {
+    "word": " eu",
+    "start": 106.04,
+    "end": 106.16,
+    "probability": 0.9796968102455139
+   },
+   {
+    "word": " gosto",
+    "start": 106.16,
+    "end": 106.32,
+    "probability": 0.9964983463287354
+   },
+   {
+    "word": " de",
+    "start": 106.32,
+    "end": 106.6,
+    "probability": 0.9984379410743713
+   },
+   {
+    "word": " colecionar.",
+    "start": 106.6,
+    "end": 107.52,
+    "probability": 0.9980372389157613
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "seek": 9892,
+  "start": 107.78,
+  "end": 110.9,
+  "text": " Nesse vem um Monster também, muito bom.",
+  "tokens": [
+   50782,
+   426,
+   7357,
+   19053,
+   1105,
+   21059,
+   6274,
+   11,
+   4945,
+   7957,
+   13,
+   50964
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.35876286824544273,
+  "compression_ratio": 1.424731182795699,
+  "no_speech_prob": 0.24131304025650024,
+  "words": [
+   {
+    "word": " Nesse",
+    "start": 107.78,
+    "end": 107.9,
+    "probability": 0.9428677558898926
+   },
+   {
+    "word": " vem",
+    "start": 107.9,
+    "end": 108.04,
+    "probability": 0.8392791748046875
+   },
+   {
+    "word": " um",
+    "start": 108.04,
+    "end": 108.42,
+    "probability": 0.9206695556640625
+   },
+   {
+    "word": " Monster",
+    "start": 108.42,
+    "end": 108.94,
+    "probability": 0.856425940990448
+   },
+   {
+    "word": " também,",
+    "start": 108.94,
+    "end": 109.78,
+    "probability": 0.9266180396080017
+   },
+   {
+    "word": " muito",
+    "start": 109.9,
+    "end": 110.36,
+    "probability": 0.9816511869430542
+   },
+   {
+    "word": " bom.",
+    "start": 110.36,
+    "end": 110.9,
+    "probability": 0.9985557198524475
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "seek": 9892,
+  "start": 112.28,
+  "end": 113.66,
+  "text": " O que mais temos aqui?",
+  "tokens": [
+   50964,
+   422,
+   631,
+   2420,
+   14247,
+   3871,
+   30,
+   51114
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.35876286824544273,
+  "compression_ratio": 1.424731182795699,
+  "no_speech_prob": 0.24131304025650024,
+  "words": [
+   {
+    "word": " O",
+    "start": 112.28,
+    "end": 112.36,
+    "probability": 0.6201807260513306
+   },
+   {
+    "word": " que",
+    "start": 112.36,
+    "end": 112.48,
+    "probability": 0.9873401522636414
+   },
+   {
+    "word": " mais",
+    "start": 112.48,
+    "end": 112.72,
+    "probability": 0.9948410391807556
+   },
+   {
+    "word": " temos",
+    "start": 112.72,
+    "end": 113.02,
+    "probability": 0.9888064861297607
+   },
+   {
+    "word": " aqui?",
+    "start": 113.02,
+    "end": 113.66,
+    "probability": 0.9911626577377319
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "seek": 9892,
+  "start": 114.94,
+  "end": 117.88,
+  "text": " Champuzinho pra lavar o cabelo, condicionador.",
+  "tokens": [
+   51114,
+   9863,
+   3334,
+   7775,
+   3206,
+   635,
+   8517,
+   277,
+   5487,
+   10590,
+   11,
+   2224,
+   18899,
+   5409,
+   13,
+   51314
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.35876286824544273,
+  "compression_ratio": 1.424731182795699,
+  "no_speech_prob": 0.24131304025650024,
+  "words": [
+   {
+    "word": " Champuzinho",
+    "start": 114.94,
+    "end": 115.6,
+    "probability": 0.6152141392230988
+   },
+   {
+    "word": " pra",
+    "start": 115.6,
+    "end": 115.82,
+    "probability": 0.6285626292228699
+   },
+   {
+    "word": " lavar",
+    "start": 115.82,
+    "end": 116.1,
+    "probability": 0.996843695640564
+   },
+   {
+    "word": " o",
+    "start": 116.1,
+    "end": 116.3,
+    "probability": 0.991231381893158
+   },
+   {
+    "word": " cabelo,",
+    "start": 116.3,
+    "end": 116.82,
+    "probability": 0.9994799792766571
+   },
+   {
+    "word": " condicionador.",
+    "start": 117.08,
+    "end": 117.88,
+    "probability": 0.988123337427775
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "seek": 9892,
+  "start": 118.1,
+  "end": 120.68,
+  "text": " Vem um kit da Ciage da Eudora.",
+  "tokens": [
+   51314,
+   691,
+   443,
+   1105,
+   8260,
+   1120,
+   20188,
+   609,
+   1120,
+   462,
+   532,
+   3252,
+   13,
+   51464
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.35876286824544273,
+  "compression_ratio": 1.424731182795699,
+  "no_speech_prob": 0.24131304025650024,
+  "words": [
+   {
+    "word": " Vem",
+    "start": 118.1,
+    "end": 118.3,
+    "probability": 0.9224067032337189
+   },
+   {
+    "word": " um",
+    "start": 118.3,
+    "end": 118.44,
+    "probability": 0.7737195491790771
+   },
+   {
+    "word": " kit",
+    "start": 118.44,
+    "end": 118.6,
+    "probability": 0.9644846320152283
+   },
+   {
+    "word": " da",
+    "start": 118.6,
+    "end": 118.96,
+    "probability": 0.9825294017791748
+   },
+   {
+    "word": " Ciage",
+    "start": 118.96,
+    "end": 119.4,
+    "probability": 0.3488559126853943
+   },
+   {
+    "word": " da",
+    "start": 119.4,
+    "end": 119.6,
+    "probability": 0.5731059312820435
+   },
+   {
+    "word": " Eudora.",
+    "start": 119.6,
+    "end": 120.68,
+    "probability": 0.8627704183260599
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "seek": 9892,
+  "start": 121.94,
+  "end": 123.6,
+  "text": " Vem um wafer.",
+  "tokens": [
+   51464,
+   691,
+   443,
+   1105,
+   5406,
+   612,
+   13,
+   51614
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.35876286824544273,
+  "compression_ratio": 1.424731182795699,
+  "no_speech_prob": 0.24131304025650024,
+  "words": [
+   {
+    "word": " Vem",
+    "start": 121.94,
+    "end": 122.22,
+    "probability": 0.9372939467430115
+   },
+   {
+    "word": " um",
+    "start": 122.22,
+    "end": 122.64,
+    "probability": 0.9906313419342041
+   },
+   {
+    "word": " wafer.",
+    "start": 122.64,
+    "end": 123.6,
+    "probability": 0.9262045323848724
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "seek": 12360,
+  "start": 124.42,
+  "end": 129.42,
+  "text": " Toda vez que eu peguei esses wafers no kit, ele veio múcho.",
+  "tokens": [
+   50364,
+   2465,
+   64,
+   5715,
+   631,
+   2228,
+   520,
+   11929,
+   72,
+   18966,
+   261,
+   2792,
+   433,
+   572,
+   8260,
+   11,
+   1118,
+   41164,
+   275,
+   2481,
+   5738,
+   13,
+   50654
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.33273942129952566,
+  "compression_ratio": 1.543956043956044,
+  "no_speech_prob": 0.16256600618362427,
+  "words": [
+   {
+    "word": " Toda",
+    "start": 124.42,
+    "end": 125.02,
+    "probability": 0.6452397108078003
+   },
+   {
+    "word": " vez",
+    "start": 125.02,
+    "end": 125.22,
+    "probability": 0.990085244178772
+   },
+   {
+    "word": " que",
+    "start": 125.22,
+    "end": 125.3,
+    "probability": 0.9968505501747131
+   },
+   {
+    "word": " eu",
+    "start": 125.3,
+    "end": 125.42,
+    "probability": 0.8821924328804016
+   },
+   {
+    "word": " peguei",
+    "start": 125.42,
+    "end": 125.72,
+    "probability": 0.994673470656077
+   },
+   {
+    "word": " esses",
+    "start": 125.72,
+    "end": 126.14,
+    "probability": 0.7696105241775513
+   },
+   {
+    "word": " wafers",
+    "start": 126.14,
+    "end": 126.94,
+    "probability": 0.8481664856274923
+   },
+   {
+    "word": " no",
+    "start": 126.94,
+    "end": 127.88,
+    "probability": 0.8395234942436218
+   },
+   {
+    "word": " kit,",
+    "start": 127.88,
+    "end": 128.34,
+    "probability": 0.9671556353569031
+   },
+   {
+    "word": " ele",
+    "start": 128.6,
+    "end": 128.62,
+    "probability": 0.7824286222457886
+   },
+   {
+    "word": " veio",
+    "start": 128.62,
+    "end": 128.8,
+    "probability": 0.9559390544891357
+   },
+   {
+    "word": " múcho.",
+    "start": 128.8,
+    "end": 129.42,
+    "probability": 0.5515155543883642
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "seek": 12360,
+  "start": 129.86,
+  "end": 133.78,
+  "text": " Infelizmente, na maioria deles, os que eu peguei vieram múcho.",
+  "tokens": [
+   50654,
+   11537,
+   338,
+   590,
+   4082,
+   11,
+   1667,
+   44384,
+   30789,
+   11,
+   3003,
+   631,
+   2228,
+   520,
+   11929,
+   72,
+   17634,
+   335,
+   275,
+   2481,
+   5738,
+   13,
+   50872
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.33273942129952566,
+  "compression_ratio": 1.543956043956044,
+  "no_speech_prob": 0.16256600618362427,
+  "words": [
+   {
+    "word": " Infelizmente,",
+    "start": 129.86,
+    "end": 130.46,
+    "probability": 0.9882353246212006
+   },
+   {
+    "word": " na",
+    "start": 130.58,
+    "end": 130.62,
+    "probability": 0.9748411774635315
+   },
+   {
+    "word": " maioria",
+    "start": 130.62,
+    "end": 131.02,
+    "probability": 0.9981334805488586
+   },
+   {
+    "word": " deles,",
+    "start": 131.02,
+    "end": 131.62,
+    "probability": 0.9606749415397644
+   },
+   {
+    "word": " os",
+    "start": 131.9,
+    "end": 132.18,
+    "probability": 0.4984174072742462
+   },
+   {
+    "word": " que",
+    "start": 132.18,
+    "end": 132.3,
+    "probability": 0.989816427230835
+   },
+   {
+    "word": " eu",
+    "start": 132.3,
+    "end": 132.48,
+    "probability": 0.9721335172653198
+   },
+   {
+    "word": " peguei",
+    "start": 132.48,
+    "end": 132.78,
+    "probability": 0.9960458477338155
+   },
+   {
+    "word": " vieram",
+    "start": 132.78,
+    "end": 133.08,
+    "probability": 0.8786623477935791
+   },
+   {
+    "word": " múcho.",
+    "start": 133.08,
+    "end": 133.78,
+    "probability": 0.9234610795974731
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "seek": 12360,
+  "start": 134.04,
+  "end": 137.58,
+  "text": " Mas veio um ades também, um suquinho ades.",
+  "tokens": [
+   50872,
+   5224,
+   41164,
+   1105,
+   614,
+   279,
+   6274,
+   11,
+   1105,
+   459,
+   27339,
+   614,
+   279,
+   13,
+   51048
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.33273942129952566,
+  "compression_ratio": 1.543956043956044,
+  "no_speech_prob": 0.16256600618362427,
+  "words": [
+   {
+    "word": " Mas",
+    "start": 134.04,
+    "end": 134.2,
+    "probability": 0.8321803212165833
+   },
+   {
+    "word": " veio",
+    "start": 134.2,
+    "end": 134.34,
+    "probability": 0.7159665822982788
+   },
+   {
+    "word": " um",
+    "start": 134.34,
+    "end": 134.62,
+    "probability": 0.9518657326698303
+   },
+   {
+    "word": " ades",
+    "start": 134.62,
+    "end": 134.94,
+    "probability": 0.41662146151065826
+   },
+   {
+    "word": " também,",
+    "start": 134.94,
+    "end": 135.44,
+    "probability": 0.8830817341804504
+   },
+   {
+    "word": " um",
+    "start": 135.58,
+    "end": 135.66,
+    "probability": 0.9044152498245239
+   },
+   {
+    "word": " suquinho",
+    "start": 135.66,
+    "end": 136.08,
+    "probability": 0.8330695927143097
+   },
+   {
+    "word": " ades.",
+    "start": 136.08,
+    "end": 137.58,
+    "probability": 0.9199901521205902
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "seek": 12360,
+  "start": 139.74,
+  "end": 141.86,
+  "text": " Ai, veio esse gelzinho carbo.",
+  "tokens": [
+   51148,
+   16993,
+   11,
+   41164,
+   6755,
+   4087,
+   31282,
+   1032,
+   1763,
+   13,
+   51274
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.33273942129952566,
+  "compression_ratio": 1.543956043956044,
+  "no_speech_prob": 0.16256600618362427,
+  "words": [
+   {
+    "word": " Ai,",
+    "start": 139.74,
+    "end": 140.04,
+    "probability": 0.4076150953769684
+   },
+   {
+    "word": " veio",
+    "start": 140.22,
+    "end": 140.24,
+    "probability": 0.8604040145874023
+   },
+   {
+    "word": " esse",
+    "start": 140.24,
+    "end": 140.54,
+    "probability": 0.9891669750213623
+   },
+   {
+    "word": " gelzinho",
+    "start": 140.54,
+    "end": 141.28,
+    "probability": 0.9488588273525238
+   },
+   {
+    "word": " carbo.",
+    "start": 141.28,
+    "end": 141.86,
+    "probability": 0.8293658494949341
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "seek": 12360,
+  "start": 141.86,
+  "end": 148.38,
+  "text": " Gente, esse gelzinho carbo sabor cacau foi um dos melhores que eu provei esse ano.",
+  "tokens": [
+   51274,
+   38799,
+   11,
+   6755,
+   4087,
+   31282,
+   1032,
+   1763,
+   48648,
+   269,
+   326,
+   1459,
+   6901,
+   1105,
+   4491,
+   46807,
+   631,
+   2228,
+   7081,
+   72,
+   6755,
+   19816,
+   13,
+   51608
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.33273942129952566,
+  "compression_ratio": 1.543956043956044,
+  "no_speech_prob": 0.16256600618362427,
+  "words": [
+   {
+    "word": " Gente,",
+    "start": 141.86,
+    "end": 142.22,
+    "probability": 0.9788546562194824
+   },
+   {
+    "word": " esse",
+    "start": 142.32,
+    "end": 142.56,
+    "probability": 0.9967944025993347
+   },
+   {
+    "word": " gelzinho",
+    "start": 142.56,
+    "end": 143.2,
+    "probability": 0.9987978935241699
+   },
+   {
+    "word": " carbo",
+    "start": 143.2,
+    "end": 143.72,
+    "probability": 0.9903016090393066
+   },
+   {
+    "word": " sabor",
+    "start": 143.72,
+    "end": 144.26,
+    "probability": 0.8870641589164734
+   },
+   {
+    "word": " cacau",
+    "start": 144.26,
+    "end": 145.32,
+    "probability": 0.9819708069165548
+   },
+   {
+    "word": " foi",
+    "start": 145.32,
+    "end": 145.8,
+    "probability": 0.7954597473144531
+   },
+   {
+    "word": " um",
+    "start": 145.8,
+    "end": 146.08,
+    "probability": 0.9965527057647705
+   },
+   {
+    "word": " dos",
+    "start": 146.08,
+    "end": 146.32,
+    "probability": 0.9979986548423767
+   },
+   {
+    "word": " melhores",
+    "start": 146.32,
+    "end": 146.86,
+    "probability": 0.9970610737800598
+   },
+   {
+    "word": " que",
+    "start": 146.86,
+    "end": 147.14,
+    "probability": 0.9877512454986572
+   },
+   {
+    "word": " eu",
+    "start": 147.14,
+    "end": 147.36,
+    "probability": 0.9679370522499084
+   },
+   {
+    "word": " provei",
+    "start": 147.36,
+    "end": 147.78,
+    "probability": 0.9843124449253082
+   },
+   {
+    "word": " esse",
+    "start": 147.78,
+    "end": 148.06,
+    "probability": 0.9578331708908081
+   },
+   {
+    "word": " ano.",
+    "start": 148.06,
+    "end": 148.38,
+    "probability": 0.9994240999221802
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "seek": 14838,
+  "start": 148.38,
+  "end": 158.79999999999998,
+  "text": " eu super recomendo, é da Essential Nutrition, muito gostosinho.",
+  "tokens": [
+   50364,
+   2228,
+   1687,
+   23334,
+   3999,
+   11,
+   1136,
+   1120,
+   49736,
+   19861,
+   32938,
+   11,
+   4945,
+   13188,
+   329,
+   7775,
+   13,
+   50885
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.3914531171321869,
+  "compression_ratio": 1.3896103896103895,
+  "no_speech_prob": 0.33912423253059387,
+  "words": [
+   {
+    "word": " eu",
+    "start": 148.38,
+    "end": 148.7,
+    "probability": 0.3480992615222931
+   },
+   {
+    "word": " super",
+    "start": 148.7,
+    "end": 149.0,
+    "probability": 0.9664390683174133
+   },
+   {
+    "word": " recomendo,",
+    "start": 149.0,
+    "end": 150.56,
+    "probability": 0.9910268783569336
+   },
+   {
+    "word": " é",
+    "start": 151.6,
+    "end": 151.74,
+    "probability": 0.6203469038009644
+   },
+   {
+    "word": " da",
+    "start": 151.74,
+    "end": 152.0,
+    "probability": 0.9685776829719543
+   },
+   {
+    "word": " Essential",
+    "start": 152.0,
+    "end": 152.64,
+    "probability": 0.6046580076217651
+   },
+   {
+    "word": " Nutrition,",
+    "start": 152.64,
+    "end": 156.32,
+    "probability": 0.9896462559700012
+   },
+   {
+    "word": " muito",
+    "start": 157.62,
+    "end": 157.7,
+    "probability": 0.3513416051864624
+   },
+   {
+    "word": " gostosinho.",
+    "start": 157.7,
+    "end": 158.79999999999998,
+    "probability": 0.976480225721995
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "seek": 14838,
+  "start": 161.0,
+  "end": 167.26,
+  "text": " Paçoquinhas, muito bom! Eu nunca testei comer paçoquinha enquanto eu corro,",
+  "tokens": [
+   50885,
+   3426,
+   8560,
+   358,
+   28881,
+   11,
+   4945,
+   7957,
+   0,
+   2186,
+   13768,
+   1500,
+   17067,
+   16510,
+   2502,
+   8560,
+   358,
+   6727,
+   31749,
+   2228,
+   45125,
+   11,
+   51330
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.3914531171321869,
+  "compression_ratio": 1.3896103896103895,
+  "no_speech_prob": 0.33912423253059387,
+  "words": [
+   {
+    "word": " Paçoquinhas,",
+    "start": 161.0,
+    "end": 161.76,
+    "probability": 0.8182749301195145
+   },
+   {
+    "word": " muito",
+    "start": 162.02,
+    "end": 162.64,
+    "probability": 0.9708397388458252
+   },
+   {
+    "word": " bom!",
+    "start": 162.64,
+    "end": 163.08,
+    "probability": 0.9644671082496643
+   },
+   {
+    "word": " Eu",
+    "start": 163.86,
+    "end": 164.08,
+    "probability": 0.9235038757324219
+   },
+   {
+    "word": " nunca",
+    "start": 164.08,
+    "end": 164.42,
+    "probability": 0.996780514717102
+   },
+   {
+    "word": " testei",
+    "start": 164.42,
+    "end": 165.2,
+    "probability": 0.7468909919261932
+   },
+   {
+    "word": " comer",
+    "start": 165.2,
+    "end": 165.86,
+    "probability": 0.8909850120544434
+   },
+   {
+    "word": " paçoquinha",
+    "start": 165.86,
+    "end": 166.44,
+    "probability": 0.8158638700842857
+   },
+   {
+    "word": " enquanto",
+    "start": 166.44,
+    "end": 166.7,
+    "probability": 0.9494673609733582
+   },
+   {
+    "word": " eu",
+    "start": 166.7,
+    "end": 167.02,
+    "probability": 0.8292578458786011
+   },
+   {
+    "word": " corro,",
+    "start": 167.02,
+    "end": 167.26,
+    "probability": 0.9223470687866211
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "seek": 14838,
+  "start": 167.76,
+  "end": 173.36,
+  "text": " não sei se alguém já testou, mas eu fico com um pouquinho de receio.",
+  "tokens": [
+   51330,
+   2431,
+   10842,
+   369,
+   27052,
+   6242,
+   1500,
+   263,
+   11,
+   2300,
+   2228,
+   283,
+   2789,
+   395,
+   1105,
+   31114,
+   368,
+   2268,
+   1004,
+   13,
+   51604
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.3914531171321869,
+  "compression_ratio": 1.3896103896103895,
+  "no_speech_prob": 0.33912423253059387,
+  "words": [
+   {
+    "word": " não",
+    "start": 167.76,
+    "end": 167.86,
+    "probability": 0.7883277535438538
+   },
+   {
+    "word": " sei",
+    "start": 167.86,
+    "end": 167.92,
+    "probability": 0.997119665145874
+   },
+   {
+    "word": " se",
+    "start": 167.92,
+    "end": 168.06,
+    "probability": 0.9911260008811951
+   },
+   {
+    "word": " alguém",
+    "start": 168.06,
+    "end": 168.32,
+    "probability": 0.9834807515144348
+   },
+   {
+    "word": " já",
+    "start": 168.32,
+    "end": 168.62,
+    "probability": 0.9925041198730469
+   },
+   {
+    "word": " testou,",
+    "start": 168.62,
+    "end": 169.36,
+    "probability": 0.9960615336894989
+   },
+   {
+    "word": " mas",
+    "start": 169.78,
+    "end": 169.96,
+    "probability": 0.9840881824493408
+   },
+   {
+    "word": " eu",
+    "start": 169.96,
+    "end": 171.18,
+    "probability": 0.9883449077606201
+   },
+   {
+    "word": " fico",
+    "start": 171.18,
+    "end": 171.42,
+    "probability": 0.9935499727725983
+   },
+   {
+    "word": " com",
+    "start": 171.42,
+    "end": 171.68,
+    "probability": 0.9730389714241028
+   },
+   {
+    "word": " um",
+    "start": 171.68,
+    "end": 171.84,
+    "probability": 0.990835428237915
+   },
+   {
+    "word": " pouquinho",
+    "start": 171.84,
+    "end": 172.04,
+    "probability": 0.983098566532135
+   },
+   {
+    "word": " de",
+    "start": 172.04,
+    "end": 172.52,
+    "probability": 0.9975718855857849
+   },
+   {
+    "word": " receio.",
+    "start": 172.52,
+    "end": 173.36,
+    "probability": 0.9949115812778473
+   }
+  ]
+ },
+ {
+  "id": 27,
+  "seek": 17336,
+  "start": 173.36,
+  "end": 184.54,
+  "text": " Que mais temos nesse kit? Uau, suplemento alimentar em pó. Esse eu nunca tinha visto.",
+  "tokens": [
+   50364,
+   4493,
+   2420,
+   14247,
+   18270,
+   8260,
+   30,
+   624,
+   1459,
+   11,
+   459,
+   43704,
+   78,
+   17043,
+   289,
+   846,
+   28157,
+   13,
+   18814,
+   2228,
+   13768,
+   13574,
+   17558,
+   13,
+   50964
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.3177149479205792,
+  "compression_ratio": 1.2377622377622377,
+  "no_speech_prob": 0.2904103696346283,
+  "words": [
+   {
+    "word": " Que",
+    "start": 173.36,
+    "end": 174.46,
+    "probability": 0.1912025362253189
+   },
+   {
+    "word": " mais",
+    "start": 174.46,
+    "end": 175.02,
+    "probability": 0.9886089563369751
+   },
+   {
+    "word": " temos",
+    "start": 175.02,
+    "end": 175.46,
+    "probability": 0.9733484387397766
+   },
+   {
+    "word": " nesse",
+    "start": 175.46,
+    "end": 175.88,
+    "probability": 0.9475517272949219
+   },
+   {
+    "word": " kit?",
+    "start": 175.88,
+    "end": 176.84,
+    "probability": 0.9438008069992065
+   },
+   {
+    "word": " Uau,",
+    "start": 179.66,
+    "end": 180.34,
+    "probability": 0.742693156003952
+   },
+   {
+    "word": " suplemento",
+    "start": 180.7,
+    "end": 181.36,
+    "probability": 0.8649026354153951
+   },
+   {
+    "word": " alimentar",
+    "start": 181.36,
+    "end": 182.08,
+    "probability": 0.9871773421764374
+   },
+   {
+    "word": " em",
+    "start": 182.08,
+    "end": 182.42,
+    "probability": 0.995354175567627
+   },
+   {
+    "word": " pó.",
+    "start": 182.42,
+    "end": 182.62,
+    "probability": 0.9947689771652222
+   },
+   {
+    "word": " Esse",
+    "start": 182.88,
+    "end": 183.12,
+    "probability": 0.9701682329177856
+   },
+   {
+    "word": " eu",
+    "start": 183.12,
+    "end": 183.18,
+    "probability": 0.8843242526054382
+   },
+   {
+    "word": " nunca",
+    "start": 183.18,
+    "end": 183.52,
+    "probability": 0.9954540729522705
+   },
+   {
+    "word": " tinha",
+    "start": 183.52,
+    "end": 183.86,
+    "probability": 0.9957928657531738
+   },
+   {
+    "word": " visto.",
+    "start": 183.86,
+    "end": 184.54,
+    "probability": 0.9991381168365479
+   }
+  ]
+ },
+ {
+  "id": 28,
+  "seek": 17336,
+  "start": 186.56,
+  "end": 192.28,
+  "text": " Tem vários princípios aqui, eu não sei muito bem para que ele serve, mas é esse daqui.",
+  "tokens": [
+   50964,
+   8095,
+   29830,
+   3024,
+   66,
+   28236,
+   2717,
+   3871,
+   11,
+   2228,
+   2431,
+   10842,
+   4945,
+   7577,
+   1690,
+   631,
+   1118,
+   4596,
+   11,
+   2300,
+   1136,
+   6755,
+   30485,
+   13,
+   51314
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.3177149479205792,
+  "compression_ratio": 1.2377622377622377,
+  "no_speech_prob": 0.2904103696346283,
+  "words": [
+   {
+    "word": " Tem",
+    "start": 186.56,
+    "end": 186.74,
+    "probability": 0.942926824092865
+   },
+   {
+    "word": " vários",
+    "start": 186.74,
+    "end": 187.24,
+    "probability": 0.9930207133293152
+   },
+   {
+    "word": " princípios",
+    "start": 187.24,
+    "end": 188.02,
+    "probability": 0.99089215695858
+   },
+   {
+    "word": " aqui,",
+    "start": 188.02,
+    "end": 188.7,
+    "probability": 0.9669394493103027
+   },
+   {
+    "word": " eu",
+    "start": 188.94,
+    "end": 189.12,
+    "probability": 0.6867530345916748
+   },
+   {
+    "word": " não",
+    "start": 189.12,
+    "end": 189.36,
+    "probability": 0.9929699301719666
+   },
+   {
+    "word": " sei",
+    "start": 189.36,
+    "end": 189.48,
+    "probability": 0.9978777170181274
+   },
+   {
+    "word": " muito",
+    "start": 189.48,
+    "end": 189.78,
+    "probability": 0.9626856446266174
+   },
+   {
+    "word": " bem",
+    "start": 189.78,
+    "end": 189.96,
+    "probability": 0.9910781979560852
+   },
+   {
+    "word": " para",
+    "start": 189.96,
+    "end": 190.18,
+    "probability": 0.4067891240119934
+   },
+   {
+    "word": " que",
+    "start": 190.18,
+    "end": 190.32,
+    "probability": 0.9807804226875305
+   },
+   {
+    "word": " ele",
+    "start": 190.32,
+    "end": 190.66,
+    "probability": 0.7030134201049805
+   },
+   {
+    "word": " serve,",
+    "start": 190.66,
+    "end": 191.0,
+    "probability": 0.9974325299263
+   },
+   {
+    "word": " mas",
+    "start": 191.12,
+    "end": 191.32,
+    "probability": 0.9459971785545349
+   },
+   {
+    "word": " é",
+    "start": 191.32,
+    "end": 191.42,
+    "probability": 0.8468419313430786
+   },
+   {
+    "word": " esse",
+    "start": 191.42,
+    "end": 191.64,
+    "probability": 0.9844852685928345
+   },
+   {
+    "word": " daqui.",
+    "start": 191.64,
+    "end": 192.28,
+    "probability": 0.937703549861908
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "seek": 19228,
+  "start": 192.28,
+  "end": 202.28,
+  "text": " Beta, Beta-Action, Beta-Limini, Palatinose, Magnésio, Taurina.",
+  "tokens": [
+   50364,
+   33286,
+   11,
+   33286,
+   12,
+   32,
+   882,
+   11,
+   33286,
+   12,
+   43,
+   332,
+   3812,
+   11,
+   6116,
+   22685,
+   541,
+   11,
+   19664,
+   2191,
+   1004,
+   11,
+   314,
+   3463,
+   1426,
+   13,
+   50864
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.21741629661397732,
+  "compression_ratio": 1.4146341463414633,
+  "no_speech_prob": 0.4443233609199524,
+  "words": [
+   {
+    "word": " Beta,",
+    "start": 192.28,
+    "end": 193.48,
+    "probability": 0.19606316089630127
+   },
+   {
+    "word": " Beta",
+    "start": 194.42,
+    "end": 194.9,
+    "probability": 0.4406779408454895
+   },
+   {
+    "word": "-Action,",
+    "start": 194.9,
+    "end": 195.6,
+    "probability": 0.5613948404788971
+   },
+   {
+    "word": " Beta",
+    "start": 196.34,
+    "end": 196.66,
+    "probability": 0.9303115606307983
+   },
+   {
+    "word": "-Limini,",
+    "start": 196.66,
+    "end": 197.66,
+    "probability": 0.7629659175872803
+   },
+   {
+    "word": " Palatinose,",
+    "start": 198.08,
+    "end": 199.64,
+    "probability": 0.9402396480242411
+   },
+   {
+    "word": " Magnésio,",
+    "start": 200.04,
+    "end": 201.1,
+    "probability": 0.8808678388595581
+   },
+   {
+    "word": " Taurina.",
+    "start": 201.34,
+    "end": 202.28,
+    "probability": 0.81099400917689
+   }
+  ]
+ },
+ {
+  "id": 30,
+  "seek": 19228,
+  "start": 203.18,
+  "end": 212.1,
+  "text": " Muito interessante, depois eu vou dar uma pesquisada. Nunca tomei. Eu fico com receio de tomar coisas que eu nunca tinha tomado.",
+  "tokens": [
+   50864,
+   31824,
+   24372,
+   11,
+   13880,
+   2228,
+   6008,
+   4072,
+   2772,
+   9262,
+   15398,
+   1538,
+   13,
+   23696,
+   496,
+   281,
+   1398,
+   72,
+   13,
+   2186,
+   283,
+   2789,
+   395,
+   2268,
+   1004,
+   368,
+   22048,
+   14567,
+   631,
+   2228,
+   13768,
+   13574,
+   2916,
+   1573,
+   13,
+   51364
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.21741629661397732,
+  "compression_ratio": 1.4146341463414633,
+  "no_speech_prob": 0.4443233609199524,
+  "words": [
+   {
+    "word": " Muito",
+    "start": 203.18,
+    "end": 203.34,
+    "probability": 0.9424088001251221
+   },
+   {
+    "word": " interessante,",
+    "start": 203.34,
+    "end": 203.94,
+    "probability": 0.9881061315536499
+   },
+   {
+    "word": " depois",
+    "start": 204.06,
+    "end": 204.32,
+    "probability": 0.986244261264801
+   },
+   {
+    "word": " eu",
+    "start": 204.32,
+    "end": 204.54,
+    "probability": 0.9490890502929688
+   },
+   {
+    "word": " vou",
+    "start": 204.54,
+    "end": 204.94,
+    "probability": 0.9958784580230713
+   },
+   {
+    "word": " dar",
+    "start": 204.94,
+    "end": 205.06,
+    "probability": 0.9746360778808594
+   },
+   {
+    "word": " uma",
+    "start": 205.06,
+    "end": 205.26,
+    "probability": 0.9954776167869568
+   },
+   {
+    "word": " pesquisada.",
+    "start": 205.26,
+    "end": 206.32,
+    "probability": 0.9884562095006307
+   },
+   {
+    "word": " Nunca",
+    "start": 206.56,
+    "end": 206.88,
+    "probability": 0.9397388994693756
+   },
+   {
+    "word": " tomei.",
+    "start": 206.88,
+    "end": 207.84,
+    "probability": 0.9976362784703573
+   },
+   {
+    "word": " Eu",
+    "start": 208.16,
+    "end": 208.36,
+    "probability": 0.9474433064460754
+   },
+   {
+    "word": " fico",
+    "start": 208.36,
+    "end": 208.5,
+    "probability": 0.9971477091312408
+   },
+   {
+    "word": " com",
+    "start": 208.5,
+    "end": 208.74,
+    "probability": 0.9975456595420837
+   },
+   {
+    "word": " receio",
+    "start": 208.74,
+    "end": 209.2,
+    "probability": 0.9901209771633148
+   },
+   {
+    "word": " de",
+    "start": 209.2,
+    "end": 209.4,
+    "probability": 0.9966005682945251
+   },
+   {
+    "word": " tomar",
+    "start": 209.4,
+    "end": 209.56,
+    "probability": 0.9962331652641296
+   },
+   {
+    "word": " coisas",
+    "start": 209.56,
+    "end": 209.88,
+    "probability": 0.9904348850250244
+   },
+   {
+    "word": " que",
+    "start": 209.88,
+    "end": 210.06,
+    "probability": 0.9968867897987366
+   },
+   {
+    "word": " eu",
+    "start": 210.06,
+    "end": 210.22,
+    "probability": 0.9361061453819275
+   },
+   {
+    "word": " nunca",
+    "start": 210.22,
+    "end": 210.48,
+    "probability": 0.9971055388450623
+   },
+   {
+    "word": " tinha",
+    "start": 210.48,
+    "end": 211.3,
+    "probability": 0.9924692511558533
+   },
+   {
+    "word": " tomado.",
+    "start": 211.3,
+    "end": 212.1,
+    "probability": 0.9919006824493408
+   }
+  ]
+ },
+ {
+  "id": 31,
+  "seek": 19228,
+  "start": 214.36,
+  "end": 220.92,
+  "text": " E eletrólitos, bem bacana. Eu transpiro bastante durante a corrida, então pra mim é muito bom.",
+  "tokens": [
+   51364,
+   462,
+   806,
+   302,
+   11721,
+   75,
+   11343,
+   11,
+   7577,
+   6857,
+   2095,
+   13,
+   2186,
+   7132,
+   5182,
+   14651,
+   14427,
+   257,
+   38576,
+   2887,
+   11,
+   9071,
+   3206,
+   12247,
+   1136,
+   4945,
+   7957,
+   13,
+   51814
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.21741629661397732,
+  "compression_ratio": 1.4146341463414633,
+  "no_speech_prob": 0.4443233609199524,
+  "words": [
+   {
+    "word": " E",
+    "start": 214.36,
+    "end": 215.0,
+    "probability": 0.9784964323043823
+   },
+   {
+    "word": " eletrólitos,",
+    "start": 215.0,
+    "end": 215.64,
+    "probability": 0.8013805687427521
+   },
+   {
+    "word": " bem",
+    "start": 216.12,
+    "end": 216.32,
+    "probability": 0.9929981231689453
+   },
+   {
+    "word": " bacana.",
+    "start": 216.32,
+    "end": 216.92,
+    "probability": 0.9963359832763672
+   },
+   {
+    "word": " Eu",
+    "start": 217.24,
+    "end": 217.48,
+    "probability": 0.9896385669708252
+   },
+   {
+    "word": " transpiro",
+    "start": 217.48,
+    "end": 217.9,
+    "probability": 0.9981762766838074
+   },
+   {
+    "word": " bastante",
+    "start": 217.9,
+    "end": 218.64,
+    "probability": 0.9938552975654602
+   },
+   {
+    "word": " durante",
+    "start": 218.64,
+    "end": 219.02,
+    "probability": 0.9940650463104248
+   },
+   {
+    "word": " a",
+    "start": 219.02,
+    "end": 219.32,
+    "probability": 0.9979541301727295
+   },
+   {
+    "word": " corrida,",
+    "start": 219.32,
+    "end": 219.6,
+    "probability": 0.9969319105148315
+   },
+   {
+    "word": " então",
+    "start": 219.62,
+    "end": 219.82,
+    "probability": 0.9930250644683838
+   },
+   {
+    "word": " pra",
+    "start": 219.82,
+    "end": 220.0,
+    "probability": 0.5673126578330994
+   },
+   {
+    "word": " mim",
+    "start": 220.0,
+    "end": 220.18,
+    "probability": 0.996039628982544
+   },
+   {
+    "word": " é",
+    "start": 220.18,
+    "end": 220.28,
+    "probability": 0.9652137756347656
+   },
+   {
+    "word": " muito",
+    "start": 220.28,
+    "end": 220.7,
+    "probability": 0.9980233907699585
+   },
+   {
+    "word": " bom.",
+    "start": 220.7,
+    "end": 220.92,
+    "probability": 0.9994838237762451
+   }
+  ]
+ },
+ {
+  "id": 32,
+  "seek": 22092,
+  "start": 220.92,
+  "end": 232.94,
+  "text": " E aqui veio também... Ah, que bacana! Para colocar o número de peito. Eu tenho o meu, comprei um, mas",
+  "tokens": [
+   50364,
+   462,
+   3871,
+   41164,
+   6274,
+   485,
+   2438,
+   11,
+   631,
+   6857,
+   2095,
+   0,
+   11107,
+   17568,
+   277,
+   14959,
+   368,
+   520,
+   3528,
+   13,
+   2186,
+   14291,
+   277,
+   9230,
+   11,
+   715,
+   10271,
+   1105,
+   11,
+   2300,
+   50976
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.2615510213006403,
+  "compression_ratio": 1.441860465116279,
+  "no_speech_prob": 0.6395577788352966,
+  "words": [
+   {
+    "word": " E",
+    "start": 220.92,
+    "end": 222.16,
+    "probability": 0.367391973733902
+   },
+   {
+    "word": " aqui",
+    "start": 222.16,
+    "end": 222.68,
+    "probability": 0.9587768316268921
+   },
+   {
+    "word": " veio",
+    "start": 222.68,
+    "end": 223.02,
+    "probability": 0.9507809281349182
+   },
+   {
+    "word": " também...",
+    "start": 223.02,
+    "end": 226.68,
+    "probability": 0.7833838760852814
+   },
+   {
+    "word": " Ah,",
+    "start": 226.68,
+    "end": 227.16,
+    "probability": 0.4575383961200714
+   },
+   {
+    "word": " que",
+    "start": 227.16,
+    "end": 227.34,
+    "probability": 0.994042694568634
+   },
+   {
+    "word": " bacana!",
+    "start": 227.34,
+    "end": 227.88,
+    "probability": 0.9989999830722809
+   },
+   {
+    "word": " Para",
+    "start": 227.92,
+    "end": 228.04,
+    "probability": 0.4875035285949707
+   },
+   {
+    "word": " colocar",
+    "start": 228.04,
+    "end": 228.4,
+    "probability": 0.9932799935340881
+   },
+   {
+    "word": " o",
+    "start": 228.4,
+    "end": 228.52,
+    "probability": 0.9855170845985413
+   },
+   {
+    "word": " número",
+    "start": 228.52,
+    "end": 228.78,
+    "probability": 0.9892392158508301
+   },
+   {
+    "word": " de",
+    "start": 228.78,
+    "end": 229.12,
+    "probability": 0.9973030090332031
+   },
+   {
+    "word": " peito.",
+    "start": 229.12,
+    "end": 229.52,
+    "probability": 0.9743770360946655
+   },
+   {
+    "word": " Eu",
+    "start": 229.94,
+    "end": 230.16,
+    "probability": 0.9768030643463135
+   },
+   {
+    "word": " tenho",
+    "start": 230.16,
+    "end": 230.58,
+    "probability": 0.9969390630722046
+   },
+   {
+    "word": " o",
+    "start": 230.58,
+    "end": 231.1,
+    "probability": 0.9271476864814758
+   },
+   {
+    "word": " meu,",
+    "start": 231.1,
+    "end": 231.36,
+    "probability": 0.9959782361984253
+   },
+   {
+    "word": " comprei",
+    "start": 231.52,
+    "end": 232.14,
+    "probability": 0.779721200466156
+   },
+   {
+    "word": " um,",
+    "start": 232.14,
+    "end": 232.48,
+    "probability": 0.9193227887153625
+   },
+   {
+    "word": " mas",
+    "start": 232.54,
+    "end": 232.94,
+    "probability": 0.9708605408668518
+   }
+  ]
+ },
+ {
+  "id": 33,
+  "seek": 22092,
+  "start": 232.94,
+  "end": 239.76,
+  "text": " bem bacana deles mandarem. Essa é a minha última corrida, vai ser no Parque Vila-Lobos. Eu estou muito,",
+  "tokens": [
+   50976,
+   7577,
+   6857,
+   2095,
+   30789,
+   7411,
+   19183,
+   13,
+   22818,
+   1136,
+   257,
+   11720,
+   28118,
+   38576,
+   2887,
+   11,
+   4405,
+   816,
+   572,
+   3457,
+   1077,
+   691,
+   7371,
+   12,
+   43,
+   996,
+   329,
+   13,
+   2186,
+   17660,
+   4945,
+   11,
+   51306
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.2615510213006403,
+  "compression_ratio": 1.441860465116279,
+  "no_speech_prob": 0.6395577788352966,
+  "words": [
+   {
+    "word": " bem",
+    "start": 232.94,
+    "end": 233.26,
+    "probability": 0.6451482772827148
+   },
+   {
+    "word": " bacana",
+    "start": 233.26,
+    "end": 233.6,
+    "probability": 0.9961129724979401
+   },
+   {
+    "word": " deles",
+    "start": 233.6,
+    "end": 233.92,
+    "probability": 0.8866434097290039
+   },
+   {
+    "word": " mandarem.",
+    "start": 233.92,
+    "end": 234.64,
+    "probability": 0.992506742477417
+   },
+   {
+    "word": " Essa",
+    "start": 235.58,
+    "end": 235.74,
+    "probability": 0.929579496383667
+   },
+   {
+    "word": " é",
+    "start": 235.74,
+    "end": 236.02,
+    "probability": 0.7238143086433411
+   },
+   {
+    "word": " a",
+    "start": 236.02,
+    "end": 236.04,
+    "probability": 0.9321749806404114
+   },
+   {
+    "word": " minha",
+    "start": 236.04,
+    "end": 236.24,
+    "probability": 0.999001681804657
+   },
+   {
+    "word": " última",
+    "start": 236.24,
+    "end": 236.66,
+    "probability": 0.993127703666687
+   },
+   {
+    "word": " corrida,",
+    "start": 236.66,
+    "end": 237.18,
+    "probability": 0.9938677549362183
+   },
+   {
+    "word": " vai",
+    "start": 237.34,
+    "end": 237.34,
+    "probability": 0.9489770531654358
+   },
+   {
+    "word": " ser",
+    "start": 237.34,
+    "end": 237.5,
+    "probability": 0.9959696531295776
+   },
+   {
+    "word": " no",
+    "start": 237.5,
+    "end": 237.66,
+    "probability": 0.9857595562934875
+   },
+   {
+    "word": " Parque",
+    "start": 237.66,
+    "end": 237.98,
+    "probability": 0.8134253621101379
+   },
+   {
+    "word": " Vila",
+    "start": 237.98,
+    "end": 238.28,
+    "probability": 0.7972033619880676
+   },
+   {
+    "word": "-Lobos.",
+    "start": 238.28,
+    "end": 238.58,
+    "probability": 0.8835368454456329
+   },
+   {
+    "word": " Eu",
+    "start": 238.66,
+    "end": 238.74,
+    "probability": 0.9234582781791687
+   },
+   {
+    "word": " estou",
+    "start": 238.74,
+    "end": 238.98,
+    "probability": 0.4954272508621216
+   },
+   {
+    "word": " muito,",
+    "start": 238.98,
+    "end": 239.76,
+    "probability": 0.9945306181907654
+   }
+  ]
+ },
+ {
+  "id": 34,
+  "seek": 22092,
+  "start": 240.44,
+  "end": 248.26,
+  "text": " muito empolgada, embora faz uns três meses, desde setembro, que eu acabei me machucando da corrida,",
+  "tokens": [
+   51306,
+   4945,
+   4012,
+   401,
+   70,
+   1538,
+   11,
+   44681,
+   4375,
+   2693,
+   20779,
+   23922,
+   11,
+   10188,
+   992,
+   443,
+   9120,
+   11,
+   631,
+   2228,
+   696,
+   12449,
+   385,
+   2246,
+   1311,
+   1806,
+   1120,
+   38576,
+   2887,
+   11,
+   51746
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.2615510213006403,
+  "compression_ratio": 1.441860465116279,
+  "no_speech_prob": 0.6395577788352966,
+  "words": [
+   {
+    "word": " muito",
+    "start": 240.44,
+    "end": 240.76,
+    "probability": 0.9909825921058655
+   },
+   {
+    "word": " empolgada,",
+    "start": 240.76,
+    "end": 241.42,
+    "probability": 0.9751974493265152
+   },
+   {
+    "word": " embora",
+    "start": 241.74,
+    "end": 242.18,
+    "probability": 0.9957531690597534
+   },
+   {
+    "word": " faz",
+    "start": 242.18,
+    "end": 243.0,
+    "probability": 0.7080308794975281
+   },
+   {
+    "word": " uns",
+    "start": 243.0,
+    "end": 243.38,
+    "probability": 0.9860425591468811
+   },
+   {
+    "word": " três",
+    "start": 243.38,
+    "end": 243.64,
+    "probability": 0.8444856405258179
+   },
+   {
+    "word": " meses,",
+    "start": 243.64,
+    "end": 244.16,
+    "probability": 0.9995937943458557
+   },
+   {
+    "word": " desde",
+    "start": 244.28,
+    "end": 244.62,
+    "probability": 0.9979116320610046
+   },
+   {
+    "word": " setembro,",
+    "start": 244.62,
+    "end": 245.26,
+    "probability": 0.9268038471539816
+   },
+   {
+    "word": " que",
+    "start": 246.18,
+    "end": 246.34,
+    "probability": 0.9442049860954285
+   },
+   {
+    "word": " eu",
+    "start": 246.34,
+    "end": 246.48,
+    "probability": 0.6477025151252747
+   },
+   {
+    "word": " acabei",
+    "start": 246.48,
+    "end": 246.74,
+    "probability": 0.9977981448173523
+   },
+   {
+    "word": " me",
+    "start": 246.74,
+    "end": 247.02,
+    "probability": 0.9921425580978394
+   },
+   {
+    "word": " machucando",
+    "start": 247.02,
+    "end": 247.56,
+    "probability": 0.9964064757029215
+   },
+   {
+    "word": " da",
+    "start": 247.56,
+    "end": 247.78,
+    "probability": 0.4718542993068695
+   },
+   {
+    "word": " corrida,",
+    "start": 247.78,
+    "end": 248.26,
+    "probability": 0.9992919564247131
+   }
+  ]
+ },
+ {
+  "id": 35,
+  "seek": 24826,
+  "start": 248.26,
+  "end": 255.74,
+  "text": " mesmo fazendo acompanhamento. Então, uma das coisas que eu aconselho todo mundo que pensa em fazer",
+  "tokens": [
+   50364,
+   9082,
+   20741,
+   34839,
+   71,
+   8824,
+   13,
+   6469,
+   11,
+   2772,
+   1482,
+   14567,
+   631,
+   2228,
+   696,
+   266,
+   790,
+   1289,
+   5149,
+   7968,
+   631,
+   46909,
+   846,
+   6736,
+   50748
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.1783307271125989,
+  "compression_ratio": 1.6428571428571428,
+  "no_speech_prob": 0.23629745841026306,
+  "words": [
+   {
+    "word": " mesmo",
+    "start": 248.26,
+    "end": 248.72,
+    "probability": 0.5875051617622375
+   },
+   {
+    "word": " fazendo",
+    "start": 248.72,
+    "end": 249.14,
+    "probability": 0.9755880236625671
+   },
+   {
+    "word": " acompanhamento.",
+    "start": 249.14,
+    "end": 250.26,
+    "probability": 0.9847789605458578
+   },
+   {
+    "word": " Então,",
+    "start": 250.54,
+    "end": 250.66,
+    "probability": 0.8739733099937439
+   },
+   {
+    "word": " uma",
+    "start": 250.66,
+    "end": 250.82,
+    "probability": 0.9707928895950317
+   },
+   {
+    "word": " das",
+    "start": 250.82,
+    "end": 251.02,
+    "probability": 0.9978329539299011
+   },
+   {
+    "word": " coisas",
+    "start": 251.02,
+    "end": 251.34,
+    "probability": 0.9981056451797485
+   },
+   {
+    "word": " que",
+    "start": 251.34,
+    "end": 252.08,
+    "probability": 0.9925988912582397
+   },
+   {
+    "word": " eu",
+    "start": 252.08,
+    "end": 253.3,
+    "probability": 0.9421323537826538
+   },
+   {
+    "word": " aconselho",
+    "start": 253.3,
+    "end": 253.72,
+    "probability": 0.9935043752193451
+   },
+   {
+    "word": " todo",
+    "start": 253.72,
+    "end": 253.96,
+    "probability": 0.7006471753120422
+   },
+   {
+    "word": " mundo",
+    "start": 253.96,
+    "end": 254.16,
+    "probability": 0.997468113899231
+   },
+   {
+    "word": " que",
+    "start": 254.16,
+    "end": 254.34,
+    "probability": 0.9743417501449585
+   },
+   {
+    "word": " pensa",
+    "start": 254.34,
+    "end": 254.7,
+    "probability": 0.9788908362388611
+   },
+   {
+    "word": " em",
+    "start": 254.7,
+    "end": 255.32,
+    "probability": 0.9953294992446899
+   },
+   {
+    "word": " fazer",
+    "start": 255.32,
+    "end": 255.74,
+    "probability": 0.9878333806991577
+   }
+  ]
+ },
+ {
+  "id": 36,
+  "seek": 24826,
+  "start": 255.74,
+  "end": 263.1,
+  "text": " corrida, em estar fazendo corrida no próximo ano, é tomar cuidado para não se lesionar. Eu faço",
+  "tokens": [
+   50748,
+   38576,
+   2887,
+   11,
+   846,
+   8755,
+   20741,
+   38576,
+   2887,
+   572,
+   21177,
+   19816,
+   11,
+   1136,
+   22048,
+   31891,
+   1690,
+   2431,
+   369,
+   1512,
+   33639,
+   13,
+   2186,
+   38091,
+   51126
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.1783307271125989,
+  "compression_ratio": 1.6428571428571428,
+  "no_speech_prob": 0.23629745841026306,
+  "words": [
+   {
+    "word": " corrida,",
+    "start": 255.74,
+    "end": 256.3,
+    "probability": 0.8969838917255402
+   },
+   {
+    "word": " em",
+    "start": 256.44,
+    "end": 256.6,
+    "probability": 0.9745202660560608
+   },
+   {
+    "word": " estar",
+    "start": 256.6,
+    "end": 256.82,
+    "probability": 0.8607163429260254
+   },
+   {
+    "word": " fazendo",
+    "start": 256.82,
+    "end": 257.1,
+    "probability": 0.9987009763717651
+   },
+   {
+    "word": " corrida",
+    "start": 257.1,
+    "end": 257.44,
+    "probability": 0.9949448704719543
+   },
+   {
+    "word": " no",
+    "start": 257.44,
+    "end": 257.58,
+    "probability": 0.9727318286895752
+   },
+   {
+    "word": " próximo",
+    "start": 257.58,
+    "end": 257.88,
+    "probability": 0.9972330927848816
+   },
+   {
+    "word": " ano,",
+    "start": 257.88,
+    "end": 258.18,
+    "probability": 0.9988730549812317
+   },
+   {
+    "word": " é",
+    "start": 258.6,
+    "end": 258.68,
+    "probability": 0.9950515627861023
+   },
+   {
+    "word": " tomar",
+    "start": 258.68,
+    "end": 258.9,
+    "probability": 0.9961636066436768
+   },
+   {
+    "word": " cuidado",
+    "start": 258.9,
+    "end": 259.62,
+    "probability": 0.9969003200531006
+   },
+   {
+    "word": " para",
+    "start": 259.62,
+    "end": 260.74,
+    "probability": 0.5311504602432251
+   },
+   {
+    "word": " não",
+    "start": 260.74,
+    "end": 260.98,
+    "probability": 0.9984011054039001
+   },
+   {
+    "word": " se",
+    "start": 260.98,
+    "end": 261.78,
+    "probability": 0.9887603521347046
+   },
+   {
+    "word": " lesionar.",
+    "start": 261.78,
+    "end": 262.32,
+    "probability": 0.9979182779788971
+   },
+   {
+    "word": " Eu",
+    "start": 262.7,
+    "end": 262.92,
+    "probability": 0.9265065789222717
+   },
+   {
+    "word": " faço",
+    "start": 262.92,
+    "end": 263.1,
+    "probability": 0.997650682926178
+   }
+  ]
+ },
+ {
+  "id": 37,
+  "seek": 24826,
+  "start": 266.35999999999996,
+  "end": 273.22,
+  "text": " acompanhamento com médicos, eu faço acompanhamento ali de ter um professor de corrida me apoiando",
+  "tokens": [
+   51126,
+   34839,
+   71,
+   8824,
+   395,
+   16978,
+   9940,
+   11,
+   2228,
+   38091,
+   34839,
+   71,
+   8824,
+   10198,
+   368,
+   1796,
+   1105,
+   8304,
+   368,
+   38576,
+   2887,
+   385,
+   1882,
+   4869,
+   1806,
+   51628
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.1783307271125989,
+  "compression_ratio": 1.6428571428571428,
+  "no_speech_prob": 0.23629745841026306,
+  "words": [
+   {
+    "word": " acompanhamento",
+    "start": 266.35999999999996,
+    "end": 266.96,
+    "probability": 0.9942651987075806
+   },
+   {
+    "word": " com",
+    "start": 266.96,
+    "end": 267.56,
+    "probability": 0.9803006052970886
+   },
+   {
+    "word": " médicos,",
+    "start": 267.56,
+    "end": 268.68,
+    "probability": 0.9637013077735901
+   },
+   {
+    "word": " eu",
+    "start": 269.14,
+    "end": 269.22,
+    "probability": 0.7609288096427917
+   },
+   {
+    "word": " faço",
+    "start": 269.22,
+    "end": 269.46,
+    "probability": 0.9986635446548462
+   },
+   {
+    "word": " acompanhamento",
+    "start": 269.46,
+    "end": 270.28,
+    "probability": 0.9900854428609213
+   },
+   {
+    "word": " ali",
+    "start": 270.28,
+    "end": 270.68,
+    "probability": 0.6320431232452393
+   },
+   {
+    "word": " de",
+    "start": 270.68,
+    "end": 271.2,
+    "probability": 0.7884889841079712
+   },
+   {
+    "word": " ter",
+    "start": 271.2,
+    "end": 271.4,
+    "probability": 0.9583966135978699
+   },
+   {
+    "word": " um",
+    "start": 271.4,
+    "end": 271.62,
+    "probability": 0.99167799949646
+   },
+   {
+    "word": " professor",
+    "start": 271.62,
+    "end": 271.92,
+    "probability": 0.9929774403572083
+   },
+   {
+    "word": " de",
+    "start": 271.92,
+    "end": 272.16,
+    "probability": 0.9988048076629639
+   },
+   {
+    "word": " corrida",
+    "start": 272.16,
+    "end": 272.46,
+    "probability": 0.9979164004325867
+   },
+   {
+    "word": " me",
+    "start": 272.46,
+    "end": 272.74,
+    "probability": 0.9738688468933105
+   },
+   {
+    "word": " apoiando",
+    "start": 272.74,
+    "end": 273.22,
+    "probability": 0.9951231280962626
+   }
+  ]
+ },
+ {
+  "id": 38,
+  "seek": 27322,
+  "start": 273.22,
+  "end": 278.88,
+  "text": " também, embora eu tô muito ausente nesses últimos tempos, mas é uma coisa que eu me",
+  "tokens": [
+   50364,
+   6274,
+   11,
+   44681,
+   2228,
+   20683,
+   4945,
+   3437,
+   1576,
+   297,
+   32393,
+   33013,
+   18274,
+   329,
+   11,
+   2300,
+   1136,
+   2772,
+   9614,
+   631,
+   2228,
+   385,
+   50654
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.18021387474559178,
+  "compression_ratio": 1.6986301369863013,
+  "no_speech_prob": 0.4107658565044403,
+  "words": [
+   {
+    "word": " também,",
+    "start": 273.22,
+    "end": 273.78,
+    "probability": 0.2546786069869995
+   },
+   {
+    "word": " embora",
+    "start": 274.04,
+    "end": 274.38,
+    "probability": 0.9926636219024658
+   },
+   {
+    "word": " eu",
+    "start": 274.38,
+    "end": 274.58,
+    "probability": 0.8492392897605896
+   },
+   {
+    "word": " tô",
+    "start": 274.58,
+    "end": 274.7,
+    "probability": 0.480371356010437
+   },
+   {
+    "word": " muito",
+    "start": 274.7,
+    "end": 275.0,
+    "probability": 0.9839697480201721
+   },
+   {
+    "word": " ausente",
+    "start": 275.0,
+    "end": 275.44,
+    "probability": 0.9953700304031372
+   },
+   {
+    "word": " nesses",
+    "start": 275.44,
+    "end": 275.82,
+    "probability": 0.9512681663036346
+   },
+   {
+    "word": " últimos",
+    "start": 275.82,
+    "end": 276.28,
+    "probability": 0.9927440881729126
+   },
+   {
+    "word": " tempos,",
+    "start": 276.28,
+    "end": 277.0,
+    "probability": 0.991301953792572
+   },
+   {
+    "word": " mas",
+    "start": 277.22,
+    "end": 277.82,
+    "probability": 0.9822631478309631
+   },
+   {
+    "word": " é",
+    "start": 277.82,
+    "end": 278.08,
+    "probability": 0.9778880476951599
+   },
+   {
+    "word": " uma",
+    "start": 278.08,
+    "end": 278.26,
+    "probability": 0.9989877343177795
+   },
+   {
+    "word": " coisa",
+    "start": 278.26,
+    "end": 278.42,
+    "probability": 0.9958849549293518
+   },
+   {
+    "word": " que",
+    "start": 278.42,
+    "end": 278.56,
+    "probability": 0.9908477067947388
+   },
+   {
+    "word": " eu",
+    "start": 278.56,
+    "end": 278.66,
+    "probability": 0.9563479423522949
+   },
+   {
+    "word": " me",
+    "start": 278.66,
+    "end": 278.88,
+    "probability": 0.9939051270484924
+   }
+  ]
+ },
+ {
+  "id": 39,
+  "seek": 27322,
+  "start": 278.88,
+  "end": 286.06,
+  "text": " preocupei muito. E a corrida pra mim foi uma forma também de me ajudar a perder peso nesse",
+  "tokens": [
+   50654,
+   18250,
+   84,
+   46238,
+   4945,
+   13,
+   462,
+   257,
+   38576,
+   2887,
+   3206,
+   12247,
+   6901,
+   2772,
+   8366,
+   6274,
+   368,
+   385,
+   28883,
+   257,
+   26971,
+   28149,
+   18270,
+   51024
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.18021387474559178,
+  "compression_ratio": 1.6986301369863013,
+  "no_speech_prob": 0.4107658565044403,
+  "words": [
+   {
+    "word": " preocupei",
+    "start": 278.88,
+    "end": 279.24,
+    "probability": 0.9686790506045023
+   },
+   {
+    "word": " muito.",
+    "start": 279.24,
+    "end": 279.74,
+    "probability": 0.995209276676178
+   },
+   {
+    "word": " E",
+    "start": 280.1,
+    "end": 280.24,
+    "probability": 0.8806237578392029
+   },
+   {
+    "word": " a",
+    "start": 280.24,
+    "end": 280.48,
+    "probability": 0.9902749061584473
+   },
+   {
+    "word": " corrida",
+    "start": 280.48,
+    "end": 280.72,
+    "probability": 0.9862446486949921
+   },
+   {
+    "word": " pra",
+    "start": 280.72,
+    "end": 280.94,
+    "probability": 0.44484105706214905
+   },
+   {
+    "word": " mim",
+    "start": 280.94,
+    "end": 281.74,
+    "probability": 0.9989381432533264
+   },
+   {
+    "word": " foi",
+    "start": 281.74,
+    "end": 282.38,
+    "probability": 0.9624731540679932
+   },
+   {
+    "word": " uma",
+    "start": 282.38,
+    "end": 282.68,
+    "probability": 0.9889261722564697
+   },
+   {
+    "word": " forma",
+    "start": 282.68,
+    "end": 283.02,
+    "probability": 0.9981634020805359
+   },
+   {
+    "word": " também",
+    "start": 283.02,
+    "end": 283.58,
+    "probability": 0.8853580355644226
+   },
+   {
+    "word": " de",
+    "start": 283.58,
+    "end": 283.86,
+    "probability": 0.9874122142791748
+   },
+   {
+    "word": " me",
+    "start": 283.86,
+    "end": 284.12,
+    "probability": 0.9948880076408386
+   },
+   {
+    "word": " ajudar",
+    "start": 284.12,
+    "end": 284.54,
+    "probability": 0.9993977546691895
+   },
+   {
+    "word": " a",
+    "start": 284.54,
+    "end": 284.96,
+    "probability": 0.9973949193954468
+   },
+   {
+    "word": " perder",
+    "start": 284.96,
+    "end": 285.28,
+    "probability": 0.9970293045043945
+   },
+   {
+    "word": " peso",
+    "start": 285.28,
+    "end": 285.62,
+    "probability": 0.9990741014480591
+   },
+   {
+    "word": " nesse",
+    "start": 285.62,
+    "end": 286.06,
+    "probability": 0.9564023613929749
+   }
+  ]
+ },
+ {
+  "id": 40,
+  "seek": 27322,
+  "start": 286.06,
+  "end": 293.1,
+  "text": " ano e cuidar da minha ansiedade. Eu tenho um diagnóstico de ansiedade, faz muitos anos que eu",
+  "tokens": [
+   51024,
+   19816,
+   308,
+   20770,
+   289,
+   1120,
+   11720,
+   1567,
+   1091,
+   762,
+   13,
+   2186,
+   14291,
+   1105,
+   7234,
+   45052,
+   2789,
+   368,
+   1567,
+   1091,
+   762,
+   11,
+   4375,
+   28918,
+   13592,
+   631,
+   2228,
+   51374
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.18021387474559178,
+  "compression_ratio": 1.6986301369863013,
+  "no_speech_prob": 0.4107658565044403,
+  "words": [
+   {
+    "word": " ano",
+    "start": 286.06,
+    "end": 286.44,
+    "probability": 0.9991742968559265
+   },
+   {
+    "word": " e",
+    "start": 286.44,
+    "end": 287.26,
+    "probability": 0.9032339453697205
+   },
+   {
+    "word": " cuidar",
+    "start": 287.26,
+    "end": 287.64,
+    "probability": 0.9949551522731781
+   },
+   {
+    "word": " da",
+    "start": 287.64,
+    "end": 287.72,
+    "probability": 0.9900588393211365
+   },
+   {
+    "word": " minha",
+    "start": 287.72,
+    "end": 287.9,
+    "probability": 0.9982966780662537
+   },
+   {
+    "word": " ansiedade.",
+    "start": 287.9,
+    "end": 288.48,
+    "probability": 0.9992052714029948
+   },
+   {
+    "word": " Eu",
+    "start": 288.9,
+    "end": 289.04,
+    "probability": 0.9913157224655151
+   },
+   {
+    "word": " tenho",
+    "start": 289.04,
+    "end": 289.5,
+    "probability": 0.998866081237793
+   },
+   {
+    "word": " um",
+    "start": 289.5,
+    "end": 289.9,
+    "probability": 0.9267086982727051
+   },
+   {
+    "word": " diagnóstico",
+    "start": 289.9,
+    "end": 290.5,
+    "probability": 0.9898017644882202
+   },
+   {
+    "word": " de",
+    "start": 290.5,
+    "end": 290.72,
+    "probability": 0.9977039694786072
+   },
+   {
+    "word": " ansiedade,",
+    "start": 290.72,
+    "end": 291.46,
+    "probability": 0.9984773596127828
+   },
+   {
+    "word": " faz",
+    "start": 291.92,
+    "end": 292.14,
+    "probability": 0.9944615364074707
+   },
+   {
+    "word": " muitos",
+    "start": 292.14,
+    "end": 292.62,
+    "probability": 0.9938666224479675
+   },
+   {
+    "word": " anos",
+    "start": 292.62,
+    "end": 292.86,
+    "probability": 0.9979787468910217
+   },
+   {
+    "word": " que",
+    "start": 292.86,
+    "end": 293.02,
+    "probability": 0.9950500130653381
+   },
+   {
+    "word": " eu",
+    "start": 293.02,
+    "end": 293.1,
+    "probability": 0.9815173745155334
+   }
+  ]
+ },
+ {
+  "id": 41,
+  "seek": 27322,
+  "start": 293.1,
+  "end": 303.04,
+  "text": " tenho ansiedade e a corrida foi uma das coisas que mais me ajudou no ano de 2026 com a ansiedade.",
+  "tokens": [
+   51374,
+   14291,
+   1567,
+   1091,
+   762,
+   308,
+   257,
+   38576,
+   2887,
+   6901,
+   2772,
+   1482,
+   14567,
+   631,
+   2420,
+   385,
+   16126,
+   263,
+   572,
+   19816,
+   368,
+   945,
+   10880,
+   395,
+   257,
+   1567,
+   1091,
+   762,
+   13,
+   51854
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.18021387474559178,
+  "compression_ratio": 1.6986301369863013,
+  "no_speech_prob": 0.4107658565044403,
+  "words": [
+   {
+    "word": " tenho",
+    "start": 293.1,
+    "end": 293.22,
+    "probability": 0.9970244765281677
+   },
+   {
+    "word": " ansiedade",
+    "start": 293.22,
+    "end": 293.8,
+    "probability": 0.994641125202179
+   },
+   {
+    "word": " e",
+    "start": 293.8,
+    "end": 293.88,
+    "probability": 0.4863704442977905
+   },
+   {
+    "word": " a",
+    "start": 293.88,
+    "end": 294.16,
+    "probability": 0.9914199113845825
+   },
+   {
+    "word": " corrida",
+    "start": 294.16,
+    "end": 294.78,
+    "probability": 0.9995000660419464
+   },
+   {
+    "word": " foi",
+    "start": 294.78,
+    "end": 295.2,
+    "probability": 0.997215986251831
+   },
+   {
+    "word": " uma",
+    "start": 295.2,
+    "end": 295.6,
+    "probability": 0.9951667785644531
+   },
+   {
+    "word": " das",
+    "start": 295.6,
+    "end": 295.92,
+    "probability": 0.9991254210472107
+   },
+   {
+    "word": " coisas",
+    "start": 295.92,
+    "end": 296.28,
+    "probability": 0.9994422793388367
+   },
+   {
+    "word": " que",
+    "start": 296.28,
+    "end": 296.64,
+    "probability": 0.9992262125015259
+   },
+   {
+    "word": " mais",
+    "start": 296.64,
+    "end": 297.06,
+    "probability": 0.9930574893951416
+   },
+   {
+    "word": " me",
+    "start": 297.06,
+    "end": 297.36,
+    "probability": 0.9973892569541931
+   },
+   {
+    "word": " ajudou",
+    "start": 297.36,
+    "end": 297.58,
+    "probability": 0.995952695608139
+   },
+   {
+    "word": " no",
+    "start": 297.58,
+    "end": 297.74,
+    "probability": 0.9791775345802307
+   },
+   {
+    "word": " ano",
+    "start": 297.74,
+    "end": 297.94,
+    "probability": 0.9985995888710022
+   },
+   {
+    "word": " de",
+    "start": 297.94,
+    "end": 298.24,
+    "probability": 0.9974157810211182
+   },
+   {
+    "word": " 2026",
+    "start": 298.24,
+    "end": 299.58,
+    "probability": 0.9453469812870026
+   },
+   {
+    "word": " com",
+    "start": 299.58,
+    "end": 300.2,
+    "probability": 0.8512252569198608
+   },
+   {
+    "word": " a",
+    "start": 300.2,
+    "end": 302.34,
+    "probability": 0.9734441041946411
+   },
+   {
+    "word": " ansiedade.",
+    "start": 302.34,
+    "end": 303.04,
+    "probability": 0.9093754490216573
+   }
+  ]
+ },
+ {
+  "id": 42,
+  "seek": 30304,
+  "start": 303.04,
+  "end": 310.24,
+  "text": " Então fica a dica pra quem quer começar um 2027 também pensando na sua saúde mental.",
+  "tokens": [
+   50364,
+   6469,
+   16868,
+   257,
+   274,
+   2262,
+   3206,
+   13026,
+   7083,
+   24379,
+   1105,
+   945,
+   10076,
+   6274,
+   34525,
+   1667,
+   8233,
+   39937,
+   4973,
+   13,
+   50724
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.2251735841385042,
+  "compression_ratio": 1.4936708860759493,
+  "no_speech_prob": 0.14200995862483978,
+  "words": [
+   {
+    "word": " Então",
+    "start": 303.04,
+    "end": 303.38,
+    "probability": 0.772430956363678
+   },
+   {
+    "word": " fica",
+    "start": 303.38,
+    "end": 303.74,
+    "probability": 0.701724648475647
+   },
+   {
+    "word": " a",
+    "start": 303.74,
+    "end": 303.94,
+    "probability": 0.9453628063201904
+   },
+   {
+    "word": " dica",
+    "start": 303.94,
+    "end": 304.7,
+    "probability": 0.9958933293819427
+   },
+   {
+    "word": " pra",
+    "start": 304.7,
+    "end": 305.02,
+    "probability": 0.5447911620140076
+   },
+   {
+    "word": " quem",
+    "start": 305.02,
+    "end": 305.46,
+    "probability": 0.9972882270812988
+   },
+   {
+    "word": " quer",
+    "start": 305.46,
+    "end": 305.78,
+    "probability": 0.9857389330863953
+   },
+   {
+    "word": " começar",
+    "start": 305.78,
+    "end": 306.26,
+    "probability": 0.992511510848999
+   },
+   {
+    "word": " um",
+    "start": 306.26,
+    "end": 306.48,
+    "probability": 0.7078050971031189
+   },
+   {
+    "word": " 2027",
+    "start": 306.48,
+    "end": 307.46,
+    "probability": 0.9518093168735504
+   },
+   {
+    "word": " também",
+    "start": 307.46,
+    "end": 307.96,
+    "probability": 0.5876874923706055
+   },
+   {
+    "word": " pensando",
+    "start": 307.96,
+    "end": 308.54,
+    "probability": 0.9516643285751343
+   },
+   {
+    "word": " na",
+    "start": 308.54,
+    "end": 308.84,
+    "probability": 0.9804874062538147
+   },
+   {
+    "word": " sua",
+    "start": 308.84,
+    "end": 309.0,
+    "probability": 0.9945949912071228
+   },
+   {
+    "word": " saúde",
+    "start": 309.0,
+    "end": 309.28,
+    "probability": 0.9974554181098938
+   },
+   {
+    "word": " mental.",
+    "start": 309.28,
+    "end": 310.24,
+    "probability": 0.9942805767059326
+   }
+  ]
+ },
+ {
+  "id": 43,
+  "seek": 30304,
+  "start": 310.72,
+  "end": 317.4,
+  "text": " Aproveite, entre também nessa onda de corrida ou busca a sua turma, busca a sua vibe, busca",
+  "tokens": [
+   50724,
+   316,
+   46955,
+   642,
+   11,
+   3962,
+   6274,
+   23246,
+   45671,
+   368,
+   38576,
+   2887,
+   2820,
+   37492,
+   257,
+   8233,
+   3243,
+   1696,
+   11,
+   37492,
+   257,
+   8233,
+   14606,
+   11,
+   37492,
+   51080
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.2251735841385042,
+  "compression_ratio": 1.4936708860759493,
+  "no_speech_prob": 0.14200995862483978,
+  "words": [
+   {
+    "word": " Aproveite,",
+    "start": 310.72,
+    "end": 311.36,
+    "probability": 0.989206850528717
+   },
+   {
+    "word": " entre",
+    "start": 311.62,
+    "end": 311.96,
+    "probability": 0.9880908727645874
+   },
+   {
+    "word": " também",
+    "start": 311.96,
+    "end": 312.7,
+    "probability": 0.994918167591095
+   },
+   {
+    "word": " nessa",
+    "start": 312.7,
+    "end": 313.16,
+    "probability": 0.9792806506156921
+   },
+   {
+    "word": " onda",
+    "start": 313.16,
+    "end": 313.44,
+    "probability": 0.9891465902328491
+   },
+   {
+    "word": " de",
+    "start": 313.44,
+    "end": 313.78,
+    "probability": 0.9960353970527649
+   },
+   {
+    "word": " corrida",
+    "start": 313.78,
+    "end": 314.12,
+    "probability": 0.997086375951767
+   },
+   {
+    "word": " ou",
+    "start": 314.12,
+    "end": 314.68,
+    "probability": 0.4245418906211853
+   },
+   {
+    "word": " busca",
+    "start": 314.68,
+    "end": 314.96,
+    "probability": 0.5420724749565125
+   },
+   {
+    "word": " a",
+    "start": 314.96,
+    "end": 315.1,
+    "probability": 0.45418640971183777
+   },
+   {
+    "word": " sua",
+    "start": 315.1,
+    "end": 315.32,
+    "probability": 0.9878693222999573
+   },
+   {
+    "word": " turma,",
+    "start": 315.32,
+    "end": 315.64,
+    "probability": 0.9975643455982208
+   },
+   {
+    "word": " busca",
+    "start": 315.88,
+    "end": 315.94,
+    "probability": 0.982239842414856
+   },
+   {
+    "word": " a",
+    "start": 315.94,
+    "end": 316.1,
+    "probability": 0.5148873329162598
+   },
+   {
+    "word": " sua",
+    "start": 316.1,
+    "end": 316.24,
+    "probability": 0.9975578784942627
+   },
+   {
+    "word": " vibe,",
+    "start": 316.24,
+    "end": 316.76,
+    "probability": 0.9527106881141663
+   },
+   {
+    "word": " busca",
+    "start": 317.3,
+    "end": 317.4,
+    "probability": 0.7740728259086609
+   }
+  ]
+ },
+ {
+  "id": 44,
+  "seek": 30304,
+  "start": 317.4,
+  "end": 319.8,
+  "text": " seu esporte, porque faz muito bem.",
+  "tokens": [
+   51080,
+   7986,
+   785,
+   44614,
+   11,
+   4021,
+   4375,
+   4945,
+   7577,
+   13,
+   51220
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.2251735841385042,
+  "compression_ratio": 1.4936708860759493,
+  "no_speech_prob": 0.14200995862483978,
+  "words": [
+   {
+    "word": " seu",
+    "start": 317.4,
+    "end": 317.68,
+    "probability": 0.47203579545021057
+   },
+   {
+    "word": " esporte,",
+    "start": 317.68,
+    "end": 318.46,
+    "probability": 0.9955287873744965
+   },
+   {
+    "word": " porque",
+    "start": 318.74,
+    "end": 318.88,
+    "probability": 0.6919154524803162
+   },
+   {
+    "word": " faz",
+    "start": 318.88,
+    "end": 319.06,
+    "probability": 0.9932030439376831
+   },
+   {
+    "word": " muito",
+    "start": 319.06,
+    "end": 319.56,
+    "probability": 0.9928808212280273
+   },
+   {
+    "word": " bem.",
+    "start": 319.56,
+    "end": 319.8,
+    "probability": 0.9965000152587891
+   }
+  ]
+ },
+ {
+  "id": 45,
+  "seek": 30304,
+  "start": 320.04,
+  "end": 323.72,
+  "text": " Só saiba de uma coisa, vai doer o seu bolso.",
+  "tokens": [
+   51220,
+   19961,
+   601,
+   17036,
+   368,
+   2772,
+   9614,
+   11,
+   4405,
+   360,
+   260,
+   277,
+   7986,
+   8986,
+   539,
+   13,
+   51412
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.2251735841385042,
+  "compression_ratio": 1.4936708860759493,
+  "no_speech_prob": 0.14200995862483978,
+  "words": [
+   {
+    "word": " Só",
+    "start": 320.04,
+    "end": 320.62,
+    "probability": 0.9762622117996216
+   },
+   {
+    "word": " saiba",
+    "start": 320.62,
+    "end": 321.04,
+    "probability": 0.9956686794757843
+   },
+   {
+    "word": " de",
+    "start": 321.04,
+    "end": 321.18,
+    "probability": 0.9823593497276306
+   },
+   {
+    "word": " uma",
+    "start": 321.18,
+    "end": 321.38,
+    "probability": 0.9977450370788574
+   },
+   {
+    "word": " coisa,",
+    "start": 321.38,
+    "end": 321.74,
+    "probability": 0.9982414245605469
+   },
+   {
+    "word": " vai",
+    "start": 321.96,
+    "end": 322.3,
+    "probability": 0.9835808277130127
+   },
+   {
+    "word": " doer",
+    "start": 322.3,
+    "end": 322.76,
+    "probability": 0.9984497725963593
+   },
+   {
+    "word": " o",
+    "start": 322.76,
+    "end": 322.9,
+    "probability": 0.9361782073974609
+   },
+   {
+    "word": " seu",
+    "start": 322.9,
+    "end": 323.38,
+    "probability": 0.9979117512702942
+   },
+   {
+    "word": " bolso.",
+    "start": 323.38,
+    "end": 323.72,
+    "probability": 0.9926038384437561
+   }
+  ]
+ },
+ {
+  "id": 46,
+  "seek": 30304,
+  "start": 323.78,
+  "end": 330.82,
+  "text": " 24 corridas, depois eu posso fazer as contas e compartilhar se vocês quiserem saber quanto",
+  "tokens": [
+   51412,
+   4022,
+   20322,
+   296,
+   11,
+   13880,
+   2228,
+   22501,
+   6736,
+   382,
+   660,
+   296,
+   308,
+   40204,
+   5854,
+   369,
+   10522,
+   37945,
+   7333,
+   12489,
+   17820,
+   51749
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.2251735841385042,
+  "compression_ratio": 1.4936708860759493,
+  "no_speech_prob": 0.14200995862483978,
+  "words": [
+   {
+    "word": " 24",
+    "start": 323.78,
+    "end": 324.34,
+    "probability": 0.8656295537948608
+   },
+   {
+    "word": " corridas,",
+    "start": 324.34,
+    "end": 325.4,
+    "probability": 0.9934162497520447
+   },
+   {
+    "word": " depois",
+    "start": 325.52,
+    "end": 325.8,
+    "probability": 0.9837870001792908
+   },
+   {
+    "word": " eu",
+    "start": 325.8,
+    "end": 326.06,
+    "probability": 0.9930056929588318
+   },
+   {
+    "word": " posso",
+    "start": 326.06,
+    "end": 326.28,
+    "probability": 0.9944007992744446
+   },
+   {
+    "word": " fazer",
+    "start": 326.28,
+    "end": 326.64,
+    "probability": 0.9988945126533508
+   },
+   {
+    "word": " as",
+    "start": 326.64,
+    "end": 326.96,
+    "probability": 0.9982351064682007
+   },
+   {
+    "word": " contas",
+    "start": 326.96,
+    "end": 327.28,
+    "probability": 0.9980319440364838
+   },
+   {
+    "word": " e",
+    "start": 327.28,
+    "end": 327.54,
+    "probability": 0.9946944117546082
+   },
+   {
+    "word": " compartilhar",
+    "start": 327.54,
+    "end": 328.56,
+    "probability": 0.9986533522605896
+   },
+   {
+    "word": " se",
+    "start": 328.56,
+    "end": 328.84,
+    "probability": 0.4496774971485138
+   },
+   {
+    "word": " vocês",
+    "start": 328.84,
+    "end": 329.18,
+    "probability": 0.9959646463394165
+   },
+   {
+    "word": " quiserem",
+    "start": 329.18,
+    "end": 329.64,
+    "probability": 0.9976079165935516
+   },
+   {
+    "word": " saber",
+    "start": 329.64,
+    "end": 330.32,
+    "probability": 0.9990164041519165
+   },
+   {
+    "word": " quanto",
+    "start": 330.32,
+    "end": 330.82,
+    "probability": 0.9631248116493225
+   }
+  ]
+ },
+ {
+  "id": 47,
+  "seek": 33082,
+  "start": 330.82,
+  "end": 336.78,
+  "text": " deu no total essa vida de esportista, mas é isso. Vamos nos ver no próximo ano com",
+  "tokens": [
+   50364,
+   25661,
+   572,
+   3217,
+   7208,
+   7644,
+   368,
+   785,
+   2707,
+   5236,
+   11,
+   2300,
+   1136,
+   4616,
+   13,
+   10894,
+   3269,
+   1306,
+   572,
+   21177,
+   19816,
+   395,
+   50654
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.29689849152856945,
+  "compression_ratio": 1.2797202797202798,
+  "no_speech_prob": 0.2288590669631958,
+  "words": [
+   {
+    "word": " deu",
+    "start": 330.82,
+    "end": 331.02,
+    "probability": 0.3296842873096466
+   },
+   {
+    "word": " no",
+    "start": 331.02,
+    "end": 331.2,
+    "probability": 0.8516412973403931
+   },
+   {
+    "word": " total",
+    "start": 331.2,
+    "end": 331.68,
+    "probability": 0.9819958209991455
+   },
+   {
+    "word": " essa",
+    "start": 331.68,
+    "end": 332.3,
+    "probability": 0.9608039259910583
+   },
+   {
+    "word": " vida",
+    "start": 332.3,
+    "end": 332.54,
+    "probability": 0.9908700585365295
+   },
+   {
+    "word": " de",
+    "start": 332.54,
+    "end": 332.84,
+    "probability": 0.994629979133606
+   },
+   {
+    "word": " esportista,",
+    "start": 332.84,
+    "end": 333.48,
+    "probability": 0.9618524114290873
+   },
+   {
+    "word": " mas",
+    "start": 334.04,
+    "end": 334.14,
+    "probability": 0.9778009057044983
+   },
+   {
+    "word": " é",
+    "start": 334.14,
+    "end": 334.36,
+    "probability": 0.9912195801734924
+   },
+   {
+    "word": " isso.",
+    "start": 334.36,
+    "end": 334.76,
+    "probability": 0.9952409267425537
+   },
+   {
+    "word": " Vamos",
+    "start": 335.16,
+    "end": 335.38,
+    "probability": 0.9676346778869629
+   },
+   {
+    "word": " nos",
+    "start": 335.38,
+    "end": 335.68,
+    "probability": 0.9967418313026428
+   },
+   {
+    "word": " ver",
+    "start": 335.68,
+    "end": 335.86,
+    "probability": 0.9976217150688171
+   },
+   {
+    "word": " no",
+    "start": 335.86,
+    "end": 336.08,
+    "probability": 0.9738644957542419
+   },
+   {
+    "word": " próximo",
+    "start": 336.08,
+    "end": 336.3,
+    "probability": 0.9987965822219849
+   },
+   {
+    "word": " ano",
+    "start": 336.3,
+    "end": 336.54,
+    "probability": 0.9958121180534363
+   },
+   {
+    "word": " com",
+    "start": 336.54,
+    "end": 336.78,
+    "probability": 0.8389618396759033
+   }
+  ]
+ },
+ {
+  "id": 48,
+  "seek": 33082,
+  "start": 336.78,
+  "end": 344.06,
+  "text": " muitas outras corridas. Eu vou dar mais dicas também e fica aqui pra vocês, então, esse vídeo.",
+  "tokens": [
+   50654,
+   25705,
+   22221,
+   20322,
+   296,
+   13,
+   2186,
+   6008,
+   4072,
+   2420,
+   274,
+   9150,
+   6274,
+   308,
+   16868,
+   3871,
+   3206,
+   10522,
+   11,
+   9071,
+   11,
+   6755,
+   8071,
+   13,
+   51026
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.29689849152856945,
+  "compression_ratio": 1.2797202797202798,
+  "no_speech_prob": 0.2288590669631958,
+  "words": [
+   {
+    "word": " muitas",
+    "start": 336.78,
+    "end": 337.06,
+    "probability": 0.9969034790992737
+   },
+   {
+    "word": " outras",
+    "start": 337.06,
+    "end": 337.36,
+    "probability": 0.9975802898406982
+   },
+   {
+    "word": " corridas.",
+    "start": 337.36,
+    "end": 338.1,
+    "probability": 0.9930144250392914
+   },
+   {
+    "word": " Eu",
+    "start": 338.38,
+    "end": 338.48,
+    "probability": 0.9749084115028381
+   },
+   {
+    "word": " vou",
+    "start": 338.48,
+    "end": 338.68,
+    "probability": 0.9969837069511414
+   },
+   {
+    "word": " dar",
+    "start": 338.68,
+    "end": 338.88,
+    "probability": 0.9901068210601807
+   },
+   {
+    "word": " mais",
+    "start": 338.88,
+    "end": 339.16,
+    "probability": 0.9757459759712219
+   },
+   {
+    "word": " dicas",
+    "start": 339.16,
+    "end": 339.52,
+    "probability": 0.9991999268531799
+   },
+   {
+    "word": " também",
+    "start": 339.52,
+    "end": 340.0,
+    "probability": 0.9829151630401611
+   },
+   {
+    "word": " e",
+    "start": 340.0,
+    "end": 340.84,
+    "probability": 0.5290896892547607
+   },
+   {
+    "word": " fica",
+    "start": 340.84,
+    "end": 341.04,
+    "probability": 0.9335759282112122
+   },
+   {
+    "word": " aqui",
+    "start": 341.04,
+    "end": 341.34,
+    "probability": 0.9930797219276428
+   },
+   {
+    "word": " pra",
+    "start": 341.34,
+    "end": 341.6,
+    "probability": 0.722781777381897
+   },
+   {
+    "word": " vocês,",
+    "start": 341.6,
+    "end": 342.1,
+    "probability": 0.9971305727958679
+   },
+   {
+    "word": " então,",
+    "start": 342.82,
+    "end": 342.82,
+    "probability": 0.9877517223358154
+   },
+   {
+    "word": " esse",
+    "start": 343.62,
+    "end": 343.72,
+    "probability": 0.9738600254058838
+   },
+   {
+    "word": " vídeo.",
+    "start": 343.72,
+    "end": 344.06,
+    "probability": 0.9972472786903381
+   }
+  ]
+ }
+]
