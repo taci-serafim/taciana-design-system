@@ -51,7 +51,7 @@ SERIES = {
    dict(t='Retenção antes de aquisição', p='LTV e recompra no centro. Quem volta ajuda a pagar a chegada de quem é novo.',
      c=card('Teste','Jornada pós-primeira compra: o que a pessoa recebe entre o primeiro e o segundo pedido.'))],
   fim='Priorize por impacto x esforço. Comece por <mark>um teste.</mark>', perg='Qual você testaria primeiro?',
-  cta=cta('Salve','para montar sua lista de testes')+cta('Comente','qual entra primeiro na sua')),
+  cta=cta('Salve','para montar sua lista de testes')+cta('Comente','qual entra primeiro na sua lista.')),
 'ts-teste-que-perdeu': dict(eb='Método de teste', giant='5', foto='pensativa', pos='height:640px;right:0', dark=ROSA, paper=ROSA, h1=104,
   titulo='O teste que <mark>perdeu</mark> também pagou a conta', sub='5 passos para tirar aprendizado de um resultado ruim.',
   slides=[dict(t='Hipótese escrita antes', p='Quando a hipótese só aparece depois do resultado, ela vira justificativa.',
