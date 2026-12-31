@@ -34,15 +34,14 @@ cta   = lambda v, x: f'<div class="cta"><svg viewBox="0 0 24 24"><path d="{IC[v]
 OK = '<svg class="ck" viewBox="0 0 24 24"><path d="M4 12.5 10 18 20 6.5" fill="none" stroke="currentColor" stroke-width="3"/></svg>'
 
 ROSA, ROXO, LARANJA, TEAL = '#E0007A', '#6C26DC', '#FF6900', '#009696'
-MCK = dado('80%', 'das organizações relatam ganhos de produtividade com IA', 'McKinsey, The State of AI 2026')
-MCK_OK = dado('80%', 'dos respondentes dizem que a IA melhorou a própria produtividade', 'McKinsey, The State of AI 2026')
+MCK = dado('80%', 'dos respondentes dizem que a IA melhorou a própria produtividade', 'McKinsey, The State of AI 2026')
 T_IA = card('Teste', 'Um agente em um gargalo mensurável.')
-slide_ia = lambda m: dict(t='Agentes de IA no workflow', p='Um agente precisa de tarefa, dono e métrica.', c=m+T_IA)
+SLIDE_IA = dict(t='Agentes de IA no workflow', p='Um agente precisa de tarefa, dono e métrica.', c=MCK+T_IA)
 
 SERIES = {
 'ts-tendencia-2027': dict(eb='Tendências 2027', giant='27', foto='verde', pos='height:760px;right:-60px', dark=LARANJA, paper=ROXO, h1=120,
   titulo='2027:<br>o que testar <mark>primeiro</mark>', sub='Growth, tech e IA sem correr atrás de toda novidade.',
-  slides=[slide_ia(MCK),
+  slides=[SLIDE_IA,
    dict(t='Busca generativa (GEO)', p='A pergunta vai direto para a IA. Sua marca precisa ser citada na resposta.',
      c=card('Teste','Mapear perguntas reais do cliente e criar páginas-resposta.')),
    dict(t='Dados próprios', p='Audiência com consentimento é um ativo da marca e não depende do algoritmo de ninguém.',
@@ -100,7 +99,6 @@ for nome, s in SERIES.items():
     P[f'{nome}-{n:02d}'] = final(s, n)
 P['ts-frase-resultado'] = pagina('dark capa frase', LARANJA, f'''<div class="glow"></div><img class="foto" style="height:800px;right:0" src="{foto('blazer-lado')}"><div class="fade"></div>{topo('Carreira e resultado')}
   <h1 style="font-size:100px">Resultado que ninguém vê não vira <mark>oportunidade.</mark></h1><div class="rule"></div><p class="sub sig">Taciana Serafim</p>{rodape()}''')
-P['alternativa/ts-tendencia-2027-02-dado-corrigido'] = interno(SERIES['ts-tendencia-2027'], 2, 7, slide_ia(MCK_OK))
 
 CHECA = '''()=>{const e=[];const q=s=>[...document.querySelectorAll(s)];const r=x=>x.getBoundingClientRect();
  q('h1,h2,p,header span,.card,.card *,.cta,.pill,footer b,.ass').forEach(x=>{const b=r(x);if(b.left<60||b.right>1022||b.top<50||b.bottom>1300)e.push('margem '+x.className+x.tagName);if(x.scrollWidth>x.clientWidth+2&&x.clientWidth)e.push('estoura '+x.tagName+x.className)});
